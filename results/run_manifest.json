@@ -1,0 +1,97 @@
+{
+ "status": "complete",
+ "last complete run": null,
+ "git commit": "a5a21518019563a0d81dbd531c2a5ad90f469d43",
+ "working tree clean at start": true,
+ "start": "2026-12-24T00:42:23",
+ "end": "2026-12-24T01:03:08",
+ "python": "3.13.5",
+ "packages": {
+  "numpy": "2.5.3",
+  "pandas": "3.0.6",
+  "scipy": "1.16.2",
+  "matplotlib": "3.11.2",
+  "networkx": "3.6.1",
+  "cvxpy": "1.7.3",
+  "scs": "3.2.8",
+  "arch": "9.0.0",
+  "ripser": "0.6.14",
+  "scikit-learn": "1.7.1",
+  "hmmlearn": "0.3.3",
+  "yfinance": "1.0",
+  "exchange_calendars": "4.13.2",
+  "requests": "2.34.2",
+  "lxml": "5.3.0"
+ },
+ "inputs sha256": {
+  "AI_ClosingPrice_100.csv": "d3f9e24347d3346889f16dd7b1e371f8a66bf9984afc4bb1fa1ea17d3b05d88a",
+  "AI_universe.csv": "dd10b98ee941e1c30724a828eabe8edab60b47ac3be93d0ba235da31cc451a93",
+  "Index_Close.csv": "686780303e7ec8d2d0af07116cd6fa943acc14528c4be1bd0cc9783df1b9671f",
+  "SP500_ClosingPrice_347.csv": "28d1b7b0bfe099fce9793edfd1d748c2e0944ddf2f39a2e0635dbd70e8738421",
+  "SP500_universe.csv": "2410bae8e6e961685627d6a8489b54f2480030472c08825a8ff2f69f8a096bde",
+  "TECH_DOTCOM_ClosingPrice_100.csv": "8efb88be4528957dcf1d967cd607040d2dc0b828c2b660d285a425bca9a4f394",
+  "TECH_DOTCOM_universe.csv": "6e2d41b1a3bf6b15f611ac5900ca546c7c7ebf0833682cc45404764537fc3f42",
+  "VIX.csv": "2eef5f1cc90732857ed6c7cc5d314203937efb69a914603c0679169fe64b2ccc"
+ },
+ "arguments": {
+  "market": null,
+  "scale": null,
+  "stage": null,
+  "download": false,
+  "reapply_ai": false,
+  "full": true,
+  "fresh": true
+ },
+ "steps": [
+  {
+   "step": "compute",
+   "seconds": 513.5,
+   "status": "ok"
+  },
+  {
+   "step": "states",
+   "seconds": 251.1,
+   "status": "ok"
+  },
+  {
+   "step": "trajectories",
+   "seconds": 69.8,
+   "status": "ok"
+  },
+  {
+   "step": "risk_score",
+   "seconds": 47.7,
+   "status": "ok"
+  },
+  {
+   "step": "out_of_sample",
+   "seconds": 26.7,
+   "status": "ok"
+  },
+  {
+   "step": "bubbles",
+   "seconds": 8.2,
+   "status": "ok"
+  },
+  {
+   "step": "subsystem",
+   "seconds": 8.8,
+   "status": "ok"
+  },
+  {
+   "step": "report",
+   "seconds": 4.3,
+   "status": "ok"
+  },
+  {
+   "step": "figures",
+   "seconds": 98.0,
+   "status": "ok"
+  },
+  {
+   "step": "regression",
+   "seconds": 214.8,
+   "status": "ok"
+  }
+ ]
+}

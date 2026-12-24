@@ -1,0 +1,10 @@
+k,algorithm,empty state,epochs S1,epochs S2,epochs S3,epochs S4,mu-only agreement,log-likelihood,converged,iterations,inertia,hmm seed kept,hmm seed warned
+2,kmeans,False,187,104,,,0.918,,,5,2138.452,,
+2,gmm,False,218,73,,,0.787,-2584.862,True,9,,,
+2,hmm,False,218,73,,,0.818,-2465.243,True,8,,3,False
+3,kmeans,False,142,109,40.0,,0.88,,,12,1783.116,,
+3,gmm,False,104,120,67.0,,0.54,-2469.479,True,34,,,
+3,hmm,False,106,123,62.0,,0.512,-2271.322,True,32,,1,False
+4,kmeans,False,126,87,43.0,35.0,0.605,,,18,1590.686,,
+4,gmm,False,113,108,50.0,20.0,0.354,-2385.213,True,22,,,
+4,hmm,False,68,121,79.0,23.0,0.529,-2158.932,True,43,,9,False

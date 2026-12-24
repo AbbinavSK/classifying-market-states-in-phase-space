@@ -1,0 +1,28 @@
+method,state,days,boundary
+gmm k3,S1,120,
+gmm k3,S1,315,
+gmm k3,S1,90,
+gmm k3,S1,180,
+gmm k3,S2,90,first
+gmm k3,S2,75,
+gmm k3,S2,15,
+gmm k3,S2,15,
+gmm k3,S2,150,last
+gmm k3,S3,300,
+gmm k3,S3,60,
+mu-only gmm k3,S1,45,
+mu-only gmm k3,S1,30,
+mu-only gmm k3,S1,90,
+mu-only gmm k3,S1,135,
+mu-only gmm k3,S1,75,
+mu-only gmm k3,S1,330,last
+mu-only gmm k3,S2,75,first
+mu-only gmm k3,S2,15,
+mu-only gmm k3,S2,45,
+mu-only gmm k3,S2,60,
+mu-only gmm k3,S2,60,
+mu-only gmm k3,S2,75,
+mu-only gmm k3,S2,15,
+mu-only gmm k3,S2,15,
+mu-only gmm k3,S3,285,
+mu-only gmm k3,S3,60,

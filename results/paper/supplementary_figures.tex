@@ -1,0 +1,468 @@
+% written by figures.py of the analysis repository; do not edit by hand
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.68\textwidth]{supp/bic}
+\caption{\textbf{BIC of Gaussian mixtures in the phase space.} Bayesian information criterion (BIC) of Gaussian mixtures with $k$ full-covariance components fitted to the phase space of each scale, minus its minimum. 1M epochs are 22 trading days shifted by 5 and 1Q epochs are 66 trading days shifted by 15. The vertical axis is linear below 10 and logarithmic above. Filled markers show the smallest $k$ within 10 of the minimum (dotted line).}
+\label{fig:bic}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_features}
+\caption{\textbf{Features over time, S\&P~500 1M.} Each of the 12 features, z-scored over the epochs, against the first trading day of each epoch. Vertical lines mark single historical events: sell-offs and shocks (red, solid) and index peaks (blue, dashed). They are not the market conditions, which are intervals dated on the S\&P~500 index.}
+\label{fig:states_features-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_features}
+\caption{\textbf{Features over time, AI~basket 1M.} Each of the 12 features, z-scored over the epochs, against the first trading day of each epoch. Vertical lines mark single historical events: sell-offs and shocks (red, solid) and index peaks (blue, dashed). They are not the market conditions, which are intervals dated on the S\&P~500 index.}
+\label{fig:states_features-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_features}
+\caption{\textbf{Features over time, S\&P~500 1Q.} Each of the 12 features, z-scored over the epochs, against the first trading day of each epoch. Vertical lines mark single historical events: sell-offs and shocks (red, solid) and index peaks (blue, dashed). They are not the market conditions, which are intervals dated on the S\&P~500 index.}
+\label{fig:states_features-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_features}
+\caption{\textbf{Features over time, AI~basket 1Q.} Each of the 12 features, z-scored over the epochs, against the first trading day of each epoch. Vertical lines mark single historical events: sell-offs and shocks (red, solid) and index peaks (blue, dashed). They are not the market conditions, which are intervals dated on the S\&P~500 index.}
+\label{fig:states_features-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_grid}
+\caption{\textbf{States at $k = 2$, 3 and 4, S\&P~500 1M.} Epochs in the phase space coloured by state. K-means (left column), a Gaussian mixture (middle column) and a hidden Markov model (HMM, right column) group the principal components (95\% of the variance) of 12 z-scored features into $k = 2$ (\textbf{a}--\textbf{c}), 3 (\textbf{d}--\textbf{f}) and 4 (\textbf{g}--\textbf{i}) states. States are numbered S1 to Sk by mean correlation $\mu$ and crosses mark the state means.}
+\label{fig:states_grid-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_grid}
+\caption{\textbf{States at $k = 2$, 3 and 4, AI~basket 1M.} Epochs in the phase space coloured by state. K-means (left column), a Gaussian mixture (middle column) and a hidden Markov model (HMM, right column) group the principal components (95\% of the variance) of 12 z-scored features into $k = 2$ (\textbf{a}--\textbf{c}), 3 (\textbf{d}--\textbf{f}) and 4 (\textbf{g}--\textbf{i}) states. States are numbered S1 to Sk by mean correlation $\mu$ and crosses mark the state means.}
+\label{fig:states_grid-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_grid}
+\caption{\textbf{States at $k = 2$, 3 and 4, S\&P~500 1Q.} Epochs in the phase space coloured by state. K-means (left column), a Gaussian mixture (middle column) and a hidden Markov model (HMM, right column) group the principal components (95\% of the variance) of 12 z-scored features into $k = 2$ (\textbf{a}--\textbf{c}), 3 (\textbf{d}--\textbf{f}) and 4 (\textbf{g}--\textbf{i}) states. States are numbered S1 to Sk by mean correlation $\mu$ and crosses mark the state means.}
+\label{fig:states_grid-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_grid}
+\caption{\textbf{States at $k = 2$, 3 and 4, AI~basket 1Q.} Epochs in the phase space coloured by state. K-means (left column), a Gaussian mixture (middle column) and a hidden Markov model (HMM, right column) group the principal components (95\% of the variance) of 12 z-scored features into $k = 2$ (\textbf{a}--\textbf{c}), 3 (\textbf{d}--\textbf{f}) and 4 (\textbf{g}--\textbf{i}) states. States are numbered S1 to Sk by mean correlation $\mu$ and crosses mark the state means.}
+\label{fig:states_grid-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_timeline}
+\caption{\textbf{States over time at $k = 2$, 3 and 4, S\&P~500 1M.} \textbf{a}--\textbf{i}, Mean correlation $\mu$ of each epoch at its last trading day, with the background coloured by the state of the epoch. The rows show K-means, the Gaussian mixture and the HMM with $k = 2$ (\textbf{a}--\textbf{c}), 3 (\textbf{d}--\textbf{f}) and 4 (\textbf{g}--\textbf{i}) states numbered S1 to Sk by mean correlation $\mu$. \textbf{j}, Closing value of the VIX on the last trading day of each epoch with the threshold of 30 (dashed line). Grey bands mark the VIX crisis epochs, whose close is above it. The bands do not enter the states.}
+\label{fig:states_timeline-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_timeline}
+\caption{\textbf{States over time at $k = 2$, 3 and 4, S\&P~500 1Q.} \textbf{a}--\textbf{i}, Mean correlation $\mu$ of each epoch at its last trading day, with the background coloured by the state of the epoch. The rows show K-means, the Gaussian mixture and the HMM with $k = 2$ (\textbf{a}--\textbf{c}), 3 (\textbf{d}--\textbf{f}) and 4 (\textbf{g}--\textbf{i}) states numbered S1 to Sk by mean correlation $\mu$. \textbf{j}, Closing value of the VIX on the last trading day of each epoch with the threshold of 30 (dashed line). Grey bands mark the VIX crisis epochs, whose close is above it. The bands do not enter the states.}
+\label{fig:states_timeline-SP500-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_transitions_k2}
+\caption{\textbf{Transitions between the states at $k = 2$, S\&P~500 1M.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k2-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_transitions_k2}
+\caption{\textbf{Transitions between the states at $k = 2$, AI~basket 1M.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k2-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_transitions_k2}
+\caption{\textbf{Transitions between the states at $k = 2$, S\&P~500 1Q.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k2-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_transitions_k2}
+\caption{\textbf{Transitions between the states at $k = 2$, AI~basket 1Q.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k2-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_transitions_k3}
+\caption{\textbf{Transitions between the states at $k = 3$, S\&P~500 1M.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k3-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_transitions_k3}
+\caption{\textbf{Transitions between the states at $k = 3$, AI~basket 1M.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k3-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_transitions_k3}
+\caption{\textbf{Transitions between the states at $k = 3$, S\&P~500 1Q.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k3-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_transitions_k3}
+\caption{\textbf{Transitions between the states at $k = 3$, AI~basket 1Q.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k3-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_transitions_k4}
+\caption{\textbf{Transitions between the states at $k = 4$, S\&P~500 1M.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k4-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_transitions_k4}
+\caption{\textbf{Transitions between the states at $k = 4$, AI~basket 1M.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k4-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_transitions_k4}
+\caption{\textbf{Transitions between the states at $k = 4$, S\&P~500 1Q.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k4-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_transitions_k4}
+\caption{\textbf{Transitions between the states at $k = 4$, AI~basket 1Q.} Row shares of the transitions from each state (rows) to each state (columns) one epoch later (step 1) and five epochs later (step 5) for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). Windows one step apart share most of their days and windows five steps apart share none.}
+\label{fig:states_transitions_k4-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_trajectories_shares_k2}
+\caption{\textbf{State shares by condition at $k = 2$, S\&P~500 1M.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S2 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k2-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_trajectories_shares_k2}
+\caption{\textbf{State shares by condition at $k = 2$, AI~basket 1M.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S2 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k2-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_trajectories_shares_k2}
+\caption{\textbf{State shares by condition at $k = 2$, S\&P~500 1Q.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S2 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k2-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_trajectories_shares_k2}
+\caption{\textbf{State shares by condition at $k = 2$, AI~basket 1Q.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S2 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k2-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_trajectories_shares_k3}
+\caption{\textbf{State shares by condition at $k = 3$, S\&P~500 1M.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S3 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k3-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_trajectories_shares_k3}
+\caption{\textbf{State shares by condition at $k = 3$, AI~basket 1M.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S3 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k3-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_trajectories_shares_k3}
+\caption{\textbf{State shares by condition at $k = 3$, S\&P~500 1Q.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S3 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k3-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_trajectories_shares_k3}
+\caption{\textbf{State shares by condition at $k = 3$, AI~basket 1Q.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S3 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k3-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_trajectories_shares_k4}
+\caption{\textbf{State shares by condition at $k = 4$, S\&P~500 1M.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S4 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k4-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_trajectories_shares_k4}
+\caption{\textbf{State shares by condition at $k = 4$, AI~basket 1M.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S4 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k4-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_trajectories_shares_k4}
+\caption{\textbf{State shares by condition at $k = 4$, S\&P~500 1Q.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S4 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k4-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_trajectories_shares_k4}
+\caption{\textbf{State shares by condition at $k = 4$, AI~basket 1Q.} Share of the epochs of normal, pre-crisis run-up, crisis and recovery conditions in each state for K-means (\textbf{a}), the Gaussian mixture of the main text (\textbf{b}) and the HMM (\textbf{c}). Error bars are 95\% intervals of the S4 share from 1000 circular block bootstrap resamples with blocks of 25 epochs. A run-up is a rise of the index before a crisis, dated with hindsight.}
+\label{fig:trajectories_shares_k4-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_residence_k2}
+\caption{\textbf{Residence in the states at $k = 2$, S\&P~500 1M.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k2-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_residence_k2}
+\caption{\textbf{Residence in the states at $k = 2$, AI~basket 1M.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k2-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_residence_k2}
+\caption{\textbf{Residence in the states at $k = 2$, S\&P~500 1Q.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k2-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_residence_k2}
+\caption{\textbf{Residence in the states at $k = 2$, AI~basket 1Q.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k2-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_residence_k3}
+\caption{\textbf{Residence in the states at $k = 3$, S\&P~500 1M.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k3-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_residence_k3}
+\caption{\textbf{Residence in the states at $k = 3$, AI~basket 1M.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k3-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_residence_k3}
+\caption{\textbf{Residence in the states at $k = 3$, S\&P~500 1Q.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k3-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_residence_k3}
+\caption{\textbf{Residence in the states at $k = 3$, AI~basket 1Q.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k3-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_states_residence_k4}
+\caption{\textbf{Residence in the states at $k = 4$, S\&P~500 1M.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k4-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_states_residence_k4}
+\caption{\textbf{Residence in the states at $k = 4$, AI~basket 1M.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k4-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_states_residence_k4}
+\caption{\textbf{Residence in the states at $k = 4$, S\&P~500 1Q.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k4-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_states_residence_k4}
+\caption{\textbf{Residence in the states at $k = 4$, AI~basket 1Q.} Share of the runs of consecutive epochs in each state (step 1) that last at least $d$ trading days, for K-means (\textbf{a}), the Gaussian mixture (\textbf{b}) and the HMM (\textbf{c}). A run of $n$ epochs lasts $n$ times the shift of the scale.}
+\label{fig:states_residence_k4-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_risk_score_map}
+\caption{\textbf{The risk score over the phase space at $k = 2$, 3 and 4, S\&P~500.} Phase space risk score over the plane at 1M (\textbf{a}--\textbf{c}) and 1Q (\textbf{d}--\textbf{f}) from the states of the Gaussian mixture at $k = 2$ (\textbf{a}, \textbf{d}), 3 (\textbf{b}, \textbf{e}) and 4 (\textbf{c}, \textbf{f}). One Gaussian per state, weighted by the share of epochs in that state, gives the probability of each state at every position. The score is the expected state with state S$i$ weighted by $(i - 1)/(k - 1)$, from 0 for S1 to 1 for Sk; it is not a calibrated probability of a crisis. Points are epochs coloured by state and crosses are the state means. Panels \textbf{b} and \textbf{e} are Fig.~\ref{M-fig:risk-score} of the main text.}
+\label{fig:risk_score_map-SP500}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_risk_score_map}
+\caption{\textbf{The risk score over the phase space at $k = 2$, 3 and 4, AI~basket.} Phase space risk score over the plane at 1M (\textbf{a}--\textbf{c}) and 1Q (\textbf{d}--\textbf{f}) from the states of the Gaussian mixture at $k = 2$ (\textbf{a}, \textbf{d}), 3 (\textbf{b}, \textbf{e}) and 4 (\textbf{c}, \textbf{f}). One Gaussian per state, weighted by the share of epochs in that state, gives the probability of each state at every position. The score is the expected state with state S$i$ weighted by $(i - 1)/(k - 1)$, from 0 for S1 to 1 for Sk; it is not a calibrated probability of a crisis. Points are epochs coloured by state and crosses are the state means.}
+\label{fig:risk_score_map-AI}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_risk_score_scatter_k2}
+\caption{\textbf{The risk score against the mean correlation, portfolio risk and the VIX at $k = 2$, S\&P~500 1M.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}), the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}) and the VIX close on its last trading day (\textbf{c}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k2-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_risk_score_scatter_k2}
+\caption{\textbf{The risk score against the mean correlation and portfolio risk at $k = 2$, AI~basket 1M.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}) and the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k2-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_risk_score_scatter_k2}
+\caption{\textbf{The risk score against the mean correlation, portfolio risk and the VIX at $k = 2$, S\&P~500 1Q.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}), the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}) and the VIX close on its last trading day (\textbf{c}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k2-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_risk_score_scatter_k2}
+\caption{\textbf{The risk score against the mean correlation and portfolio risk at $k = 2$, AI~basket 1Q.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}) and the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k2-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_risk_score_scatter_k3}
+\caption{\textbf{The risk score against the mean correlation, portfolio risk and the VIX at $k = 3$, S\&P~500 1M.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}), the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}) and the VIX close on its last trading day (\textbf{c}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k3-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_risk_score_scatter_k3}
+\caption{\textbf{The risk score against the mean correlation and portfolio risk at $k = 3$, AI~basket 1M.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}) and the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k3-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_risk_score_scatter_k3}
+\caption{\textbf{The risk score against the mean correlation, portfolio risk and the VIX at $k = 3$, S\&P~500 1Q.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}), the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}) and the VIX close on its last trading day (\textbf{c}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k3-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_risk_score_scatter_k3}
+\caption{\textbf{The risk score against the mean correlation and portfolio risk at $k = 3$, AI~basket 1Q.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}) and the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k3-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_risk_score_scatter_k4}
+\caption{\textbf{The risk score against the mean correlation, portfolio risk and the VIX at $k = 4$, S\&P~500 1M.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}), the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}) and the VIX close on its last trading day (\textbf{c}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k4-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1M_risk_score_scatter_k4}
+\caption{\textbf{The risk score against the mean correlation and portfolio risk at $k = 4$, AI~basket 1M.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}) and the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k4-AI-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_risk_score_scatter_k4}
+\caption{\textbf{The risk score against the mean correlation, portfolio risk and the VIX at $k = 4$, S\&P~500 1Q.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}), the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}) and the VIX close on its last trading day (\textbf{c}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k4-SP500-1Q}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_risk_score_scatter_k4}
+\caption{\textbf{The risk score against the mean correlation and portfolio risk at $k = 4$, AI~basket 1Q.} Phase space risk score of each epoch against its mean correlation $\mu$ (\textbf{a}) and the risk of its minimum-variance (Markowitz) portfolio (\textbf{b}), with Spearman's $\rho$.}
+\label{fig:risk_score_scatter_k4-AI-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1M_oos_timeline}
+\caption{\textbf{States out of sample, S\&P~500 1M.} \textbf{a}, State of the Gaussian mixture ($k = 3$) of each epoch, drawn from its last trading day, fitted on every epoch (in sample), refitted on the epochs before each calendar year from 2018 on (walk-forward) and fitted once on the epochs before 2018 (split); out-of-sample rows are blank before the first test epoch. \textbf{b}, Closing value of the VIX on the last trading day of each epoch with the threshold of 30 (dashed line). Grey bands mark the VIX crisis epochs, whose close is above it.}
+\label{fig:oos_timeline-SP500-1M}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/SP500_1Q_oos_timeline}
+\caption{\textbf{States out of sample, S\&P~500 1Q.} \textbf{a}, State of the Gaussian mixture ($k = 3$) of each epoch, drawn from its last trading day, fitted on every epoch (in sample), refitted on the epochs before each calendar year from 2018 on (walk-forward) and fitted once on the epochs before 2018 (split); out-of-sample rows are blank before the first test epoch. \textbf{b}, Closing value of the VIX on the last trading day of each epoch with the threshold of 30 (dashed line). Grey bands mark the VIX crisis epochs, whose close is above it.}
+\label{fig:oos_timeline-SP500-1Q}
+\end{figure}
+
+\clearpage
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth,height=0.85\textheight,keepaspectratio]{supp/AI_1Q_bubbles_timeline}
+\caption{\textbf{The dot-com and AI baskets at 1Q.} Mean correlation $\mu$ of the dot-com basket (\textbf{a}) and the AI basket (\textbf{b}) at the last trading day of each epoch, with the background coloured by the state of each basket's own Gaussian mixture; dashed lines mark the peaks of the S\&P~500 index before each crisis of the era. As Fig.~\ref{M-fig:bubbles} at 1Q.}
+\label{fig:bubbles_timeline-AI-1Q}
+\end{figure}
+
+\clearpage

@@ -1,0 +1,28 @@
+condition,episode,first End_Date,last End_Date,epochs,share S1,share S2,share S3,start state,end state,ends where it started,state changes
+crisis,"crisis Dot-com crash, 9/11, 2002 bear low",2001-04-06,2003-01-03,30,0.6,0.4,0.0,S1,S2,no,3
+recovery,"recovery Dot-com crash, 9/11, 2002 bear low",2003-01-27,2007-06-25,75,0.68,0.32,0.0,S2,S2,yes,18
+bubble,bubble Lehman,2007-07-17,2007-09-19,4,0.0,1.0,0.0,S2,S2,yes,0
+crisis,crisis Lehman,2007-10-10,2009-05-20,28,0.0,0.607,0.393,S2,S3,no,1
+recovery,recovery Lehman,2009-06-11,2010-04-13,15,0.067,0.933,0.0,S2,S2,yes,2
+crisis,crisis Flash crash,2010-05-04,2010-10-01,8,0.0,0.125,0.875,S2,S3,no,1
+recovery,recovery Flash crash,2010-10-22,2010-12-06,3,0.0,1.0,0.0,S2,S2,yes,0
+recovery,recovery Lehman,2010-12-28,2011-04-14,6,0.5,0.5,0.0,S2,S2,yes,2
+crisis,crisis US downgrade,2011-05-06,2011-12-30,12,0.0,0.417,0.583,S2,S3,no,1
+recovery,recovery US downgrade,2012-01-24,2012-03-28,4,0.25,0.25,0.5,S3,S1,no,2
+recovery,recovery Lehman,2012-04-19,2013-04-26,18,0.278,0.722,0.0,S2,S2,yes,4
+normal,normal 2013-2017,2013-05-17,2017-11-02,76,0.592,0.355,0.053,S2,S1,no,13
+bubble,bubble 2018,2017-11-24,2018-09-05,14,0.571,0.429,0.0,S1,S1,yes,2
+crisis,crisis 2018,2018-09-26,2019-03-21,9,0.333,0.667,0.0,S1,S2,no,3
+recovery,recovery 2018,2019-04-11,2019-05-24,3,1.0,0.0,0.0,S1,S1,yes,0
+bubble,bubble COVID,2019-06-17,2020-02-11,12,0.667,0.333,0.0,S1,S1,yes,2
+crisis,crisis COVID,2020-03-04,2020-06-19,6,0.0,0.0,1.0,S3,S3,yes,0
+recovery,recovery COVID,2020-07-13,2020-09-15,4,0.0,0.75,0.25,S3,S2,no,1
+normal,normal 2020-2021,2020-10-06,2021-02-16,7,0.714,0.286,0.0,S1,S1,yes,2
+bubble,bubble 2022,2021-03-09,2021-12-14,14,1.0,0.0,0.0,S1,S1,yes,0
+crisis,crisis 2022,2022-01-05,2023-01-11,18,0.056,0.5,0.444,S1,S3,no,6
+recovery,recovery 2022,2023-02-02,2024-03-01,19,0.895,0.105,0.0,S2,S1,no,1
+unclassified,unclassified 2024-2024,2024-03-22,2024-03-22,1,1.0,0.0,0.0,S1,S1,yes,0
+bubble,bubble Tariff shock,2024-04-15,2025-02-14,15,1.0,0.0,0.0,S1,S1,yes,0
+crisis,crisis Tariff shock,2025-03-10,2025-06-26,6,0.333,0.0,0.667,S1,S3,no,1
+recovery,recovery Tariff shock,2025-07-18,2025-08-08,2,1.0,0.0,0.0,S1,S1,yes,0
+normal,normal 2025-2026,2025-08-29,2026-11-09,21,1.0,0.0,0.0,S1,S1,yes,0

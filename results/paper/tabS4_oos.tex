@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\caption{Out-of-sample precision, recall and F1 of S3, the state with the highest mean correlation, against the VIX crisis epochs of the S\&P~500 (VIX close above 30 on the epoch's last trading day). Walk-forward: for each calendar year from 2018 on, the Gaussian mixture refitted on the epochs that end before the year's first test epoch starts, the scaling, principal components and GARCH volatility from those epochs only, and the labels of every test year pooled before the scores are computed. Split: one fit on the epochs that end before the first test epoch starts. Features: the states clustered from all 12 features or from $\mu$ alone. Both score the same test epochs: 448 at 1M (29 VIX crisis epochs) and 149 at 1Q (12 VIX crisis epochs). In sample: the fit on every epoch, scored on the test epochs. The interval is the 95\% interval of a paired circular block bootstrap (1000 resamples, blocks of 25 epochs).}\label{tab:oos}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lllrrrrr}
+\toprule
+\textbf{Scale} & \textbf{Scheme} & \textbf{Features} & \textbf{Precision} & \textbf{Recall} & \textbf{F1} & \textbf{\hd{F1 in\\sample}} & \textbf{\hd{F1 features\\$-$ $\mu$}} \\
+\midrule
+1M & Walk-forward & 12 & 0.377 & 0.793 & 0.511 & 0.511 & \begin{tabular}[t]{@{}r@{}}0.026\\{[}$-$0.049, 0.190{]}\end{tabular} \\
+1M & Walk-forward & $\mu$ & 0.432 & 0.552 & 0.485 & 0.487 &  \\
+1M & Split & 12 & 0.404 & 0.793 & 0.535 & 0.511 & \begin{tabular}[t]{@{}r@{}}0.066\\{[}$-$0.038, 0.234{]}\end{tabular} \\
+1M & Split & $\mu$ & 0.429 & 0.517 & 0.469 & 0.487 &  \\
+1Q & Walk-forward & 12 & 0.500 & 0.417 & 0.455 & 0.516 & \begin{tabular}[t]{@{}r@{}}$-$0.064\\{[}$-$0.240, 0.086{]}\end{tabular} \\
+1Q & Walk-forward & $\mu$ & 0.467 & 0.583 & 0.519 & 0.500 &  \\
+1Q & Split & 12 & 0.455 & 0.417 & 0.435 & 0.516 & \begin{tabular}[t]{@{}r@{}}$-$0.048\\{[}$-$0.200, 0.088{]}\end{tabular} \\
+1Q & Split & $\mu$ & 0.412 & 0.583 & 0.483 & 0.500 &  \\
+\botrule
+\end{tabular*}
+\end{table}

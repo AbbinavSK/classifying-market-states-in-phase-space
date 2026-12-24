@@ -1,0 +1,19 @@
+feature set,k,algorithm,empty state,VIX_crisis epochs,crisis state epochs,precision,recall,F1
+main,2,kmeans,False,40,68,0.353,0.6,0.444
+main,2,gmm,False,40,97,0.299,0.725,0.423
+main,2,hmm,False,40,142,0.254,0.9,0.396
+main,3,kmeans,False,40,47,0.426,0.5,0.46
+main,3,gmm,False,40,50,0.48,0.6,0.533
+main,3,hmm,False,40,66,0.424,0.7,0.528
+main,4,kmeans,False,40,45,0.444,0.5,0.471
+main,4,gmm,False,40,29,0.586,0.425,0.493
+main,4,hmm,False,40,55,0.436,0.6,0.505
+mu,2,kmeans,False,40,193,0.155,0.75,0.258
+mu,2,gmm,False,40,65,0.369,0.6,0.457
+mu,2,hmm,False,40,227,0.154,0.875,0.262
+mu,3,kmeans,False,40,46,0.5,0.575,0.535
+mu,3,gmm,False,40,49,0.469,0.575,0.517
+mu,3,hmm,False,40,56,0.429,0.6,0.5
+mu,4,kmeans,False,40,46,0.5,0.575,0.535
+mu,4,gmm,False,40,22,0.636,0.35,0.452
+mu,4,hmm,False,40,56,0.429,0.6,0.5

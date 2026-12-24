@@ -1,0 +1,10 @@
+condition,episode,first End_Date,last End_Date,epochs,share S1,share S2,share S3,start state,end state,ends where it started,state changes
+normal,normal 1996-1997,1996-02-01,1997-07-28,76,0.895,0.105,0.0,S1,S1,yes,4
+bubble,bubble 1998,1997-08-04,1998-07-10,48,0.75,0.146,0.104,S1,S1,yes,5
+crisis,crisis 1998,1998-07-17,1998-09-28,11,0.273,0.364,0.364,S1,S3,no,2
+recovery,recovery 1998,1998-10-05,1998-12-01,9,0.0,0.556,0.444,S2,S2,yes,2
+unclassified,unclassified 1998-1998,1998-12-08,1998-12-08,1,0.0,1.0,0.0,S2,S2,yes,0
+normal,normal 1998-1999,1998-12-15,1999-04-06,16,0.188,0.812,0.0,S2,S1,no,1
+bubble,"bubble Dot-com crash, 9/11, 2002 bear low",1999-04-13,2000-03-23,49,0.49,0.51,0.0,S1,S2,no,9
+crisis,"crisis Dot-com crash, 9/11, 2002 bear low",2000-03-30,2002-11-01,131,0.0,0.244,0.756,S2,S3,no,21
+recovery,"recovery Dot-com crash, 9/11, 2002 bear low",2002-11-08,2002-12-31,8,0.0,0.0,1.0,S3,S3,yes,0

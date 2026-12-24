@@ -1,0 +1,10 @@
+k,measure,epochs,rho risk score
+2,mu,114,0.96
+2,Markowitz_Risk,114,0.808
+2,GARCH_Volatility,114,0.719
+3,mu,114,0.952
+3,Markowitz_Risk,114,0.857
+3,GARCH_Volatility,114,0.772
+4,mu,114,0.95
+4,Markowitz_Risk,114,0.847
+4,GARCH_Volatility,114,0.771

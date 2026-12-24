@@ -1,0 +1,6 @@
+quantity,SP500 1M,SP500 1Q,AI 1M,AI 1Q,TECH_DOTCOM 1M,TECH_DOTCOM 1Q
+epochs,1299,430,291,94,349,114
+transition steps (epochs),"1, 5","1, 5","1, 5","1, 5","1, 5","1, 5"
+features,12,12,12,12,12,12
+principal components (95% of the variance),6,7,7,5,6,7
+skipped cells (a state has no epochs),none,none,none,none,none,none

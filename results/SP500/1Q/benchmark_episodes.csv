@@ -1,0 +1,17 @@
+episode,condition,segments,epochs,first End_Date,last End_Date,censored,reaches S3 gmm k3,reaches S1 gmm k3,end state gmm k3,reaches S3 mu-only gmm k3,reaches S1 mu-only gmm k3,end state mu-only gmm k3
+"crisis Dot-com crash, 9/11, 2002 bear low",crisis,1,30,2001-04-06,2003-01-03,starts with the sample,False,True,S2,False,True,S2
+"recovery Dot-com crash, 9/11, 2002 bear low",recovery,1,75,2003-01-27,2007-06-25,,False,True,S2,False,True,S1
+crisis Lehman,crisis,1,28,2007-10-10,2009-05-20,,True,False,S3,True,False,S3
+recovery Lehman,recovery,3,39,2009-06-11,2013-04-26,,False,True,S2,True,True,S2
+crisis Flash crash,crisis,1,8,2010-05-04,2010-10-01,,True,False,S3,True,False,S3
+recovery Flash crash,recovery,1,3,2010-10-22,2010-12-06,,False,False,S2,True,False,S2
+crisis US downgrade,crisis,1,12,2011-05-06,2011-12-30,,True,False,S3,True,False,S3
+recovery US downgrade,recovery,1,4,2012-01-24,2012-03-28,,True,True,S1,True,True,S1
+crisis 2018,crisis,1,9,2018-09-26,2019-03-21,,False,True,S2,False,True,S2
+recovery 2018,recovery,1,3,2019-04-11,2019-05-24,,False,True,S1,False,True,S1
+crisis COVID,crisis,1,6,2020-03-04,2020-06-19,,True,False,S3,True,False,S3
+recovery COVID,recovery,1,4,2020-07-13,2020-09-15,,True,False,S2,True,False,S2
+crisis 2022,crisis,1,18,2022-01-05,2023-01-11,,True,True,S3,True,True,S3
+recovery 2022,recovery,1,19,2023-02-02,2024-03-01,,False,True,S1,False,True,S1
+crisis Tariff shock,crisis,1,6,2025-03-10,2025-06-26,,True,True,S3,True,True,S3
+recovery Tariff shock,recovery,1,2,2025-07-18,2025-08-08,,False,True,S1,False,True,S1

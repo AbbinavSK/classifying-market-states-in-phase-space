@@ -1,0 +1,18 @@
+\begin{table}[ht]
+\caption{Precision, recall and F1 of the state with the highest mean correlation (Sk) against the VIX crisis epochs (VIX close above 30 on the epoch's last trading day) of the S\&P~500 at 1M for every clustering algorithm and number of states $k$, with the states clustered from the 12 features or from $\mu$ alone.}\label{tab:f1-all-1M}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrrrr}
+\toprule
+\textbf{$k$} & \textbf{Algorithm} & \textbf{Precision} & \textbf{Recall} & \textbf{F1 (features)} & \textbf{F1 ($\mu$)} \\
+\midrule
+2 & K-means & 0.219 & 0.764 & 0.341 & 0.337 \\
+2 & Gaussian mixture & 0.287 & 0.878 & 0.433 & 0.343 \\
+2 & HMM & 0.254 & 0.935 & 0.399 & 0.318 \\
+3 & K-means & 0.517 & 0.488 & 0.502 & 0.400 \\
+3 & Gaussian mixture & 0.582 & 0.724 & 0.645 & 0.453 \\
+3 & HMM & 0.360 & 0.846 & 0.505 & 0.340 \\
+4 & K-means & 0.526 & 0.415 & 0.464 & 0.466 \\
+4 & Gaussian mixture & 0.524 & 0.626 & 0.570 & 0.485 \\
+4 & HMM & 0.410 & 0.699 & 0.517 & 0.483 \\
+\botrule
+\end{tabular*}
+\end{table}

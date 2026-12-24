@@ -1,0 +1,17 @@
+\begin{table}[ht]
+\caption{Granger $F$-tests between the phase space risk score of the S\&P~500 ($k = 3$) and the VIX close on the epoch's last trading day, in both directions. Both series are taken at every 5th epoch, so consecutive windows share no trading days, and in levels; a lag is one such step (25 trading days at 1M, 75 trading days at 1Q). The score is in-sample.}\label{tab:granger}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule
+\textbf{Scale} & \textbf{Lag} & \textbf{Observations} & \textbf{\hd{F score\\to VIX}} & \textbf{\hd{$p$ score\\to VIX}} & \textbf{\hd{F VIX\\to score}} & \textbf{\hd{$p$ VIX\\to score}} \\
+\midrule
+1M & 1 & 259 & 0.18 & 0.669 & 12.18 & $<$0.001 \\
+1M & 2 & 258 & 0.07 & 0.933 & 9.44 & $<$0.001 \\
+1M & 3 & 257 & 0.41 & 0.747 & 7.88 & $<$0.001 \\
+1M & 4 & 256 & 0.43 & 0.784 & 6.52 & $<$0.001 \\
+1Q & 1 & 85 & 0.99 & 0.322 & 2.38 & 0.127 \\
+1Q & 2 & 84 & 0.67 & 0.515 & 2.54 & 0.085 \\
+1Q & 3 & 83 & 0.54 & 0.657 & 1.91 & 0.135 \\
+1Q & 4 & 82 & 0.49 & 0.741 & 1.81 & 0.136 \\
+\botrule
+\end{tabular*}
+\end{table}

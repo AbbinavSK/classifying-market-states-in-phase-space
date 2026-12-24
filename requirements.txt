@@ -1,0 +1,18 @@
+# Python 3.13.5; every package pinned to the version the results were produced with.
+# checks/preflight.py stops the run when an installed version differs from its pin.
+numpy==2.5.3
+pandas==3.0.6
+scipy==1.16.2
+matplotlib==3.11.2
+networkx==3.6.1
+cvxpy==1.7.3
+# scs: the solver of Markowitz_Risk, a dependency of cvxpy, pinned because the feature depends on its version
+scs==3.2.8
+arch==9.0.0
+ripser==0.6.14
+scikit-learn==1.7.1
+hmmlearn==0.3.3
+yfinance==1.0
+exchange_calendars==4.13.2
+requests==2.34.2
+lxml==5.3.0

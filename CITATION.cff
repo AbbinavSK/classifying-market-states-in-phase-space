@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Collective dynamics of market states in the eigen-entropy phase space: analysis code"
+type: software
+version: "1.0.0"
+license: MIT
+abstract: "Code, derived data and results of the study of S&P 500, AI-basket and dot-com-era market states in the eigen-entropy phase space of stock correlation matrices."
+keywords:
+  - eigen-entropy
+  - correlation matrices
+  - market states
+  - econophysics
+  - complex systems
+repository-code: "https://github.com/AbbinavSK/classifying-market-states-in-phase-space"
+authors:
+  - family-names: "Sankar Kailasam"
+    given-names: "Abbinav"
+  - family-names: "Raj"
+    given-names: "Priyanshu"
+  - family-names: "Srivastava"
+    given-names: "Khushboo"
+  - family-names: "Pharasi"
+    given-names: "Hirdesh K."
+  - family-names: "Chakraborti"
+    given-names: "Anirban"
+preferred-citation:
+  type: article
+  title: "Collective dynamics of market states in the eigen-entropy phase space"
+  authors:
+    - family-names: "Sankar Kailasam"
+      given-names: "Abbinav"
+    - family-names: "Raj"
+      given-names: "Priyanshu"
+    - family-names: "Srivastava"
+      given-names: "Khushboo"
+    - family-names: "Pharasi"
+      given-names: "Hirdesh K."
+    - family-names: "Chakraborti"
+      given-names: "Anirban"
+  year: 2026

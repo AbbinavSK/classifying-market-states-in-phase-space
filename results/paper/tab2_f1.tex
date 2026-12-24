@@ -1,0 +1,11 @@
+\begin{table}[ht]
+\caption{Precision, recall and F1 of S3, the state with the highest mean correlation, against the VIX crisis epochs of the S\&P~500 (VIX close above 30 on the epoch's last trading day), with the states clustered from the 12 features or from $\mu$ alone. Out of sample: the states refitted on the epochs before each calendar year from 2018 on, with the labels of every test year pooled before one F1 is computed (Supplementary Table~\ref{S-tab:oos}).}\label{tab:f1}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}lrrrrrr}
+\toprule
+\textbf{Scale} & \textbf{\hd{VIX crisis\\epochs}} & \textbf{Precision} & \textbf{Recall} & \textbf{F1 (features)} & \textbf{F1 ($\mu$)} & \textbf{\hd{F1 out of\\sample}} \\
+\midrule
+1M & 123 & 0.582 & 0.724 & 0.645 & 0.453 & 0.511 \\
+1Q & 40 & 0.480 & 0.600 & 0.533 & 0.517 & 0.455 \\
+\botrule
+\end{tabular*}
+\end{table}

@@ -1,0 +1,6 @@
+quantity,value
+epochs,114
+transition steps (epochs),"1, 5"
+features,12
+principal components (95% of the variance),7
+skipped cells (a state has no epochs),none

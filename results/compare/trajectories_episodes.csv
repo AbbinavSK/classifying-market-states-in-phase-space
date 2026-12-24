@@ -1,0 +1,94 @@
+Scale,Market,condition,episode,first End_Date,last End_Date,epochs,share S1,share S2,share S3,start state,end state,ends where it started,state changes
+1M,SP500,crisis,"crisis Dot-com crash, 9/11, 2002 bear low",2001-02-02,2002-11-06,89,0.326,0.494,0.18,S2,S2,yes,18
+1M,SP500,recovery,"recovery Dot-com crash, 9/11, 2002 bear low",2002-11-13,2007-06-12,231,0.81,0.182,0.009,S2,S1,no,24
+1M,SP500,bubble,bubble Lehman,2007-06-19,2007-10-04,16,0.125,0.875,0.0,S2,S2,yes,2
+1M,SP500,crisis,crisis Lehman,2007-10-11,2009-04-01,75,0.107,0.52,0.373,S1,S3,no,4
+1M,SP500,recovery,recovery Lehman,2009-04-08,2010-04-21,53,0.34,0.623,0.038,S3,S1,no,10
+1M,SP500,crisis,crisis Flash crash,2010-04-28,2010-07-30,14,0.143,0.214,0.643,S1,S2,no,3
+1M,SP500,recovery,recovery Flash crash,2010-08-06,2010-11-15,15,0.267,0.733,0.0,S2,S1,no,1
+1M,SP500,recovery,recovery Lehman,2010-11-22,2011-04-25,22,0.636,0.364,0.0,S1,S1,yes,4
+1M,SP500,crisis,crisis US downgrade,2011-05-02,2011-10-27,26,0.192,0.346,0.462,S1,S3,no,2
+1M,SP500,recovery,recovery US downgrade,2011-11-03,2012-03-08,18,0.278,0.278,0.444,S3,S1,no,2
+1M,SP500,recovery,recovery Lehman,2012-03-15,2013-04-08,54,0.519,0.463,0.019,S1,S1,yes,16
+1M,SP500,normal,normal 2013-2017,2013-04-15,2017-09-29,226,0.367,0.571,0.062,S2,S1,no,53
+1M,SP500,bubble,bubble 2018,2017-10-06,2018-09-13,48,0.646,0.146,0.208,S1,S1,yes,12
+1M,SP500,crisis,crisis 2018,2018-09-20,2019-01-24,18,0.167,0.5,0.333,S1,S3,no,4
+1M,SP500,recovery,recovery 2018,2019-01-31,2019-05-06,14,0.429,0.571,0.0,S2,S1,no,3
+1M,SP500,bubble,bubble COVID,2019-05-13,2020-02-12,39,0.385,0.59,0.026,S2,S1,no,11
+1M,SP500,crisis,crisis COVID,2020-02-20,2020-04-17,9,0.111,0.0,0.889,S1,S3,no,1
+1M,SP500,recovery,recovery COVID,2020-04-24,2020-08-25,18,0.167,0.222,0.611,S3,S1,no,2
+1M,SP500,unclassified,unclassified 2020-2020,2020-09-01,2020-09-01,1,1.0,0.0,0.0,S1,S1,yes,0
+1M,SP500,normal,normal 2020-2021,2020-09-09,2021-01-11,18,0.222,0.778,0.0,S2,S1,no,1
+1M,SP500,unclassified,unclassified 2021-2021,2021-01-19,2021-01-19,1,1.0,0.0,0.0,S1,S1,yes,0
+1M,SP500,bubble,bubble 2022,2021-01-26,2021-12-30,48,0.646,0.312,0.042,S1,S2,no,13
+1M,SP500,crisis,crisis 2022,2022-01-06,2022-11-07,43,0.0,0.581,0.419,S2,S2,yes,6
+1M,SP500,recovery,recovery 2022,2022-11-14,2024-01-26,61,0.492,0.508,0.0,S2,S1,no,7
+1M,SP500,unclassified,unclassified 2024-2024,2024-02-02,2024-02-02,1,1.0,0.0,0.0,S1,S1,yes,0
+1M,SP500,normal,normal 2024-2024,2024-02-09,2024-03-04,4,1.0,0.0,0.0,S1,S1,yes,0
+1M,SP500,bubble,bubble Tariff shock,2024-03-11,2025-02-18,48,0.562,0.438,0.0,S1,S1,yes,10
+1M,SP500,crisis,crisis Tariff shock,2025-02-25,2025-05-07,11,0.273,0.273,0.455,S1,S3,no,2
+1M,SP500,recovery,recovery Tariff shock,2025-05-14,2025-07-07,8,0.25,0.75,0.0,S2,S1,no,1
+1M,SP500,unclassified,unclassified 2025-2025,2025-07-14,2025-07-14,1,1.0,0.0,0.0,S1,S1,yes,0
+1M,SP500,normal,normal 2025-2026,2025-07-21,2026-11-24,69,0.928,0.072,0.0,S1,S2,no,3
+1M,AI,bubble,bubble 2022,2021-02-17,2021-12-30,45,0.356,0.489,0.156,S2,S2,yes,12
+1M,AI,crisis,crisis 2022,2022-01-06,2022-11-07,43,0.0,0.209,0.791,S2,S3,no,3
+1M,AI,recovery,recovery 2022,2022-11-14,2024-01-26,61,0.393,0.508,0.098,S3,S2,no,17
+1M,AI,unclassified,unclassified 2024-2024,2024-02-02,2024-02-02,1,1.0,0.0,0.0,S1,S1,yes,0
+1M,AI,normal,normal 2024-2024,2024-02-09,2024-03-04,4,1.0,0.0,0.0,S1,S1,yes,0
+1M,AI,bubble,bubble Tariff shock,2024-03-11,2025-02-18,48,0.458,0.396,0.146,S1,S2,no,7
+1M,AI,crisis,crisis Tariff shock,2025-02-25,2025-05-07,11,0.091,0.273,0.636,S2,S3,no,3
+1M,AI,recovery,recovery Tariff shock,2025-05-14,2025-07-07,8,0.5,0.125,0.375,S3,S1,no,3
+1M,AI,unclassified,unclassified 2025-2025,2025-07-14,2025-07-14,1,1.0,0.0,0.0,S1,S1,yes,0
+1M,AI,normal,normal 2025-2026,2025-07-21,2026-11-24,69,0.449,0.507,0.043,S1,S3,no,12
+1M,TECH_DOTCOM,normal,normal 1996-1997,1996-02-01,1997-07-28,76,0.895,0.105,0.0,S1,S1,yes,4
+1M,TECH_DOTCOM,bubble,bubble 1998,1997-08-04,1998-07-10,48,0.75,0.146,0.104,S1,S1,yes,5
+1M,TECH_DOTCOM,crisis,crisis 1998,1998-07-17,1998-09-28,11,0.273,0.364,0.364,S1,S3,no,2
+1M,TECH_DOTCOM,recovery,recovery 1998,1998-10-05,1998-12-01,9,0.0,0.556,0.444,S2,S2,yes,2
+1M,TECH_DOTCOM,unclassified,unclassified 1998-1998,1998-12-08,1998-12-08,1,0.0,1.0,0.0,S2,S2,yes,0
+1M,TECH_DOTCOM,normal,normal 1998-1999,1998-12-15,1999-04-06,16,0.188,0.812,0.0,S2,S1,no,1
+1M,TECH_DOTCOM,bubble,"bubble Dot-com crash, 9/11, 2002 bear low",1999-04-13,2000-03-23,49,0.49,0.51,0.0,S1,S2,no,9
+1M,TECH_DOTCOM,crisis,"crisis Dot-com crash, 9/11, 2002 bear low",2000-03-30,2002-11-01,131,0.0,0.244,0.756,S2,S3,no,21
+1M,TECH_DOTCOM,recovery,"recovery Dot-com crash, 9/11, 2002 bear low",2002-11-08,2002-12-31,8,0.0,0.0,1.0,S3,S3,yes,0
+1Q,SP500,crisis,"crisis Dot-com crash, 9/11, 2002 bear low",2001-04-06,2003-01-03,30,0.6,0.4,0.0,S1,S2,no,3
+1Q,SP500,recovery,"recovery Dot-com crash, 9/11, 2002 bear low",2003-01-27,2007-06-25,75,0.68,0.32,0.0,S2,S2,yes,18
+1Q,SP500,bubble,bubble Lehman,2007-07-17,2007-09-19,4,0.0,1.0,0.0,S2,S2,yes,0
+1Q,SP500,crisis,crisis Lehman,2007-10-10,2009-05-20,28,0.0,0.607,0.393,S2,S3,no,1
+1Q,SP500,recovery,recovery Lehman,2009-06-11,2010-04-13,15,0.067,0.933,0.0,S2,S2,yes,2
+1Q,SP500,crisis,crisis Flash crash,2010-05-04,2010-10-01,8,0.0,0.125,0.875,S2,S3,no,1
+1Q,SP500,recovery,recovery Flash crash,2010-10-22,2010-12-06,3,0.0,1.0,0.0,S2,S2,yes,0
+1Q,SP500,recovery,recovery Lehman,2010-12-28,2011-04-14,6,0.5,0.5,0.0,S2,S2,yes,2
+1Q,SP500,crisis,crisis US downgrade,2011-05-06,2011-12-30,12,0.0,0.417,0.583,S2,S3,no,1
+1Q,SP500,recovery,recovery US downgrade,2012-01-24,2012-03-28,4,0.25,0.25,0.5,S3,S1,no,2
+1Q,SP500,recovery,recovery Lehman,2012-04-19,2013-04-26,18,0.278,0.722,0.0,S2,S2,yes,4
+1Q,SP500,normal,normal 2013-2017,2013-05-17,2017-11-02,76,0.592,0.355,0.053,S2,S1,no,13
+1Q,SP500,bubble,bubble 2018,2017-11-24,2018-09-05,14,0.571,0.429,0.0,S1,S1,yes,2
+1Q,SP500,crisis,crisis 2018,2018-09-26,2019-03-21,9,0.333,0.667,0.0,S1,S2,no,3
+1Q,SP500,recovery,recovery 2018,2019-04-11,2019-05-24,3,1.0,0.0,0.0,S1,S1,yes,0
+1Q,SP500,bubble,bubble COVID,2019-06-17,2020-02-11,12,0.667,0.333,0.0,S1,S1,yes,2
+1Q,SP500,crisis,crisis COVID,2020-03-04,2020-06-19,6,0.0,0.0,1.0,S3,S3,yes,0
+1Q,SP500,recovery,recovery COVID,2020-07-13,2020-09-15,4,0.0,0.75,0.25,S3,S2,no,1
+1Q,SP500,normal,normal 2020-2021,2020-10-06,2021-02-16,7,0.714,0.286,0.0,S1,S1,yes,2
+1Q,SP500,bubble,bubble 2022,2021-03-09,2021-12-14,14,1.0,0.0,0.0,S1,S1,yes,0
+1Q,SP500,crisis,crisis 2022,2022-01-05,2023-01-11,18,0.056,0.5,0.444,S1,S3,no,6
+1Q,SP500,recovery,recovery 2022,2023-02-02,2024-03-01,19,0.895,0.105,0.0,S2,S1,no,1
+1Q,SP500,unclassified,unclassified 2024-2024,2024-03-22,2024-03-22,1,1.0,0.0,0.0,S1,S1,yes,0
+1Q,SP500,bubble,bubble Tariff shock,2024-04-15,2025-02-14,15,1.0,0.0,0.0,S1,S1,yes,0
+1Q,SP500,crisis,crisis Tariff shock,2025-03-10,2025-06-26,6,0.333,0.0,0.667,S1,S3,no,1
+1Q,SP500,recovery,recovery Tariff shock,2025-07-18,2025-08-08,2,1.0,0.0,0.0,S1,S1,yes,0
+1Q,SP500,normal,normal 2025-2026,2025-08-29,2026-11-09,21,1.0,0.0,0.0,S1,S1,yes,0
+1Q,AI,bubble,bubble 2022,2021-04-21,2021-12-14,12,0.5,0.5,0.0,S2,S1,no,1
+1Q,AI,crisis,crisis 2022,2022-01-05,2023-01-11,18,0.111,0.0,0.889,S1,S3,no,1
+1Q,AI,recovery,recovery 2022,2023-02-02,2024-03-01,19,0.789,0.0,0.211,S3,S1,no,1
+1Q,AI,unclassified,unclassified 2024-2024,2024-03-22,2024-03-22,1,1.0,0.0,0.0,S1,S1,yes,0
+1Q,AI,bubble,bubble Tariff shock,2024-04-15,2025-02-14,15,0.667,0.333,0.0,S1,S1,yes,2
+1Q,AI,crisis,crisis Tariff shock,2025-03-10,2025-06-26,6,0.167,0.167,0.667,S1,S3,no,2
+1Q,AI,recovery,recovery Tariff shock,2025-07-18,2025-08-08,2,0.5,0.5,0.0,S2,S1,no,1
+1Q,AI,normal,normal 2025-2026,2025-08-29,2026-11-09,21,0.524,0.476,0.0,S1,S2,no,1
+1Q,TECH_DOTCOM,normal,normal 1996-1997,1996-04-04,1997-08-15,24,1.0,0.0,0.0,S1,S1,yes,0
+1Q,TECH_DOTCOM,bubble,bubble 1998,1997-09-08,1998-07-09,15,0.733,0.267,0.0,S1,S1,yes,2
+1Q,TECH_DOTCOM,crisis,crisis 1998,1998-07-30,1998-11-13,6,0.167,0.333,0.5,S1,S3,no,2
+1Q,TECH_DOTCOM,recovery,recovery 1998,1998-12-07,1998-12-29,2,0.0,1.0,0.0,S2,S2,yes,0
+1Q,TECH_DOTCOM,normal,normal 1999-1999,1999-01-21,1999-04-19,5,0.0,1.0,0.0,S2,S2,yes,0
+1Q,TECH_DOTCOM,unclassified,unclassified 1999-1999,1999-05-10,1999-05-10,1,1.0,0.0,0.0,S1,S1,yes,0
+1Q,TECH_DOTCOM,bubble,"bubble Dot-com crash, 9/11, 2002 bear low",1999-06-01,2000-03-08,14,0.286,0.714,0.0,S1,S2,no,1
+1Q,TECH_DOTCOM,crisis,"crisis Dot-com crash, 9/11, 2002 bear low",2000-03-29,2002-12-30,47,0.0,0.234,0.766,S2,S3,no,7

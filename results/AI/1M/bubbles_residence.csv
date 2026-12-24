@@ -1,0 +1,7 @@
+basket,state,runs,mean days,median days,longest days
+TECH_DOTCOM,S1,10,67.0,60.0,145
+TECH_DOTCOM,S2,22,21.6,15.0,90
+TECH_DOTCOM,S3,14,42.9,25.0,175
+AI,S1,20,26.0,20.0,95
+AI,S2,29,20.7,15.0,110
+AI,S3,10,33.5,20.0,115

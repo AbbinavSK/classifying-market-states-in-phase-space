@@ -1,0 +1,9 @@
+condition,episode,first End_Date,last End_Date,epochs,share S1,share S2,share S3,start state,end state,ends where it started,state changes
+bubble,bubble 2022,2021-04-21,2021-12-14,12,0.5,0.5,0.0,S2,S1,no,1
+crisis,crisis 2022,2022-01-05,2023-01-11,18,0.111,0.0,0.889,S1,S3,no,1
+recovery,recovery 2022,2023-02-02,2024-03-01,19,0.789,0.0,0.211,S3,S1,no,1
+unclassified,unclassified 2024-2024,2024-03-22,2024-03-22,1,1.0,0.0,0.0,S1,S1,yes,0
+bubble,bubble Tariff shock,2024-04-15,2025-02-14,15,0.667,0.333,0.0,S1,S1,yes,2
+crisis,crisis Tariff shock,2025-03-10,2025-06-26,6,0.167,0.167,0.667,S1,S3,no,2
+recovery,recovery Tariff shock,2025-07-18,2025-08-08,2,0.5,0.5,0.0,S2,S1,no,1
+normal,normal 2025-2026,2025-08-29,2026-11-09,21,0.524,0.476,0.0,S1,S2,no,1

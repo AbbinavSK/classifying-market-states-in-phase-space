@@ -1,0 +1,16 @@
+outputs/
+*.gif
+.ipynb_checkpoints/
+__pycache__/
+.superpowers/
+/paper/
+*.log
+/archive/
+# Yahoo Finance prices are not redistributed: run.py --download rebuilds them from the universe records
+data/raw/*_ClosingPrice_*.csv
+data/raw/Index_Close*.csv
+data/raw/VIX.csv
+# the reference papers are cited in docs/references.md, not shipped
+docs/references/
+# the internal writing plan of the paper, kept out of the public repository
+docs/manuscript.md

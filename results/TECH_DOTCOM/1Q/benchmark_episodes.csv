@@ -1,0 +1,4 @@
+episode,condition,segments,epochs,first End_Date,last End_Date,censored,reaches S3 gmm k3,reaches S1 gmm k3,end state gmm k3,reaches S3 mu-only gmm k3,reaches S1 mu-only gmm k3,end state mu-only gmm k3
+crisis 1998,crisis,1,6,1998-07-30,1998-11-13,,True,True,S3,False,True,S2
+recovery 1998,recovery,1,2,1998-12-07,1998-12-29,,False,False,S2,False,True,S1
+"crisis Dot-com crash, 9/11, 2002 bear low",crisis,1,47,2000-03-29,2002-12-30,ends with the sample,True,False,S3,True,True,S3

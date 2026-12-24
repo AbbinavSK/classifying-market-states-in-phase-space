@@ -1,0 +1,1358 @@
+ticker,name,country,industry,dollar_volume,column,included,reason
+AAL,American Airlines Group Inc. Common Stock,United States,Airlines,,TECH_AAL,False,industry_not_in_rule
+AAON,AAON Inc. Common Stock,United States,Building Products & Equipment,,TECH_AAON,False,industry_not_in_rule
+AAP,Advance Auto Parts Inc.,United States,Auto Parts,,TECH_AAP,False,industry_not_in_rule
+AAPL,Apple Inc. Common Stock,United States,Consumer Electronics,103737889.29539919,TECH_AAPL,True,
+AB,AllianceBernstein Holding L.P.  Units,United States,Asset Management,,TECH_AB,False,industry_not_in_rule
+ABCB,Ameris Bancorp Common Stock,United States,Banks - Regional,,TECH_ABCB,False,industry_not_in_rule
+ABM,ABM Industries Incorporated Common Stock,United States,Specialty Business Services,,TECH_ABM,False,industry_not_in_rule
+ABT,Abbott Laboratories Common Stock,United States,Medical Devices,,TECH_ABT,False,industry_not_in_rule
+ABXL,Abacus Global Management Inc. 9.875% Fixed Rate Senior Notes due 2028,United States,,,TECH_ABXL,False,industry_not_in_rule
+ACAD,ACADIA Pharmaceuticals Inc. Common Stock,United States,Biotechnology,,TECH_ACAD,False,industry_not_in_rule
+ACGL,Arch Capital Group Ltd. Common Stock,Bermuda,Insurance - Diversified,,TECH_ACGL,False,industry_not_in_rule
+ACGLN,Arch Capital Group Ltd. Depositary Shares each Representing a 1/1000th Interest in a 4.550% Non-Cumulative Preferred Share Series G,Bermuda,Insurance - Diversified,,TECH_ACGLN,False,industry_not_in_rule
+ACGLO,Arch Capital Group Ltd. Depositary Shares Each Representing 1/1000th Interest in a Share of 5.45% Non-Cumulative Preferred Shares Series F,Bermuda,Insurance - Diversified,,TECH_ACGLO,False,industry_not_in_rule
+ACHC,Acadia Healthcare Company Inc. Common Stock,United States,Medical Care Facilities,,TECH_ACHC,False,industry_not_in_rule
+ACIW,ACI Worldwide Inc. Common Stock,United States,Software - Infrastructure,895621.2581062317,TECH_ACIW,True,
+AD,Array Digital Infrastructure Inc. Common Shares,United States,Telecom Services,1206115.625,TECH_AD,True,
+ADAMI,Adamas Trust Inc. 9.125% Senior Notes Due 2029,United States,,,TECH_ADAMI,False,industry_not_in_rule
+ADAML,Adamas Trust Inc. 6.875% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock $0.01 par value per share,United States,REIT - Mortgage,,TECH_ADAML,False,industry_not_in_rule
+ADAMM,Adamas Trust Inc. 7.875% Series E Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_ADAMM,False,industry_not_in_rule
+ADAMN,Adamas Trust Inc. 8.00% Series D Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_ADAMN,False,industry_not_in_rule
+ADAMZ,Adamas Trust Inc. 7.000% Series G Cumulative Redeemable Preferred Stock $0.01 par value per share,United States,REIT - Mortgage,,TECH_ADAMZ,False,industry_not_in_rule
+ADBE,Adobe Inc. Common Stock,United States,Software - Application,111228231.875,TECH_ADBE,True,
+ADC,Agree Realty Corporation Common Stock,United States,REIT - Retail,,TECH_ADC,False,industry_not_in_rule
+ADI,Analog Devices Inc. Common Stock,United States,Semiconductors,19568775.625,TECH_ADI,True,
+ADM,Archer-Daniels-Midland Company Common Stock,United States,Farm Products,,TECH_ADM,False,industry_not_in_rule
+ADMA,ADMA Biologics Inc Common Stock,United States,Biotechnology,,TECH_ADMA,False,industry_not_in_rule
+ADP,Automatic Data Processing Inc. Common Stock,United States,Software - Application,29352254.330020763,TECH_ADP,True,
+ADSK,Autodesk Inc. Common Stock,United States,Software - Application,19253110.0,TECH_ADSK,True,
+AEE,Ameren Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_AEE,False,industry_not_in_rule
+AEG,Aegon Ltd. New York Registry Shares,Netherlands,Insurance - Diversified,,TECH_AEG,False,industry_not_in_rule
+AEIS,Advanced Energy Industries Inc. Common Stock,United States,Electrical Equipment & Parts,,TECH_AEIS,False,industry_not_in_rule
+AEM,Agnico Eagle Mines Limited Common Stock,Canada,Gold,,TECH_AEM,False,industry_not_in_rule
+AEO,American Eagle Outfitters Inc. Common Stock,United States,Apparel Retail,,TECH_AEO,False,industry_not_in_rule
+AEP,American Electric Power Company Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_AEP,False,industry_not_in_rule
+AFG,American Financial Group Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_AFG,False,industry_not_in_rule
+AFL,AFLAC Incorporated Common Stock,United States,Insurance - Life,,TECH_AFL,False,industry_not_in_rule
+AG,First Majestic Silver Corp. Ordinary Shares (Canada),Canada,Silver,,TECH_AG,False,industry_not_in_rule
+AGCO,AGCO Corporation Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_AGCO,False,industry_not_in_rule
+AGM,Federal Agricultural Mortgage Corporation Common Stock,United States,Credit Services,,TECH_AGM,False,industry_not_in_rule
+AGNCL,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.75% Series G Fixed-Rate Reset Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_AGNCL,False,industry_not_in_rule
+AGNCM,AGNC Investment Corp. Depositary Shares rep 6.875% Series D Fixed-to-Floating Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_AGNCM,False,industry_not_in_rule
+AGNCN,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.00% Series C Fixed-To-Floating Rate Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_AGNCN,False,industry_not_in_rule
+AGNCO,AGNC Investment Corp. Depositary Shares each representing a 1/1000th interest in a share of 6.50% Series E Fixed-to-Floating Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_AGNCO,False,industry_not_in_rule
+AGNCP,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 6.125% Series F Fixed-to-Floating Rate Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_AGNCP,False,industry_not_in_rule
+AGNCZ,AGNC Investment Corp. Depositary Shares Each Representing a 1/1000th Interest in a Share of 8.75% Series H Fixed-Rate Cumulative Redeemable Preferred Stock,United States,REIT - Mortgage,,TECH_AGNCZ,False,industry_not_in_rule
+AGX,Argan Inc. Common Stock,United States,Engineering & Construction,,TECH_AGX,False,industry_not_in_rule
+AGYS,Agilysys Inc. Common Stock (DE),United States,Software - Application,2141526.25,TECH_AGYS,True,
+AIG,American International Group Inc. New Common Stock,United States,Insurance - Diversified,,TECH_AIG,False,industry_not_in_rule
+AIIR,Air Global PLC Ordinary Shares,United Arab Emirates,Tobacco,,TECH_AIIR,False,industry_not_in_rule
+AIN,Albany International Corporation Common Stock,United States,Textile Manufacturing,,TECH_AIN,False,industry_not_in_rule
+AIR,AAR Corp. Common Stock,United States,Aerospace & Defense,,TECH_AIR,False,industry_not_in_rule
+AIT,Applied Industrial Technologies Inc. Common Stock,United States,Industrial Distribution,,TECH_AIT,False,industry_not_in_rule
+AJG,Arthur J. Gallagher & Co. Common Stock,United States,Insurance Brokers,,TECH_AJG,False,industry_not_in_rule
+AKR,Acadia Realty Trust Common Stock,United States,REIT - Retail,,TECH_AKR,False,industry_not_in_rule
+ALB,Albemarle Corporation Common Stock,United States,Specialty Chemicals,,TECH_ALB,False,industry_not_in_rule
+ALG,Alamo Group Inc. Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_ALG,False,industry_not_in_rule
+ALK,Alaska Air Group Inc. Common Stock,United States,Airlines,,TECH_ALK,False,industry_not_in_rule
+ALKS,Alkermes plc Ordinary Shares,Ireland,Drug Manufacturers - Specialty & Generic,,TECH_ALKS,False,industry_not_in_rule
+ALL,Allstate Corporation (The) Common Stock,United States,Insurance - Property & Casualty,,TECH_ALL,False,industry_not_in_rule
+ALM,Almonty Industries Inc. Common Shares,Canada,Other Industrial Metals & Mining,,TECH_ALM,False,industry_not_in_rule
+ALNT,Allient Inc. Common Stock,United States,Electronic Components,20938.281247615814,TECH_ALNT,False,below_top_n
+ALV,Autoliv Inc. Common Stock,Sweden,Auto Parts,,TECH_ALV,False,industry_not_in_rule
+ALVO,Alvotech Ordinary Shares,Luxembourg,Drug Manufacturers - Specialty & Generic,,TECH_ALVO,False,industry_not_in_rule
+ALX,Alexander's Inc. Common Stock,United States,REIT - Retail,,TECH_ALX,False,industry_not_in_rule
+AMAT,Applied Materials Inc. Common Stock,United States,Semiconductor Equipment & Materials,169845299.375,TECH_AMAT,True,
+AMBP,Ardagh Metal Packaging S.A. Ordinary Shares,,Packaging & Containers,,TECH_AMBP,False,industry_not_in_rule
+AMD,Advanced Micro Devices Inc. Common Stock,United States,Semiconductors,28935447.5,TECH_AMD,True,
+AME,AMETEK Inc.,United States,Specialty Industrial Machinery,,TECH_AME,False,industry_not_in_rule
+AMG,Affiliated Managers Group Inc. Common Stock,United States,Asset Management,,TECH_AMG,False,industry_not_in_rule
+AMGN,Amgen Inc. Common Stock,United States,Drug Manufacturers - General,,TECH_AMGN,False,industry_not_in_rule
+AMN,AMN Healthcare Services Inc,United States,Medical Care Facilities,,TECH_AMN,False,industry_not_in_rule
+AMP,Ameriprise Financial Inc. Common Stock,United States,Asset Management,,TECH_AMP,False,industry_not_in_rule
+AMPL,Amplitude Inc. Class A Common Stock,United States,Software - Application,,TECH_AMPL,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+AMRX,Amneal Pharmaceuticals Inc. Class A Common Stock,United States,Drug Manufacturers - Specialty & Generic,,TECH_AMRX,False,industry_not_in_rule
+AMSC,American Superconductor Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_AMSC,False,industry_not_in_rule
+AMT,American Tower Corporation (REIT) Common Stock,United States,REIT - Specialty,,TECH_AMT,False,industry_not_in_rule
+AN,AutoNation Inc. Common Stock,United States,Auto & Truck Dealerships,,TECH_AN,False,industry_not_in_rule
+ANDE,Andersons Inc. (The) Common Stock,United States,Food Distribution,,TECH_ANDE,False,industry_not_in_rule
+ANET,Arista Networks Inc. Common Stock,United States,Computer Hardware,,TECH_ANET,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+ANF,Abercrombie & Fitch Company Common Stock,United States,Apparel Retail,,TECH_ANF,False,industry_not_in_rule
+ANIP,ANI Pharmaceuticals Inc.,United States,Drug Manufacturers - Specialty & Generic,,TECH_ANIP,False,industry_not_in_rule
+AON,Aon plc Class A Ordinary Shares (Ireland),United States,Insurance Brokers,,TECH_AON,False,industry_not_in_rule
+AORT,Artivion Inc. Common Stock,United States,Medical Devices,,TECH_AORT,False,industry_not_in_rule
+AOS,A.O. Smith Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_AOS,False,industry_not_in_rule
+APA,APA Corporation Common Stock,United States,Oil & Gas E&P,,TECH_APA,False,industry_not_in_rule
+APD,Air Products and Chemicals Inc. Common Stock,United States,Specialty Chemicals,,TECH_APD,False,industry_not_in_rule
+APH,Amphenol Corporation Common Stock,United States,Electronic Components,3586482.4258232117,TECH_APH,True,
+APO,Apollo Global Management Inc. (New) Common Stock,United States,Asset Management,,TECH_APO,False,industry_not_in_rule
+APOS,Apollo Global Management Inc. 7.625% Fixed-Rate Resettable Junior Subordinated Notes due 2053,United States,,,TECH_APOS,False,industry_not_in_rule
+APTV,Aptiv PLC Ordinary Shares,United Kingdom,Auto Parts,,TECH_APTV,False,industry_not_in_rule
+ARCB,ArcBest Corporation Common Stock,United States,Trucking,,TECH_ARCB,False,industry_not_in_rule
+ARE,Alexandria Real Estate Equities Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_ARE,False,industry_not_in_rule
+AROC,Archrock Inc. Common Stock,United States,Oil & Gas Equipment & Services,,TECH_AROC,False,industry_not_in_rule
+ARR,ARMOUR Residential REIT Inc.,United States,REIT - Mortgage,,TECH_ARR,False,industry_not_in_rule
+ARW,Arrow Electronics Inc. Common Stock,United States,Electronics & Computer Distribution,14623776.875,TECH_ARW,True,
+ARWR,Arrowhead Pharmaceuticals Inc. Common Stock,United States,Biotechnology,,TECH_ARWR,False,industry_not_in_rule
+ASB,Associated Banc-Corp Common Stock,United States,Banks - Regional,,TECH_ASB,False,industry_not_in_rule
+ASH,Ashland Inc. Common Stock,United States,Specialty Chemicals,,TECH_ASH,False,industry_not_in_rule
+ASML,ASML Holding N.V. New York Registry Shares,Netherlands,Semiconductor Equipment & Materials,5873773.349874186,TECH_ASML,True,
+ASR,Grupo Aeroportuario del Sureste S.A. de C.V. Common Stock,Mexico,Airports & Air Services,,TECH_ASR,False,industry_not_in_rule
+ASTH,Astrana Health Inc. Common Stock,United States,Medical Care Facilities,,TECH_ASTH,False,industry_not_in_rule
+ATI,ATI Inc. Common Stock,United States,Metal Fabrication,,TECH_ATI,False,industry_not_in_rule
+ATLC,Atlanticus Holdings Corporation Common Stock,United States,Credit Services,,TECH_ATLC,False,industry_not_in_rule
+ATO,Atmos Energy Corporation Common Stock,United States,Utilities - Regulated Gas,,TECH_ATO,False,industry_not_in_rule
+ATR,AptarGroup Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_ATR,False,industry_not_in_rule
+ATRO,Astronics Corporation Common Stock,United States,Aerospace & Defense,,TECH_ATRO,False,industry_not_in_rule
+AU,AngloGold Ashanti PLC Ordinary Shares,South Africa,Gold,,TECH_AU,False,industry_not_in_rule
+AUB,Atlantic Union Bankshares Corporation Common Stock,United States,Banks - Regional,,TECH_AUB,False,industry_not_in_rule
+AUGO,Aura Minerals Inc. Common Shares,United States,Gold,,TECH_AUGO,False,industry_not_in_rule
+AUPH,Aurinia Pharmaceuticals Inc Ordinary Shares,Canada,Biotechnology,,TECH_AUPH,False,industry_not_in_rule
+AVA,Avista Corporation Common Stock,United States,Utilities - Diversified,,TECH_AVA,False,industry_not_in_rule
+AVNT,Avient Corporation Common Stock,United States,Specialty Chemicals,,TECH_AVNT,False,industry_not_in_rule
+AVT,Avnet Inc. Common Stock,United States,Electronics & Computer Distribution,13430995.625,TECH_AVT,True,
+AVY,Avery Dennison Corporation Common Stock,United States,Packaging & Containers,,TECH_AVY,False,industry_not_in_rule
+AWI,Armstrong World Industries Inc Common Stock,United States,Building Products & Equipment,,TECH_AWI,False,industry_not_in_rule
+AWR,American States Water Company Common Stock,United States,Utilities - Regulated Water,,TECH_AWR,False,industry_not_in_rule
+AXGN,Axogen Inc. Common Stock,United States,Medical Devices,,TECH_AXGN,False,industry_not_in_rule
+AXP,American Express Company Common Stock,United States,Credit Services,,TECH_AXP,False,industry_not_in_rule
+AYA,Aya Gold & Silver Inc. Common Shares,Canada,Silver,,TECH_AYA,False,industry_not_in_rule
+AYI,Acuity Inc. Common Stock,United States,Electrical Equipment & Parts,,TECH_AYI,False,industry_not_in_rule
+AZO,AutoZone Inc. Common Stock,United States,Auto Parts,,TECH_AZO,False,industry_not_in_rule
+AZTA,Azenta Inc.,United States,Medical Instruments & Supplies,,TECH_AZTA,False,industry_not_in_rule
+AZZ,AZZ Inc.,United States,Specialty Business Services,,TECH_AZZ,False,industry_not_in_rule
+B,Barrick Mining Corporation Common Shares,Canada,Gold,,TECH_B,False,industry_not_in_rule
+BA,Boeing Company (The) Common Stock,United States,Aerospace & Defense,,TECH_BA,False,industry_not_in_rule
+BAC,Bank of America Corporation Common Stock,United States,Banks - Diversified,,TECH_BAC,False,industry_not_in_rule
+BALL,Ball Corporation Common Stock,United States,Packaging & Containers,,TECH_BALL,False,industry_not_in_rule
+BANC,Banc of California Inc. Common Stock,United States,Banks - Regional,,TECH_BANC,False,industry_not_in_rule
+BANF,BancFirst Corporation Common Stock,United States,Banks - Regional,,TECH_BANF,False,industry_not_in_rule
+BANR,Banner Corporation Common Stock,United States,Banks - Regional,,TECH_BANR,False,industry_not_in_rule
+BAP,Credicorp Ltd. Common Stock,Peru,Banks - Regional,,TECH_BAP,False,industry_not_in_rule
+BATRA,Atlanta Braves Holdings Inc. Series A Common Stock,United States,Entertainment,,TECH_BATRA,False,industry_not_in_rule
+BATRK,Atlanta Braves Holdings Inc. Series C Common Stock,United States,Entertainment,,TECH_BATRK,False,industry_not_in_rule
+BAX,Baxter International Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_BAX,False,industry_not_in_rule
+BB,BlackBerry Limited Common Stock,Canada,Software - Infrastructure,,TECH_BB,False,incomplete_price_history
+BBAR,Banco BBVA Argentina S.A. ADS,Argentina,Banks - Regional,,TECH_BBAR,False,industry_not_in_rule
+BBD,Banco Bradesco Sa American Depositary Shares,Brazil,Banks - Regional,,TECH_BBD,False,industry_not_in_rule
+BBDO,Banco Bradesco Sa American Depositary Shares (each representing one Common Share),Brazil,Banks - Regional,,TECH_BBDO,False,industry_not_in_rule
+BBT,Beacon Financial Corporation Common stock,United States,Banks - Regional,,TECH_BBT,False,industry_not_in_rule
+BBUC,Brookfield Business Corporation Class A Subordinate Voting Shares,,Conglomerates,,TECH_BBUC,False,industry_not_in_rule
+BBVA,Banco Bilbao Vizcaya Argentaria S.A. Common Stock,Spain,Banks - Diversified,,TECH_BBVA,False,industry_not_in_rule
+BBWI,Bath & Body Works Inc.,United States,Specialty Retail,,TECH_BBWI,False,industry_not_in_rule
+BBY,Best Buy Co. Inc. Common Stock,United States,Specialty Retail,,TECH_BBY,False,industry_not_in_rule
+BC,Brunswick Corporation Common Stock,United States,Recreational Vehicles,,TECH_BC,False,industry_not_in_rule
+BCE,BCE Inc. Common Stock,Canada,Telecom Services,7685675.070488167,TECH_BCE,True,
+BCH,Banco De Chile ADS,Chile,Banks - Regional,,TECH_BCH,False,industry_not_in_rule
+BCO,Brinks Company (The) Common Stock,United States,Security & Protection Services,,TECH_BCO,False,industry_not_in_rule
+BCPC,Balchem Corporation Common Stock,United States,Specialty Chemicals,,TECH_BCPC,False,industry_not_in_rule
+BCRX,BioCryst Pharmaceuticals Inc. Common Stock,United States,Drug Manufacturers - Specialty & Generic,,TECH_BCRX,False,industry_not_in_rule
+BCS,Barclays PLC Common Stock,United Kingdom,Banks - Diversified,,TECH_BCS,False,industry_not_in_rule
+BDC,Belden Inc Common Stock,United States,Communication Equipment,2582041.8356728554,TECH_BDC,True,
+BDX,Becton Dickinson and Company Common Stock,United States,Medical Instruments & Supplies,,TECH_BDX,False,industry_not_in_rule
+BELFA,Bel Fuse Inc. Class A Common Stock,United States,Electronic Components,183859.6875,TECH_BELFA,True,
+BELFB,Bel Fuse Inc. Class B Common Stock,United States,Electronic Components,,TECH_BELFB,False,incomplete_price_history
+BEN,Franklin Templeton Inc. Common Stock,United States,Asset Management,,TECH_BEN,False,industry_not_in_rule
+BEP,Brookfield Renewable Partners L.P. Limited Partnership Units,Canada,Utilities - Renewable,,TECH_BEP,False,industry_not_in_rule
+BEPC,Brookfield Renewable Corporation Brookfield Renewable Corporation Class A Subordinate Voting Shares,United States,Utilities - Renewable,,TECH_BEPC,False,industry_not_in_rule
+BEPH,Brookfield BRP Holdings (Canada) Inc. 4.625% Perpetual Subordinated Notes,Canada,,,TECH_BEPH,False,industry_not_in_rule
+BFC,Bank First Corporation Common Stock,United States,Banks - Regional,,TECH_BFC,False,industry_not_in_rule
+BFH,Bread Financial Holdings Inc. Common Stock,United States,Credit Services,,TECH_BFH,False,industry_not_in_rule
+BG,Bunge Limited Common Shares,United States,Farm Products,,TECH_BG,False,industry_not_in_rule
+BGC,BGC Group Inc. Class A Common Stock,United States,Capital Markets,,TECH_BGC,False,industry_not_in_rule
+BGSI,Boyd Group Services Inc. Common Shares,Canada,Auto & Truck Dealerships,,TECH_BGSI,False,industry_not_in_rule
+BHC,Bausch Health Companies Inc. Common Stock,Canada,Drug Manufacturers - Specialty & Generic,,TECH_BHC,False,industry_not_in_rule
+BHE,Benchmark Electronics Inc. Common Stock,United States,Electronic Components,289534.9913227558,TECH_BHE,True,
+BHF,Brighthouse Financial Inc. Common Stock,United States,Insurance - Life,,TECH_BHF,False,industry_not_in_rule
+BHP,BHP Group Limited American Depositary Shares (Each representing two Ordinary Shares),Australia,Other Industrial Metals & Mining,,TECH_BHP,False,industry_not_in_rule
+BHRB,Burke & Herbert Financial Services Corp. Common Stock,United States,Banks - Regional,,TECH_BHRB,False,industry_not_in_rule
+BIIB,Biogen Inc. Common Stock,United States,Drug Manufacturers - General,,TECH_BIIB,False,industry_not_in_rule
+BIO,Bio-Rad Laboratories Inc. Class A Common Stock,United States,Medical Devices,,TECH_BIO,False,industry_not_in_rule
+BJRI,BJ's Restaurants Inc. Common Stock,United States,Restaurants,,TECH_BJRI,False,industry_not_in_rule
+BKE,Buckle Inc. (The) Common Stock,United States,Apparel Retail,,TECH_BKE,False,industry_not_in_rule
+BKNG,Booking Holdings Inc. Common Stock,United States,Travel Services,,TECH_BKNG,False,industry_not_in_rule
+BKR,Baker Hughes Company Class A Common Stock,United States,Oil & Gas Equipment & Services,,TECH_BKR,False,industry_not_in_rule
+BKT,BlackRock Income Trust Inc. (The),United States,Asset Management,,TECH_BKT,False,industry_not_in_rule
+BLX,Bladex Inc. Class E Common Stock,Panama,Banks - Regional,,TECH_BLX,False,industry_not_in_rule
+BMA,Banco Macro S.A.  ADR (representing Ten Class B Common Shares),Argentina,Banks - Regional,,TECH_BMA,False,industry_not_in_rule
+BMI,Badger Meter Inc. Common Stock,United States,Scientific & Technical Instruments,36995.001068115234,TECH_BMI,True,
+BMNP,BitMine Immersion Technologies Inc. 9.5% Series A Perpetual Preferred Stock,,,,TECH_BMNP,False,industry_not_in_rule
+BMO,Bank Of Montreal Common Stock,Canada,Banks - Diversified,,TECH_BMO,False,industry_not_in_rule
+BMY,Bristol-Myers Squibb Company Common Stock,United States,Drug Manufacturers - General,,TECH_BMY,False,industry_not_in_rule
+BN,Brookfield Corporation Ltd. Class A Limited Voting Shares,,Asset Management,,TECH_BN,False,industry_not_in_rule
+BNS,Bank Nova Scotia Halifax Pfd 3 Ordinary Shares,Canada,Banks - Diversified,,TECH_BNS,False,industry_not_in_rule
+BNY,The Bank of New York Mellon Corporation Common Stock,United States,Banks - Diversified,,TECH_BNY,False,industry_not_in_rule
+BOH,Bank of Hawaii Corporation Common Stock,United States,Banks - Regional,,TECH_BOH,False,industry_not_in_rule
+BOKF,BOK Financial Corporation Common Stock,United States,Banks - Regional,,TECH_BOKF,False,industry_not_in_rule
+BP,BP p.l.c. Common Stock,United Kingdom,Oil & Gas Integrated,,TECH_BP,False,industry_not_in_rule
+BPOP,Popular Inc. Common Stock,United States,Banks - Regional,,TECH_BPOP,False,industry_not_in_rule
+BPOPM,Popular Inc. Popular Capital Trust II - 6.125% Cumulative Monthly Income Trust Preferred Securities,United States,,,TECH_BPOPM,False,industry_not_in_rule
+BPYPM,Brookfield Property Partners L.P. 6.25% Class A Cumulative Redeemable Preferred Units Series 1,Bermuda,Asset Management,,TECH_BPYPM,False,industry_not_in_rule
+BPYPN,Brookfield Property Partners L.P. 5.750% Class A Cumulative Redeemable Perpetual Preferred Units Series 3,Bermuda,Real Estate Services,,TECH_BPYPN,False,industry_not_in_rule
+BPYPO,Brookfield Property Partners L.P. 6.375% Class A Cumulative Redeemable Perpetual Preferred Units Series 2,Bermuda,Real Estate Services,,TECH_BPYPO,False,industry_not_in_rule
+BPYPP,Brookfield Property Partners L.P. 6.50% Class A Cumulative Redeemable Perpetual Preferred Units,Bermuda,Real Estate Services,,TECH_BPYPP,False,industry_not_in_rule
+BR,Broadridge Financial Solutions Inc. Common Stock,United States,Information Technology Services,,TECH_BR,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+BRC,Brady Corporation Common Stock,United States,Security & Protection Services,,TECH_BRC,False,industry_not_in_rule
+BRK-A,Berkshire Hathaway Inc.,United States,Insurance - Diversified,,TECH_BRK-A,False,industry_not_in_rule
+BRK-B,Berkshire Hathaway Inc.,United States,Insurance - Diversified,,TECH_BRK-B,False,industry_not_in_rule
+BRKR,Bruker Corporation Common Stock,United States,Medical Devices,,TECH_BRKR,False,industry_not_in_rule
+BRKRP,Bruker Corporation 6.375% Mandatory Convertible Preferred Stock Series A,United States,Medical Devices,,TECH_BRKRP,False,industry_not_in_rule
+BRO,Brown & Brown Inc. Common Stock,United States,Insurance Brokers,,TECH_BRO,False,industry_not_in_rule
+BSAC,Banco Santander - Chile ADS,Chile,Banks - Regional,,TECH_BSAC,False,industry_not_in_rule
+BSX,Boston Scientific Corporation Common Stock,United States,Medical Devices,,TECH_BSX,False,industry_not_in_rule
+BTG,B2Gold Corp Common shares (Canada),Canada,Gold,,TECH_BTG,False,industry_not_in_rule
+BUD,Anheuser-Busch Inbev SA Sponsored ADR (Belgium),Belgium,Beverages - Brewers,,TECH_BUD,False,industry_not_in_rule
+BULL,Webull Corporation Class A Ordinary Shares,United States,Software - Application,,TECH_BULL,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+BUSE,First Busey Corporation Class A Common Stock,United States,Banks - Regional,,TECH_BUSE,False,industry_not_in_rule
+BUSEP,First Busey Corporation Depositary Shares Each Representing a 1/40thInterest in a Share of 8.25% Fixed-Rate Series B Non-Cumulative Perpetual Preferred Stock $0.001 par value,United States,Banks - Regional,,TECH_BUSEP,False,industry_not_in_rule
+BWA,BorgWarner Inc. Common Stock,United States,Auto Parts,,TECH_BWA,False,industry_not_in_rule
+BWXT,BWX Technologies Inc. Common Stock,United States,Aerospace & Defense,,TECH_BWXT,False,industry_not_in_rule
+BXMT,Blackstone Mortgage Trust Inc. Common Stock,United States,REIT - Mortgage,,TECH_BXMT,False,industry_not_in_rule
+BYD,Boyd Gaming Corporation Common Stock,United States,Resorts & Casinos,,TECH_BYD,False,industry_not_in_rule
+C,Citigroup Inc. Common Stock,United States,Banks - Diversified,,TECH_C,False,industry_not_in_rule
+CACC,Credit Acceptance Corporation Common Stock,United States,Credit Services,,TECH_CACC,False,industry_not_in_rule
+CACI,CACI International Inc. Class A Common Stock,United States,Information Technology Services,298904.375,TECH_CACI,True,
+CAE,CAE Inc. Common Shares,Canada,Aerospace & Defense,,TECH_CAE,False,industry_not_in_rule
+CAG,ConAgra Brands Inc. Common Stock,United States,Packaged Foods,,TECH_CAG,False,industry_not_in_rule
+CAH,Cardinal Health Inc. Common Stock,United States,Medical Distribution,,TECH_CAH,False,industry_not_in_rule
+CAKE,Cheesecake Factory Incorporated (The) Common Stock,United States,Restaurants,,TECH_CAKE,False,industry_not_in_rule
+CALY,Callaway Golf Company Common Stock,United States,Leisure,,TECH_CALY,False,industry_not_in_rule
+CAR,Avis Budget Group Inc. Common Stock,United States,Rental & Leasing Services,,TECH_CAR,False,industry_not_in_rule
+CASH,Pathward Financial Inc. Common Stock,United States,Banks - Regional,,TECH_CASH,False,industry_not_in_rule
+CASY,Casey's General Stores Inc. Common Stock,United States,Specialty Retail,,TECH_CASY,False,industry_not_in_rule
+CAT,Caterpillar Inc. Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_CAT,False,industry_not_in_rule
+CATY,Cathay General Bancorp Common Stock,United States,Banks - Regional,,TECH_CATY,False,industry_not_in_rule
+CB,Chubb Limited  Common Stock,Switzerland,Insurance - Property & Casualty,,TECH_CB,False,industry_not_in_rule
+CBC,Central Bancompany Inc. Class A Common Stock,United States,Banks - Regional,,TECH_CBC,False,industry_not_in_rule
+CBRE,CBRE Group Inc Common Stock Class A,United States,Real Estate Services,,TECH_CBRE,False,industry_not_in_rule
+CBRL,Cracker Barrel Old Country Store Inc Common Stock,United States,Restaurants,,TECH_CBRL,False,industry_not_in_rule
+CBSH,Commerce Bancshares Inc. Common Stock,United States,Banks - Regional,,TECH_CBSH,False,industry_not_in_rule
+CBT,Cabot Corporation Common Stock,United States,Specialty Chemicals,,TECH_CBT,False,industry_not_in_rule
+CBU,Community Financial System Inc. Common Stock,United States,Banks - Regional,,TECH_CBU,False,industry_not_in_rule
+CCC,CCC Intelligent Solutions Holdings Inc. Common Stock,United States,Software - Application,,TECH_CCC,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CCEP,Coca-Cola Europacific Partners plc Ordinary Shares,United Kingdom,Beverages - Non-Alcoholic,,TECH_CCEP,False,industry_not_in_rule
+CCI,Crown Castle Inc. Common Stock,United States,REIT - Specialty,,TECH_CCI,False,industry_not_in_rule
+CCK,Crown Holdings Inc.,United States,Packaging & Containers,,TECH_CCK,False,industry_not_in_rule
+CCL,Carnival Corporation Ltd. Common Shares,United States,Travel Services,,TECH_CCL,False,industry_not_in_rule
+CCU,Compania Cervecerias Unidas S.A. Common Stock,Chile,Beverages - Brewers,,TECH_CCU,False,industry_not_in_rule
+CCZ,Comcast Holdings ZONES,United States,,,TECH_CCZ,False,industry_not_in_rule
+CDE,Coeur Mining Inc. Common Stock,United States,Gold,,TECH_CDE,False,industry_not_in_rule
+CDNS,Cadence Design Systems Inc. Common Stock,United States,Software - Application,11091425.608549118,TECH_CDNS,True,
+CDP,COPT Defense Properties Common Shares of Beneficial Interest,United States,REIT - Office,,TECH_CDP,False,industry_not_in_rule
+CDZIP,Cadiz Inc. Depositary Shares,United States,Pollution & Treatment Controls,,TECH_CDZIP,False,industry_not_in_rule
+CEG,Constellation Energy Corporation Common Stock ,United States,Utilities - Independent Power Producers,,TECH_CEG,False,industry_not_in_rule
+CELH,Celsius Holdings Inc. Common Stock,United States,Beverages - Non-Alcoholic,,TECH_CELH,False,industry_not_in_rule
+CENT,Central Garden & Pet Company Common Stock,United States,Packaged Foods,,TECH_CENT,False,industry_not_in_rule
+CENTA,Central Garden & Pet Company Class A Common Stock Nonvoting,United States,Packaged Foods,,TECH_CENTA,False,industry_not_in_rule
+CET,Central Securities Corporation Common Stock,United States,Asset Management,,TECH_CET,False,industry_not_in_rule
+CGABL,The Carlyle Group Inc. 4.625% Subordinated Notes due 2061,United States,,,TECH_CGABL,False,industry_not_in_rule
+CGNX,Cognex Corporation Common Stock,United States,Scientific & Technical Instruments,13011822.5,TECH_CGNX,True,
+CHCO,City Holding Company Common Stock,United States,Banks - Regional,,TECH_CHCO,False,industry_not_in_rule
+CHD,Church & Dwight Company Inc. Common Stock,United States,Household & Personal Products,,TECH_CHD,False,industry_not_in_rule
+CHDN,Churchill Downs Incorporated Common Stock,United States,Gambling,,TECH_CHDN,False,industry_not_in_rule
+CHE,Chemed Corp,United States,Medical Care Facilities,,TECH_CHE,False,industry_not_in_rule
+CHH,Choice Hotels International Inc. Common Stock,United States,Lodging,,TECH_CHH,False,industry_not_in_rule
+CHRD,Chord Energy Corporation Common Stock,United States,Oil & Gas E&P,,TECH_CHRD,False,industry_not_in_rule
+CHRN,ChronoScale Holdings Corporation Common Stock,United States,Information Technology Services,,TECH_CHRN,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CHT,Chunghwa Telecom Co. Ltd.,Taiwan,Telecom Services,,TECH_CHT,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CHTR,Charter Communications Inc. Class A Common Stock New,United States,Telecom Services,,TECH_CHTR,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CHTRP,Charter Communications Inc. Series A Cumulative Redeemable Preferred Stock,United States,,,TECH_CHTRP,False,industry_not_in_rule
+CI,The Cigna Group Common Stock,United States,Healthcare Plans,,TECH_CI,False,industry_not_in_rule
+CIG,Comp En De Mn Cemig ADS American Depositary Shares,Brazil,Utilities - Regulated Electric,,TECH_CIG,False,industry_not_in_rule
+CIG.C,Comp En De Mn Cemig ADS American Depositary Receipts,Brazil,,,TECH_CIG.C,False,industry_not_in_rule
+CIGI,Colliers International Group Inc. Subordinate Voting Shares,Canada,Real Estate Services,,TECH_CIGI,False,industry_not_in_rule
+CINF,Cincinnati Financial Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_CINF,False,industry_not_in_rule
+CL,Colgate-Palmolive Company Common Stock,United States,Household & Personal Products,,TECH_CL,False,industry_not_in_rule
+CLBT,Cellebrite DI Ltd. Ordinary Shares,Israel,Software - Infrastructure,,TECH_CLBT,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CLDX,Celldex Therapeutics Inc.,United States,Biotechnology,,TECH_CLDX,False,industry_not_in_rule
+CLF,Cleveland-Cliffs Inc. Common Stock,United States,Steel,,TECH_CLF,False,industry_not_in_rule
+CLH,Clean Harbors Inc. Common Stock,United States,Waste Management,,TECH_CLH,False,industry_not_in_rule
+CLOV,Clover Health Investments Corp. Class A Common Stock,United States,Healthcare Plans,,TECH_CLOV,False,industry_not_in_rule
+CLSK,CleanSpark Inc. Common Stock,United States,Capital Markets,,TECH_CLSK,False,industry_not_in_rule
+CLX,Clorox Company (The) Common Stock,United States,Household & Personal Products,,TECH_CLX,False,industry_not_in_rule
+CM,Canadian Imperial Bank of Commerce Common Stock,Canada,Banks - Diversified,,TECH_CM,False,industry_not_in_rule
+CMC,Commercial Metals Company Common Stock,United States,Metal Fabrication,,TECH_CMC,False,industry_not_in_rule
+CMCSA,Comcast Corporation Class A Common Stock,United States,Telecom Services,4522145.364735114,TECH_CMCSA,True,
+CMI,Cummins Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_CMI,False,industry_not_in_rule
+CMS,CMS Energy Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_CMS,False,industry_not_in_rule
+CNA,CNA Financial Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_CNA,False,industry_not_in_rule
+CNC,Centene Corporation Common Stock,United States,Healthcare Plans,,TECH_CNC,False,industry_not_in_rule
+CNI,Canadian National Railway Company Common Stock,Canada,Railroads,,TECH_CNI,False,industry_not_in_rule
+CNMD,CONMED Corporation Common Stock,United States,Medical Devices,,TECH_CNMD,False,industry_not_in_rule
+CNO,CNO Financial Group Inc. Common Stock,United States,Insurance - Life,,TECH_CNO,False,industry_not_in_rule
+CNOB,ConnectOne Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_CNOB,False,industry_not_in_rule
+CNOBP,ConnectOne Bancorp Inc. Depositary Shares each representing a 1/40th interest in a share of 5.25% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series A,United States,Banks - Regional,,TECH_CNOBP,False,industry_not_in_rule
+CNP,CenterPoint Energy Inc (Holding Co) Common Stock,United States,Utilities - Regulated Electric,,TECH_CNP,False,industry_not_in_rule
+CNQ,Canadian Natural Resources Limited Common Stock,Canada,Oil & Gas E&P,,TECH_CNQ,False,industry_not_in_rule
+CNXC,Concentrix Corporation Common Stock,United States,Information Technology Services,,TECH_CNXC,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CNXN,PC Connection Inc. Common Stock,United States,Electronics & Computer Distribution,,TECH_CNXN,False,incomplete_price_history
+COF,Capital One Financial Corporation Common Stock,United States,Credit Services,,TECH_COF,False,industry_not_in_rule
+COHR,Coherent Corp. Common Stock,United States,Scientific & Technical Instruments,559331.25,TECH_COHR,True,
+COHU,Cohu Inc. Common Stock,United States,Semiconductor Equipment & Materials,803101.875,TECH_COHU,True,
+COIN,Coinbase Global Inc. Class A Common Stock,United States,Financial Data & Stock Exchanges,,TECH_COIN,False,industry_not_in_rule
+COKE,Coca-Cola Consolidated Inc. Common Stock,United States,Beverages - Non-Alcoholic,,TECH_COKE,False,industry_not_in_rule
+COLB,Columbia Banking System Inc. Common Stock,United States,Banks - Regional,,TECH_COLB,False,industry_not_in_rule
+COO,The Cooper Companies Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_COO,False,industry_not_in_rule
+COP,ConocoPhillips Common Stock,United States,Oil & Gas E&P,,TECH_COP,False,industry_not_in_rule
+COR,Cencora Inc. Common Stock,United States,Medical Distribution,,TECH_COR,False,industry_not_in_rule
+CORZ,Core Scientific Inc. Common Stock,United States,Software - Infrastructure,,TECH_CORZ,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CORZW,Core Scientific Inc. Tranche 1 Warrants,United States,,,TECH_CORZW,False,industry_not_in_rule
+CORZZ,Core Scientific Inc. Tranche 2 Warrants,United States,,,TECH_CORZZ,False,industry_not_in_rule
+COST,Costco Wholesale Corporation Common Stock,United States,Discount Stores,,TECH_COST,False,industry_not_in_rule
+CP,Canadian Pacific Kansas City Limited Common Shares,Canada,Railroads,,TECH_CP,False,industry_not_in_rule
+CPAY,Corpay Inc. Common Stock,United States,Software - Infrastructure,,TECH_CPAY,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+CPB,The Campbell's Company Common Stock,United States,Packaged Foods,,TECH_CPB,False,industry_not_in_rule
+CPK,Chesapeake Utilities Corporation Common Stock,United States,Utilities - Regulated Gas,,TECH_CPK,False,industry_not_in_rule
+CPRT,Copart Inc. (DE) Common Stock,United States,Specialty Business Services,,TECH_CPRT,False,industry_not_in_rule
+CPT,Camden Property Trust Common Stock,United States,REIT - Residential,,TECH_CPT,False,industry_not_in_rule
+CRH,CRH PLC Ordinary Shares,Ireland,Building Materials,,TECH_CRH,False,industry_not_in_rule
+CRK,Comstock Resources Inc. Common Stock,United States,Oil & Gas E&P,,TECH_CRK,False,industry_not_in_rule
+CRON,Cronos Group Inc. Common Share,Canada,Drug Manufacturers - Specialty & Generic,,TECH_CRON,False,industry_not_in_rule
+CRS,Carpenter Technology Corporation Common Stock,United States,Aerospace & Defense,,TECH_CRS,False,industry_not_in_rule
+CRUS,Cirrus Logic Inc. Common Stock,United States,Semiconductors,69381206.875,TECH_CRUS,True,
+CRVL,CorVel Corp. Common Stock,United States,Insurance Brokers,,TECH_CRVL,False,industry_not_in_rule
+CSCO,Cisco Systems Inc. Common Stock (DE),United States,Communication Equipment,466167221.3883877,TECH_CSCO,True,
+CSL,Carlisle Companies Incorporated Common Stock,United States,Building Products & Equipment,,TECH_CSL,False,industry_not_in_rule
+CSW,CSW Industrials Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_CSW,False,industry_not_in_rule
+CSWC,Capital Southwest Corporation Common Stock,United States,Asset Management,,TECH_CSWC,False,industry_not_in_rule
+CSX,CSX Corporation Common Stock,United States,Railroads,,TECH_CSX,False,industry_not_in_rule
+CTAS,Cintas Corporation Common Stock,United States,Specialty Business Services,,TECH_CTAS,False,industry_not_in_rule
+CTBI,Community Trust Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_CTBI,False,industry_not_in_rule
+CTS,CTS Corporation Common Stock,United States,Electronic Components,97445.00012397766,TECH_CTS,True,
+CUBE,CubeSmart Common Shares,United States,REIT - Industrial,,TECH_CUBE,False,industry_not_in_rule
+CUBI,Customers Bancorp Inc Common Stock,United States,Banks - Regional,,TECH_CUBI,False,industry_not_in_rule
+CUZ,Cousins Properties Incorporated Common Stock,United States,REIT - Office,,TECH_CUZ,False,industry_not_in_rule
+CVBF,CVB Financial Corporation Common Stock,United States,Banks - Regional,,TECH_CVBF,False,industry_not_in_rule
+CVCO,Cavco Industries Inc. Common Stock When Issued,United States,Residential Construction,,TECH_CVCO,False,industry_not_in_rule
+CVE,Cenovus Energy Inc Common Stock,Canada,Oil & Gas Integrated,,TECH_CVE,False,industry_not_in_rule
+CVS,CVS Health Corporation Common Stock,United States,Healthcare Plans,,TECH_CVS,False,industry_not_in_rule
+CVSA,Covista Inc. Common Shares,United States,Education & Training Services,,TECH_CVSA,False,industry_not_in_rule
+CVX,Chevron Corporation Common Stock,United States,Oil & Gas Integrated,,TECH_CVX,False,industry_not_in_rule
+CW,Curtiss-Wright Corporation Common Stock,United States,Aerospace & Defense,,TECH_CW,False,industry_not_in_rule
+CWT,Watermark Utilities Common Stock,United States,Utilities - Regulated Water,,TECH_CWT,False,industry_not_in_rule
+CX,Cemex S.A.B. de C.V. Sponsored ADR,Mexico,Building Materials,,TECH_CX,False,industry_not_in_rule
+CXT,Crane NXT Co. Common Stock,United States,Business Equipment & Supplies,,TECH_CXT,False,industry_not_in_rule
+CXW,CoreCivic Inc. Common Stock,United States,Security & Protection Services,,TECH_CXW,False,industry_not_in_rule
+CZR,Caesars Entertainment Inc. Common Stock,United States,Resorts & Casinos,,TECH_CZR,False,industry_not_in_rule
+D,Dominion Energy Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_D,False,industry_not_in_rule
+DAL,Delta Air Lines Inc. Common Stock,United States,Airlines,,TECH_DAL,False,industry_not_in_rule
+DAN,Dana Incorporated Common Stock ,United States,Auto Parts,,TECH_DAN,False,industry_not_in_rule
+DASH,DoorDash Inc. Class A Common Stock,United States,Internet Retail,,TECH_DASH,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+DAVE,Dave Inc. Class A Common Stock,United States,Software - Application,,TECH_DAVE,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+DB,Deutsche Bank AG Common Stock,Germany,Banks - Regional,,TECH_DB,False,industry_not_in_rule
+DCBG,Dime Commercial Bancshares Inc. 9.000% Junior Subordinated Notes,United States,,,TECH_DCBG,False,industry_not_in_rule
+DCI,Donaldson Company Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_DCI,False,industry_not_in_rule
+DCO,Ducommun Incorporated Common Stock,United States,Aerospace & Defense,,TECH_DCO,False,industry_not_in_rule
+DCOM,Dime Commercial Bancshares Inc. Common Stock,United States,Banks - Regional,,TECH_DCOM,False,industry_not_in_rule
+DE,Deere & Company Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_DE,False,industry_not_in_rule
+DECK,Deckers Outdoor Corporation Common Stock,United States,Footwear & Accessories,,TECH_DECK,False,industry_not_in_rule
+DEO,Diageo plc Common Stock,United Kingdom,Beverages - Wineries & Distilleries,,TECH_DEO,False,industry_not_in_rule
+DFTX,Definium Therapeutics Inc. Common Shares,United States,Biotechnology,,TECH_DFTX,False,industry_not_in_rule
+DGICB,Donegal Group Inc. Class B Common Stock,United States,Insurance - Property & Casualty,,TECH_DGICB,False,industry_not_in_rule
+DGII,Digi International Inc. Common Stock,United States,Communication Equipment,2402035.9375,TECH_DGII,True,
+DGX,Quest Diagnostics Incorporated Common Stock,United States,Diagnostics & Research,,TECH_DGX,False,industry_not_in_rule
+DHC,Diversified Healthcare Trust Common Shares of Beneficial Interest,United States,REIT - Healthcare Facilities,,TECH_DHC,False,industry_not_in_rule
+DHCNI,Diversified Healthcare Trust 5.625% Senior Notes due 2042,United States,,,TECH_DHCNI,False,industry_not_in_rule
+DHCNL,Diversified Healthcare Trust 6.25% Senior Notes Due 2046,United States,,,TECH_DHCNL,False,industry_not_in_rule
+DHI,D.R. Horton Inc. Common Stock,United States,Residential Construction,,TECH_DHI,False,industry_not_in_rule
+DHR,Danaher Corporation Common Stock,United States,Diagnostics & Research,,TECH_DHR,False,industry_not_in_rule
+DINO,HF Sinclair Corporation Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_DINO,False,industry_not_in_rule
+DIOD,Diodes Incorporated Common Stock,United States,Semiconductors,374935.6797728181,TECH_DIOD,True,
+DIS,Walt Disney Company (The) Common Stock,United States,Entertainment,,TECH_DIS,False,industry_not_in_rule
+DLTR,Dollar Tree Inc. Common Stock,United States,Discount Stores,,TECH_DLTR,False,industry_not_in_rule
+DMC,Del Monte Corporation Ordinary Shares,Cayman Islands,Farm Products,,TECH_DMC,False,industry_not_in_rule
+DMLP,Dorchester Minerals L.P. Common Units Representing Limited Partnership Interests,United States,Oil & Gas E&P,,TECH_DMLP,False,industry_not_in_rule
+DNN,Denison Mines Corp Ordinary Shares (Canada),Canada,Uranium,,TECH_DNN,False,industry_not_in_rule
+DOC,Healthpeak Properties Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_DOC,False,industry_not_in_rule
+DOCU,DocuSign Inc. Common Stock,United States,Software - Application,,TECH_DOCU,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+DOO,BRP Inc. Common Subordinate Voting Shares,Canada,Recreational Vehicles,,TECH_DOO,False,industry_not_in_rule
+DORM,Dorman Products Inc. Common Stock,United States,Auto Parts,,TECH_DORM,False,industry_not_in_rule
+DOV,Dover Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_DOV,False,industry_not_in_rule
+DOX,Amdocs Limited Ordinary Shares,Guernsey,Software - Infrastructure,,TECH_DOX,False,incomplete_price_history
+DRD,DRDGOLD Limited American Depositary Shares,South Africa,Gold,,TECH_DRD,False,industry_not_in_rule
+DRI,Darden Restaurants Inc. Common Stock,United States,Restaurants,,TECH_DRI,False,industry_not_in_rule
+DRS,Leonardo DRS Inc. Common Stock,Israel,Aerospace & Defense,,TECH_DRS,False,industry_not_in_rule
+DRTS,Alpha Tau Medical Ltd. Ordinary Shares,Israel,Biotechnology,,TECH_DRTS,False,industry_not_in_rule
+DSGX,Descartes Systems Group Inc. (The) Common Stock,Canada,Software - Application,,TECH_DSGX,False,incomplete_price_history
+DTE,DTE Energy Company Common Stock,United States,Utilities - Regulated Electric,,TECH_DTE,False,industry_not_in_rule
+DUK,Duke Energy Corporation (Holding Company) Common Stock,United States,Utilities - Regulated Electric,,TECH_DUK,False,industry_not_in_rule
+DVA,DaVita Inc. Common Stock,United States,Medical Care Facilities,,TECH_DVA,False,industry_not_in_rule
+DVN,Devon Energy Corporation Common Stock,United States,Oil & Gas E&P,,TECH_DVN,False,industry_not_in_rule
+DX,Dynex Capital Inc. Common Stock,United States,REIT - Mortgage,,TECH_DX,False,industry_not_in_rule
+DXC,DXC Technology Company Common Stock ,United States,Information Technology Services,15662458.392506218,TECH_DXC,True,
+DXPE,DXP Enterprises Inc. Common Stock,United States,Industrial Distribution,,TECH_DXPE,False,industry_not_in_rule
+DY,Dycom Industries Inc. Common Stock,United States,Engineering & Construction,,TECH_DY,False,industry_not_in_rule
+E,ENI S.p.A. Common Stock,Italy,Oil & Gas Integrated,,TECH_E,False,industry_not_in_rule
+EAT,Brinker International Inc. Common Stock,United States,Restaurants,,TECH_EAT,False,industry_not_in_rule
+EC,Ecopetrol S.A. American Depositary Shares,Colombia,Oil & Gas Integrated,,TECH_EC,False,industry_not_in_rule
+ECCC,Eagle Point Credit Company 6.50% Series C Term Preferred Stock due 2031,United States,Asset Management,,TECH_ECCC,False,industry_not_in_rule
+ECHO,EchoStar  Corporation Common Stock,United States,Telecom Services,,TECH_ECHO,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+ECL,Ecolab Inc. Common Stock,United States,Specialty Chemicals,,TECH_ECL,False,industry_not_in_rule
+ECO,Okeanis Eco Tankers Corp. Common Stock,,Marine Shipping,,TECH_ECO,False,industry_not_in_rule
+ECPG,Encore Capital Group Inc Common Stock,United States,Credit Services,,TECH_ECPG,False,industry_not_in_rule
+ED,Consolidated Edison Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_ED,False,industry_not_in_rule
+EFOR,Everforth Inc. Common Stock,United States,Information Technology Services,1064486.25,TECH_EFOR,True,
+EFSC,Enterprise Financial Services Corporation Common Stock,United States,Banks - Regional,,TECH_EFSC,False,industry_not_in_rule
+EFX,Equifax Inc. Common Stock,United States,Consulting Services,,TECH_EFX,False,industry_not_in_rule
+EG,Everest Group Ltd. Common Stock,Bermuda,Insurance - Reinsurance,,TECH_EG,False,industry_not_in_rule
+EGO,Eldorado Gold Corporation Ordinary Shares,Canada,Gold,,TECH_EGO,False,industry_not_in_rule
+EGP,EastGroup Properties Inc. Common Stock,United States,REIT - Industrial,,TECH_EGP,False,industry_not_in_rule
+EHC,Encompass Health Corporation Common Stock,United States,Medical Care Facilities,,TECH_EHC,False,industry_not_in_rule
+EIX,Edison International Common Stock,United States,Utilities - Regulated Electric,,TECH_EIX,False,industry_not_in_rule
+EL,Estee Lauder Companies Inc. (The) Common Stock,United States,Household & Personal Products,,TECH_EL,False,industry_not_in_rule
+ELE,Elemental Royalty Corporation Common Stock,Canada,Gold,,TECH_ELE,False,industry_not_in_rule
+ELS,Equity Lifestyle Properties Inc. Common Stock,United States,REIT - Residential,,TECH_ELS,False,industry_not_in_rule
+ELV,Elevance Health Inc. Common Stock,United States,Healthcare Plans,,TECH_ELV,False,industry_not_in_rule
+EMBJ,Embraer S.A. Common Stock,Brazil,Aerospace & Defense,,TECH_EMBJ,False,industry_not_in_rule
+EME,EMCOR Group Inc. Common Stock,United States,Engineering & Construction,,TECH_EME,False,industry_not_in_rule
+EMN,Eastman Chemical Company Common Stock,United States,Specialty Chemicals,,TECH_EMN,False,industry_not_in_rule
+EMR,Emerson Electric Company Common Stock,United States,Specialty Industrial Machinery,,TECH_EMR,False,industry_not_in_rule
+ENB,Enbridge Inc Common Stock,Canada,Oil & Gas Midstream,,TECH_ENB,False,industry_not_in_rule
+ENJ,Entergy New Orleans LLC First Mortgage Bonds 5.0% Series due December 1 2052,United States,,,TECH_ENJ,False,industry_not_in_rule
+ENOV,Enovis Corporation Common Stock,United States,Medical Devices,,TECH_ENOV,False,industry_not_in_rule
+EOG,EOG Resources Inc. Common Stock,United States,Oil & Gas E&P,,TECH_EOG,False,industry_not_in_rule
+EPAC,Enerpac Tool Group Corp. Common Stock,United States,Specialty Industrial Machinery,,TECH_EPAC,False,industry_not_in_rule
+EPC,Edgewell Personal Care Company Common Stock,United States,Household & Personal Products,,TECH_EPC,False,industry_not_in_rule
+EPD,Enterprise Products Partners L.P. Common Stock,United States,Oil & Gas Midstream,,TECH_EPD,False,industry_not_in_rule
+EQNR,Equinor ASA,Norway,Oil & Gas Integrated,,TECH_EQNR,False,industry_not_in_rule
+EQT,EQT Corporation Common Stock,United States,Oil & Gas E&P,,TECH_EQT,False,industry_not_in_rule
+EQX,Equinox Gold Corp. Common Shares,Canada,Gold,,TECH_EQX,False,industry_not_in_rule
+ERIC,Ericsson American Depositary Shares,Sweden,Communication Equipment,79914279.32971191,TECH_ERIC,True,
+ERIE,Erie Indemnity Company Class A Common Stock,United States,Insurance Brokers,,TECH_ERIE,False,industry_not_in_rule
+ES,Eversource Energy (D/B/A) Common Stock,United States,Utilities - Regulated Electric,,TECH_ES,False,industry_not_in_rule
+ESE,ESCO Technologies Inc. Common Stock,United States,Scientific & Technical Instruments,142973.75,TECH_ESE,True,
+ESLT,Elbit Systems Ltd. Ordinary Shares,Israel,Aerospace & Defense,,TECH_ESLT,False,industry_not_in_rule
+ESS,Essex Property Trust Inc. Common Stock,United States,REIT - Residential,,TECH_ESS,False,industry_not_in_rule
+ETN,Eaton Corporation PLC Ordinary Shares,Ireland,Specialty Industrial Machinery,,TECH_ETN,False,industry_not_in_rule
+ETR,Entergy Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_ETR,False,industry_not_in_rule
+EVRG,Evergy Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_EVRG,False,industry_not_in_rule
+EW,Edwards Lifesciences Corporation Common Stock,United States,Medical Devices,,TECH_EW,False,industry_not_in_rule
+EWBC,East West Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_EWBC,False,industry_not_in_rule
+EXC,Exelon Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_EXC,False,industry_not_in_rule
+EXE,Expand Energy Corporation Common Stock,United States,Oil & Gas E&P,,TECH_EXE,False,industry_not_in_rule
+EXK,Endeavour Silver Corporation Ordinary Shares (Canada),Canada,Silver,,TECH_EXK,False,industry_not_in_rule
+EXP,Eagle Materials Inc Common Stock,United States,Building Materials,,TECH_EXP,False,industry_not_in_rule
+EXPD,Expeditors International of Washington Inc. Common Stock,United States,Integrated Freight & Logistics,,TECH_EXPD,False,industry_not_in_rule
+EXPE,Expedia Group Inc. Common Stock,United States,Travel Services,,TECH_EXPE,False,industry_not_in_rule
+EXPO,Exponent Inc. Common Stock,United States,Engineering & Construction,,TECH_EXPO,False,industry_not_in_rule
+EZPW,EZCORP Inc. Class A Non Voting Common Stock,United States,Credit Services,,TECH_EZPW,False,industry_not_in_rule
+F,Ford Motor Company Common Stock,United States,Auto Manufacturers,,TECH_F,False,industry_not_in_rule
+FAF,First American Corporation (New) Common Stock,United States,Insurance - Specialty,,TECH_FAF,False,industry_not_in_rule
+FAST,Fastenal Company Common Stock,United States,Industrial Distribution,,TECH_FAST,False,industry_not_in_rule
+FBIN,Fortune Brands Innovations Inc. Common Stock,United States,Building Products & Equipment,,TECH_FBIN,False,industry_not_in_rule
+FBNC,First Bancorp Common Stock,United States,Banks - Regional,,TECH_FBNC,False,industry_not_in_rule
+FBP,First BanCorp. New Common Stock,Puerto Rico,Banks - Regional,,TECH_FBP,False,industry_not_in_rule
+FCF,First Commonwealth Financial Corporation Common Stock,United States,Banks - Regional,,TECH_FCF,False,industry_not_in_rule
+FCFS,FirstCash Holdings Inc. Common Stock,United States,Credit Services,,TECH_FCFS,False,industry_not_in_rule
+FCNCA,First Citizens BancShares Inc. Class A Common Stock,United States,Banks - Regional,,TECH_FCNCA,False,industry_not_in_rule
+FCX,Freeport-McMoRan Inc. Common Stock,United States,Copper,,TECH_FCX,False,industry_not_in_rule
+FDX,FedEx Corporation Common Stock,United States,Integrated Freight & Logistics,,TECH_FDX,False,industry_not_in_rule
+FE,FirstEnergy Corp. Common Stock,United States,Utilities - Regulated Electric,,TECH_FE,False,industry_not_in_rule
+FEIM,Frequency Electronics Inc. Common Stock,United States,Communication Equipment,218504.36680555344,TECH_FEIM,True,
+FELE,Franklin Electric Co. Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_FELE,False,industry_not_in_rule
+FER,Ferrovial N.V. Ordinary Shares,Netherlands,Engineering & Construction,,TECH_FER,False,industry_not_in_rule
+FFBC,First Financial Bancorp. Common Stock,United States,Banks - Regional,,TECH_FFBC,False,industry_not_in_rule
+FFIN,First Financial Bankshares Inc. Common Stock,United States,Banks - Regional,,TECH_FFIN,False,industry_not_in_rule
+FHI,Federated Hermes Inc. Common Stock,United States,Asset Management,,TECH_FHI,False,industry_not_in_rule
+FHN,First Horizon Corporation Common Stock,United States,Banks - Regional,,TECH_FHN,False,industry_not_in_rule
+FICO,Fair Isaac Corporation Common Stock,United States,Software - Application,293577.40395174024,TECH_FICO,True,
+FIS,Fidelity National Information Services Inc. Common Stock,United States,Information Technology Services,,TECH_FIS,False,incomplete_price_history
+FISV,Fiserv Inc. Common Stock,United States,,,TECH_FISV,False,industry_not_in_rule
+FITB,Fifth Third Bancorp Common Stock,United States,Banks - Regional,,TECH_FITB,False,industry_not_in_rule
+FIZZ,National Beverage Corp. Common Stock,United States,Beverages - Non-Alcoholic,,TECH_FIZZ,False,industry_not_in_rule
+FLEX,Flex Ltd. Ordinary Shares,Singapore,Electronic Components,2577323.0045162677,TECH_FLEX,True,
+FLG,Flagstar Bank N.A. Common Stock,United States,Banks - Regional,,TECH_FLG,False,industry_not_in_rule
+FLR,Fluor Corporation Common Stock,United States,Engineering & Construction,,TECH_FLR,False,industry_not_in_rule
+FLS,Flowserve Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_FLS,False,industry_not_in_rule
+FMBH,First Mid Bancshares Inc. Common Stock,United States,Banks - Regional,,TECH_FMBH,False,industry_not_in_rule
+FMS,Fresenius Medical Care AG American Depositary Shares (Each representing 1/2 of an Ordinary Share),Germany,Medical Care Facilities,,TECH_FMS,False,industry_not_in_rule
+FMX,Fomento Economico Mexicano S.A.B. de C.V. Common Stock,Mexico,Beverages - Brewers,,TECH_FMX,False,industry_not_in_rule
+FNB,F.N.B. Corporation Common Stock,United States,Banks - Regional,,TECH_FNB,False,industry_not_in_rule
+FNV,Franco-Nevada Corporation,Canada,Gold,,TECH_FNV,False,industry_not_in_rule
+FORTY,Formula Systems (1985) Ltd. American Depositary Shares,Israel,Information Technology Services,,TECH_FORTY,False,incomplete_price_history
+FOX,Fox Corporation Class B Common Stock,United States,Entertainment,,TECH_FOX,False,industry_not_in_rule
+FOXA,Fox Corporation Class A Common Stock,United States,Entertainment,,TECH_FOXA,False,industry_not_in_rule
+FR,First Industrial Realty Trust Inc. Common Stock,United States,REIT - Industrial,,TECH_FR,False,industry_not_in_rule
+FRHC,Freedom Holding Corp. Common Stock,Kazakhstan,Financial Conglomerates,,TECH_FRHC,False,industry_not_in_rule
+FRME,First Merchants Corporation Common Stock,United States,Banks - Regional,,TECH_FRME,False,industry_not_in_rule
+FRMEP,First Merchants Corporation Depository Shares,United States,Banks - Regional,,TECH_FRMEP,False,industry_not_in_rule
+FRNM,Freenome Inc. Common stock,United States,Diagnostics & Research,,TECH_FRNM,False,industry_not_in_rule
+FRO,Frontline Plc Ordinary Shares,Bermuda,Oil & Gas Midstream,,TECH_FRO,False,industry_not_in_rule
+FRT,Federal Realty Investment Trust Common Stock,United States,REIT - Retail,,TECH_FRT,False,industry_not_in_rule
+FSLY,Fastly Inc. Class A Common Stock,United States,Software - Application,,TECH_FSLY,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+FSM,Fortuna Mining Corp. Common Shares,Canada,Gold,,TECH_FSM,False,industry_not_in_rule
+FSS,Federal Signal Corporation Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_FSS,False,industry_not_in_rule
+FSUN,FirstSun Capital Bancorp Common Stock,United States,Banks - Regional,,TECH_FSUN,False,industry_not_in_rule
+FSV,FirstService Corporation Common Shares,Canada,Real Estate Services,,TECH_FSV,False,industry_not_in_rule
+FTAI,FTAI Aviation Ltd. Common Stock,United States,Aerospace & Defense,,TECH_FTAI,False,industry_not_in_rule
+FTAIM,FTAI Aviation Ltd. 9.500% Fixed-Rate Reset Series D Cumulative Perpetual Redeemable Preferred Shares,United States,Aerospace & Defense,,TECH_FTAIM,False,industry_not_in_rule
+FTDR,Frontdoor Inc. Common Stock,United States,Personal Services,,TECH_FTDR,False,industry_not_in_rule
+FTI,TechnipFMC plc Ordinary Share,,Oil & Gas Equipment & Services,,TECH_FTI,False,industry_not_in_rule
+FTRE,Fortrea Holdings Inc. Common Stock,United States,Biotechnology,,TECH_FTRE,False,industry_not_in_rule
+FUL,H. B. Fuller Company Common Stock,United States,Specialty Chemicals,,TECH_FUL,False,industry_not_in_rule
+FULT,Fulton Financial Corporation Common Stock,United States,Banks - Regional,,TECH_FULT,False,industry_not_in_rule
+FULTP,Fulton Financial Corporation Depositary Shares Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock Series A,United States,Banks - Regional,,TECH_FULTP,False,industry_not_in_rule
+FWONA,Liberty Media Corporation Series A Common Stock,United States,Entertainment,,TECH_FWONA,False,industry_not_in_rule
+FWONK,Liberty Media Corporation Series C Common Stock,United States,Entertainment,,TECH_FWONK,False,industry_not_in_rule
+GAB,Gabelli Equity Trust Inc. (The) Common Stock,United States,Asset Management,,TECH_GAB,False,industry_not_in_rule
+GABC,German American Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_GABC,False,industry_not_in_rule
+GAM,General American Investors Inc. Common Stock,United States,Asset Management,,TECH_GAM,False,industry_not_in_rule
+GAP,Gap Inc. (The) Common Stock,United States,Apparel Retail,,TECH_GAP,False,industry_not_in_rule
+GATX,GATX Corporation Common Stock,United States,Rental & Leasing Services,,TECH_GATX,False,industry_not_in_rule
+GBCI,Glacier Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_GBCI,False,industry_not_in_rule
+GCMG,GCM Grosvenor Inc. Class A Common Stock,United States,Asset Management,,TECH_GCMG,False,industry_not_in_rule
+GD,General Dynamics Corporation Common Stock,United States,Aerospace & Defense,,TECH_GD,False,industry_not_in_rule
+GE,GE Aerospace Common Stock,United States,Aerospace & Defense,,TECH_GE,False,industry_not_in_rule
+GEF,Greif Inc. Class A Common Stock,United States,Packaging & Containers,,TECH_GEF,False,industry_not_in_rule
+GEF.B,Greif Inc. Corporation Class B Common Stock,United States,,,TECH_GEF.B,False,industry_not_in_rule
+GEHC,GE HealthCare Technologies Inc. Common Stock ,United States,Medical Devices,,TECH_GEHC,False,industry_not_in_rule
+GEN,Gen Digital Inc. Common Stock,United States,Software - Infrastructure,35463922.8430748,TECH_GEN,True,
+GENVR,Gen Digital Inc. Contingent Value Rights,United States,,,TECH_GENVR,False,industry_not_in_rule
+GEO,Geo Group Inc (The) REIT,United States,Security & Protection Services,,TECH_GEO,False,industry_not_in_rule
+GFF,Griffon Corporation Common Stock,United States,Building Products & Equipment,,TECH_GFF,False,industry_not_in_rule
+GFI,Gold Fields Limited American Depositary Shares,South Africa,Gold,,TECH_GFI,False,industry_not_in_rule
+GFR,Greenfire Resources Ltd. Common Shares,Canada,Oil & Gas E&P,,TECH_GFR,False,industry_not_in_rule
+GGAL,Grupo Financiero Galicia S.A. American Depositary Shares,Argentina,Banks - Regional,,TECH_GGAL,False,industry_not_in_rule
+GGB,Gerdau S.A. Common Stock,Brazil,Steel,,TECH_GGB,False,industry_not_in_rule
+GGG,Graco Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_GGG,False,industry_not_in_rule
+GHC,Graham Holdings Company Common Stock,United States,Conglomerates,,TECH_GHC,False,industry_not_in_rule
+GIB,CGI Inc. Common Stock,Canada,Information Technology Services,,TECH_GIB,False,incomplete_price_history
+GIC,Global Industrial Company Common Stock,United States,Industrial Distribution,,TECH_GIC,False,industry_not_in_rule
+GIII,G-III Apparel Group LTD. Common Stock,United States,Apparel Manufacturing,,TECH_GIII,False,industry_not_in_rule
+GILD,Gilead Sciences Inc. Common Stock,United States,Drug Manufacturers - General,,TECH_GILD,False,industry_not_in_rule
+GIS,General Mills Inc. Common Stock,United States,Packaged Foods,,TECH_GIS,False,industry_not_in_rule
+GJS,Goldman Sachs Group Securities STRATS Trust for Goldman Sachs Group Securities Series 2006-2,United States,,,TECH_GJS,False,industry_not_in_rule
+GL,Globe Life Inc. Common Stock,United States,Insurance - Life,,TECH_GL,False,industry_not_in_rule
+GLNG,Golar Lng Ltd,Bermuda,Oil & Gas Midstream,,TECH_GLNG,False,industry_not_in_rule
+GLPI,Gaming and Leisure Properties Inc. Common Stock,United States,REIT - Specialty,,TECH_GLPI,False,industry_not_in_rule
+GLW,Corning Incorporated Common Stock,United States,Electronic Components,17496692.644472122,TECH_GLW,True,
+GLXY,Galaxy Digital Inc. Class A Common Stock,United States,Capital Markets,,TECH_GLXY,False,industry_not_in_rule
+GNK,Genco Shipping & Trading Limited Ordinary Shares New (Marshall Islands),United States,Marine Shipping,,TECH_GNK,False,industry_not_in_rule
+GNTX,Gentex Corporation Common Stock,United States,Auto Parts,,TECH_GNTX,False,industry_not_in_rule
+GOLD,Gold.com Inc. Common Stock,United States,Capital Markets,,TECH_GOLD,False,industry_not_in_rule
+GOOGM,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,United States,Internet Content & Information,,TECH_GOOGM,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+GOOGN,Alphabet Inc. Depositary Shares representing a 1/20th Interest in a Share of Series B Mandatory Convertible Preferred Stock,United States,Internet Content & Information,,TECH_GOOGN,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+GPC,Genuine Parts Company Common Stock,United States,Auto Parts,,TECH_GPC,False,industry_not_in_rule
+GPGI,GPGI Inc. Class A Common Stock,United States,Metal Fabrication,,TECH_GPGI,False,industry_not_in_rule
+GPK,Graphic Packaging Holding Company,United States,Packaging & Containers,,TECH_GPK,False,industry_not_in_rule
+GPN,Global Payments Inc. Common Stock,United States,Specialty Business Services,,TECH_GPN,False,industry_not_in_rule
+GRAB,Grab Holdings Limited Class A Ordinary Shares,Singapore,Software - Application,,TECH_GRAB,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+GRAL,GRAIL Inc. Common Stock ,United States,Diagnostics & Research,,TECH_GRAL,False,industry_not_in_rule
+GRC,Gorman-Rupp Company (The) Common Stock,United States,Specialty Industrial Machinery,,TECH_GRC,False,industry_not_in_rule
+GRFS,Grifols S.A. American Depositary Shares,Spain,Drug Manufacturers - General,,TECH_GRFS,False,industry_not_in_rule
+GSL,Global Ship Lease Inc New Class A Common Shares,United Kingdom,Marine Shipping,,TECH_GSL,False,industry_not_in_rule
+GTX,Garrett Motion Inc. Common Stock,Switzerland,Auto Parts,,TECH_GTX,False,industry_not_in_rule
+GTY,Getty Realty Corporation Common Stock,United States,REIT - Retail,,TECH_GTY,False,industry_not_in_rule
+GVA,Granite Construction Incorporated Common Stock,United States,Engineering & Construction,,TECH_GVA,False,industry_not_in_rule
+GWW,W.W. Grainger Inc. Common Stock,United States,Industrial Distribution,,TECH_GWW,False,industry_not_in_rule
+HAE,Haemonetics Corporation Common Stock,United States,Medical Devices,,TECH_HAE,False,industry_not_in_rule
+HAL,Halliburton Company Common Stock,United States,Oil & Gas Equipment & Services,,TECH_HAL,False,industry_not_in_rule
+HALO,Halozyme Therapeutics Inc. Common Stock,United States,Biotechnology,,TECH_HALO,False,industry_not_in_rule
+HAPN,Happen Inc. Common Stock,United States,Banks - Regional,,TECH_HAPN,False,industry_not_in_rule
+HAS,Hasbro Inc. Common Stock,United States,Leisure,,TECH_HAS,False,industry_not_in_rule
+HBAN,Huntington Bancshares Incorporated Common Stock,United States,Banks - Regional,,TECH_HBAN,False,industry_not_in_rule
+HBANL,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/40th Interest in a Share of 6.875% Series J Non-Cumulative Perpetual Preferred Stock,United States,Banks - Regional,,TECH_HBANL,False,industry_not_in_rule
+HBANM,Huntington Bancshares Incorporated Depositary Shares each representing a 1/1000th interest in a share of Huntington Series I Preferred Stock,United States,Banks - Regional,,TECH_HBANM,False,industry_not_in_rule
+HBANP,Huntington Bancshares Incorporated Depositary Shares 4.500% Series H Non-Cumulative Perpetual Preferred Stock,United States,Banks - Regional,,TECH_HBANP,False,industry_not_in_rule
+HBANZ,Huntington Bancshares Incorporated Depositary Shares Each Representing a 1/1000th Interest in a Share of 5.50% Series L Non-Cumulative Perpetual Preferred Stock,United States,Banks - Regional,,TECH_HBANZ,False,industry_not_in_rule
+HBM,Hudbay Minerals Inc. Ordinary Shares (Canada),Canada,Copper,,TECH_HBM,False,industry_not_in_rule
+HBNB,Hotel101 Global Holdings Corp. Class A Ordinary Shares,Singapore,Real Estate Services,,TECH_HBNB,False,industry_not_in_rule
+HCI,HCI Group Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_HCI,False,industry_not_in_rule
+HCSG,Healthcare Services Group Inc. Common Stock,United States,Medical Care Facilities,,TECH_HCSG,False,industry_not_in_rule
+HD,Home Depot Inc. (The) Common Stock,United States,Home Improvement Retail,,TECH_HD,False,industry_not_in_rule
+HE,Hawaiian Electric Industries Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_HE,False,industry_not_in_rule
+HHH,Howard Hughes Holdings Inc. Common Stock,United States,Real Estate - Development,,TECH_HHH,False,industry_not_in_rule
+HIG,The Hartford Insurance Group Inc. Common Stock,United States,Insurance - Diversified,,TECH_HIG,False,industry_not_in_rule
+HII,Huntington Ingalls Industries Inc. Common Stock,United States,Aerospace & Defense,,TECH_HII,False,industry_not_in_rule
+HIW,Highwoods Properties Inc. Common Stock,United States,REIT - Office,,TECH_HIW,False,industry_not_in_rule
+HL,Hecla Mining Company Common Stock,United States,Silver,,TECH_HL,False,industry_not_in_rule
+HLIT,Harmonic Inc. Common Stock,United States,Communication Equipment,1120985.625,TECH_HLIT,True,
+HLT,Hilton Worldwide Holdings Inc. Common Stock ,United States,Lodging,,TECH_HLT,False,industry_not_in_rule
+HMC,Honda Motor Company Ltd. Common Stock,Japan,Auto Manufacturers,,TECH_HMC,False,industry_not_in_rule
+HMN,Horace Mann Educators Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_HMN,False,industry_not_in_rule
+HMY,Harmony Gold Mining Company Limited,South Africa,Gold,,TECH_HMY,False,industry_not_in_rule
+HNI,HNI Corporation Common Stock,United States,"Furnishings, Fixtures & Appliances",,TECH_HNI,False,industry_not_in_rule
+HOG,Harley-Davidson Inc. Common Stock,United States,Recreational Vehicles,,TECH_HOG,False,industry_not_in_rule
+HON,Honeywell International Inc. Common Stock,United States,Conglomerates,,TECH_HON,False,industry_not_in_rule
+HONA,Honeywell Aerospace Inc. Common Stock ,United States,Aerospace & Defense,,TECH_HONA,False,industry_not_in_rule
+HOPE,Hope Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_HOPE,False,industry_not_in_rule
+HOS,Hornbeck Offshore Services Inc. Common Stock,United States,Marine Shipping,,TECH_HOS,False,industry_not_in_rule
+HP,Helmerich & Payne Inc. Common Stock,United States,Oil & Gas Drilling,,TECH_HP,False,industry_not_in_rule
+HPQ,HP Inc. Common Stock,United States,Computer Hardware,203300483.675629,TECH_HPQ,True,
+HQH,abrdn Healthcare Investors Shares of Beneficial Interest,United States,Asset Management,,TECH_HQH,False,industry_not_in_rule
+HR,Healthcare Realty Trust Incorporated Common Stock,United States,REIT - Healthcare Facilities,,TECH_HR,False,industry_not_in_rule
+HRB,H&R Block Inc. Common Stock,United States,Personal Services,,TECH_HRB,False,industry_not_in_rule
+HRL,Hormel Foods Corporation Common Stock,United States,Packaged Foods,,TECH_HRL,False,industry_not_in_rule
+HROW,Harrow Inc. Common Stock,United States,Drug Manufacturers - Specialty & Generic,,TECH_HROW,False,industry_not_in_rule
+HSBC,HSBC Holdings plc. Common Stock,United Kingdom,Banks - Diversified,,TECH_HSBC,False,industry_not_in_rule
+HSIC,Henry Schein Inc. Common Stock,United States,Medical Distribution,,TECH_HSIC,False,industry_not_in_rule
+HST,Host Hotels & Resorts Inc. Common Stock,United States,REIT - Hotel & Motel,,TECH_HST,False,industry_not_in_rule
+HSY,The Hershey Company Common Stock,United States,Confectioners,,TECH_HSY,False,industry_not_in_rule
+HTH,Hilltop Holdings Inc.,United States,Financial Conglomerates,,TECH_HTH,False,industry_not_in_rule
+HTO,H2O America Common Stock,United States,Utilities - Regulated Water,,TECH_HTO,False,industry_not_in_rule
+HTOEU,H2O America Equity Units,United States,Utilities - Regulated Water,,TECH_HTOEU,False,industry_not_in_rule
+HUM,Humana Inc. Common Stock,United States,Healthcare Plans,,TECH_HUM,False,industry_not_in_rule
+HUT,Hut 8 Corp. Common Stock,United States,Capital Markets,,TECH_HUT,False,industry_not_in_rule
+HWC,Hancock Whitney Corporation Common Stock,United States,Banks - Regional,,TECH_HWC,False,industry_not_in_rule
+HWCPZ,Hancock Whitney Corporation 6.25% Subordinated Notes due 2060,United States,,,TECH_HWCPZ,False,industry_not_in_rule
+HWKN,Hawkins Inc. Common Stock,United States,Specialty Chemicals,,TECH_HWKN,False,industry_not_in_rule
+HWM,Howmet Aerospace Inc. Common Stock,United States,Aerospace & Defense,,TECH_HWM,False,industry_not_in_rule
+HXL,Hexcel Corporation Common Stock,United States,Aerospace & Defense,,TECH_HXL,False,industry_not_in_rule
+HZN,Bright Horizon Energy Corporation Common Stock,United States,Utilities - Regulated Gas,,TECH_HZN,False,industry_not_in_rule
+IAG,Iamgold Corporation Ordinary Shares,Canada,Gold,,TECH_IAG,False,industry_not_in_rule
+IART,Integra LifeSciences Holdings Corporation Common Stock,United States,Medical Devices,,TECH_IART,False,industry_not_in_rule
+IBM,International Business Machines Corporation Common Stock,United States,Information Technology Services,275961627.50770503,TECH_IBM,True,
+IBN,ICICI Bank Limited Common Stock,India,Banks - Regional,,TECH_IBN,False,industry_not_in_rule
+ICUI,ICU Medical Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_ICUI,False,industry_not_in_rule
+IDA,IDACORP Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_IDA,False,industry_not_in_rule
+IDCC,InterDigital Inc. Common Stock,United States,Software - Application,4025403.75,TECH_IDCC,True,
+IDT,IDT Corporation Class B Common Stock,United States,Telecom Services,,TECH_IDT,False,incomplete_price_history
+IDXX,IDEXX Laboratories Inc. Common Stock,United States,Diagnostics & Research,,TECH_IDXX,False,industry_not_in_rule
+IEP,Icahn Enterprises L.P. Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_IEP,False,industry_not_in_rule
+IESC,IES Holdings Inc. Common Stock,United States,Engineering & Construction,,TECH_IESC,False,industry_not_in_rule
+IEX,IDEX Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_IEX,False,industry_not_in_rule
+IFF,International Flavors & Fragrances Inc. Common Stock,United States,Specialty Chemicals,,TECH_IFF,False,industry_not_in_rule
+IHG,Intercontinental Hotels Group American Depositary Shares (Each representing one Ordinary Share),United Kingdom,Lodging,,TECH_IHG,False,industry_not_in_rule
+IMAX,Imax Corporation Common Stock,Canada,Entertainment,,TECH_IMAX,False,industry_not_in_rule
+IMKTA,Ingles Markets Incorporated Class A Common Stock,United States,Grocery Stores,,TECH_IMKTA,False,industry_not_in_rule
+IMO,Imperial Oil Limited Common Stock,Canada,Oil & Gas Integrated,,TECH_IMO,False,industry_not_in_rule
+IMOS,ChipMOS TECHNOLOGIES INC. American Depositary Shares,Taiwan,Semiconductors,,TECH_IMOS,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+IMPPP,Imperial Petroleum Inc. 8.75% Series A Cumulative Redeemable Perpetual Preferred Shares,Greece,Oil & Gas Midstream,,TECH_IMPPP,False,industry_not_in_rule
+INBX,Inhibrx Biosciences Inc. Common Stock,United States,Biotechnology,,TECH_INBX,False,industry_not_in_rule
+INCY,Incyte Corp. Common Stock,United States,Biotechnology,,TECH_INCY,False,industry_not_in_rule
+INDB,Independent Bank Corp. Common Stock,United States,Banks - Regional,,TECH_INDB,False,industry_not_in_rule
+INFQ.WS,Infleqtion Inc. Warrants each whole warrant exercisable for one share of Common Stock at an exercise price of $11.50 per share,United States,,,TECH_INFQ.WS,False,industry_not_in_rule
+INFY,Infosys Limited American Depositary Shares,India,Information Technology Services,,TECH_INFY,False,incomplete_price_history
+INGR,Ingredion Incorporated Common Stock,United States,Packaged Foods,,TECH_INGR,False,industry_not_in_rule
+INOD,Innodata Inc. Common Stock,United States,Information Technology Services,,TECH_INOD,False,absolute_log_return_above_0.8
+INSM,Insmed Incorporated Common Stock,United States,Biotechnology,,TECH_INSM,False,industry_not_in_rule
+INTC,Intel Corporation Common Stock,United States,Semiconductors,465056712.8338623,TECH_INTC,True,
+INTR,Inter & Co. Inc. Class A Common Shares,Brazil,Banks - Regional,,TECH_INTR,False,industry_not_in_rule
+INTU,Intuit Inc. Common Stock,United States,Software - Application,57113596.31286621,TECH_INTU,True,
+INVX,Innovex International Inc. Common Stock,United States,Oil & Gas Equipment & Services,,TECH_INVX,False,industry_not_in_rule
+IOND,Ionic Digital Inc. Class A Common Stock,United States,Capital Markets,,TECH_IOND,False,industry_not_in_rule
+IONS,Ionis Pharmaceuticals Inc. Common Stock,United States,Biotechnology,,TECH_IONS,False,industry_not_in_rule
+IOSP,Innospec Inc. Common Stock,United States,Specialty Chemicals,,TECH_IOSP,False,industry_not_in_rule
+IOVA,Iovance Biotherapeutics Inc. Common Stock,United States,Biotechnology,,TECH_IOVA,False,industry_not_in_rule
+IP,International Paper Company Common Stock,United States,Packaging & Containers,,TECH_IP,False,industry_not_in_rule
+IPAR,Interparfums Inc. Common Stock,United States,Household & Personal Products,,TECH_IPAR,False,industry_not_in_rule
+IQMX,IQM Quantum Computers Oyj American Depositary Shares,Finland,Computer Hardware,,TECH_IQMX,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT,United States,REIT - Specialty,,TECH_IRM,False,industry_not_in_rule
+IRON,Disc Medicine Inc. Common Stock,United States,Biotechnology,,TECH_IRON,False,industry_not_in_rule
+IT,Gartner Inc. Common Stock,United States,Information Technology Services,9413363.75,TECH_IT,True,
+ITRI,Itron Inc. Common Stock,United States,Scientific & Technical Instruments,1675860.0,TECH_ITRI,True,
+ITUB,Itau Unibanco Banco Holding SA American Depositary Shares (Each repstg 500 Preferred shares),Brazil,Banks - Regional,,TECH_ITUB,False,industry_not_in_rule
+ITW,Illinois Tool Works Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_ITW,False,industry_not_in_rule
+IVZ,Invesco Ltd Common Stock,United States,Asset Management,,TECH_IVZ,False,industry_not_in_rule
+IX,ORIX Corporation American Depositary Shares,Japan,Financial Conglomerates,,TECH_IX,False,industry_not_in_rule
+JBHT,J.B. Hunt Transport Services Inc. Common Stock,United States,Integrated Freight & Logistics,,TECH_JBHT,False,industry_not_in_rule
+JBL,Jabil Inc. Common Stock,United States,Electronic Components,5843000.073127747,TECH_JBL,True,
+JBTM,JBT Marel Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_JBTM,False,industry_not_in_rule
+JCI,Johnson Controls International plc Ordinary Share,Switzerland,Building Products & Equipment,,TECH_JCI,False,industry_not_in_rule
+JEF,Jefferies Financial Group Inc. Common Stock,United States,Capital Markets,,TECH_JEF,False,industry_not_in_rule
+JJSF,J & J Snack Foods Corp. Common Stock,United States,Packaged Foods,,TECH_JJSF,False,industry_not_in_rule
+JKHY,Jack Henry & Associates Inc. Common Stock,United States,Information Technology Services,1106678.1021022797,TECH_JKHY,True,
+JLL,Jones Lang LaSalle Incorporated Common Stock,United States,Real Estate Services,,TECH_JLL,False,industry_not_in_rule
+JNJ,Johnson & Johnson Common Stock,United States,Drug Manufacturers - General,,TECH_JNJ,False,industry_not_in_rule
+JOE,St. Joe Company (The) Common Stock,United States,Real Estate - Diversified,,TECH_JOE,False,industry_not_in_rule
+JPM,JP Morgan Chase & Co. Common Stock,United States,Banks - Diversified,,TECH_JPM,False,industry_not_in_rule
+JSM,Navient LLC 6% Senior Notes due December 15 2043,United States,,,TECH_JSM,False,industry_not_in_rule
+KAI,Kadant Inc Common Stock,United States,Specialty Industrial Machinery,,TECH_KAI,False,industry_not_in_rule
+KALU,Kaiser Aluminum Corporation Common Stock,United States,Aluminum,,TECH_KALU,False,industry_not_in_rule
+KB,KB Financial Group Inc,South Korea,Banks - Regional,,TECH_KB,False,industry_not_in_rule
+KBH,KB Home Common Stock,United States,Residential Construction,,TECH_KBH,False,industry_not_in_rule
+KDP,Keurig Dr Pepper Inc. Common Stock,United States,Beverages - Non-Alcoholic,,TECH_KDP,False,industry_not_in_rule
+KEP,Korea Electric Power Corporation Common Stock,South Korea,Utilities - Regulated Electric,,TECH_KEP,False,industry_not_in_rule
+KEX,Kirby Corporation Common Stock,United States,Marine Shipping,,TECH_KEX,False,industry_not_in_rule
+KEY,KeyCorp Common Stock,United States,Banks - Regional,,TECH_KEY,False,industry_not_in_rule
+KHC,The Kraft Heinz Company Common Stock,United States,Packaged Foods,,TECH_KHC,False,industry_not_in_rule
+KIM,Kimco Realty Corporation (HC) Common Stock,United States,REIT - Retail,,TECH_KIM,False,industry_not_in_rule
+KKR,KKR & Co. Inc. Common Stock,United States,Asset Management,,TECH_KKR,False,industry_not_in_rule
+KLAC,KLA Corporation Common Stock,United States,Semiconductor Equipment & Materials,40996036.32760048,TECH_KLAC,True,
+KLIC,Kulicke and Soffa Industries Inc. Common Stock,Singapore,Semiconductor Equipment & Materials,9410833.4375,TECH_KLIC,True,
+KMB,Kimberly-Clark Corporation Common Stock,United States,Household & Personal Products,,TECH_KMB,False,industry_not_in_rule
+KMPR,Kemper Corporation,United States,Insurance - Property & Casualty,,TECH_KMPR,False,industry_not_in_rule
+KMT,Kennametal Inc. Common Stock,United States,Tools & Accessories,,TECH_KMT,False,industry_not_in_rule
+KMX,CarMax Inc,United States,Auto & Truck Dealerships,,TECH_KMX,False,industry_not_in_rule
+KNSL,Kinsale Capital Group Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_KNSL,False,industry_not_in_rule
+KO,Coca-Cola Company (The) Common Stock,United States,Beverages - Non-Alcoholic,,TECH_KO,False,industry_not_in_rule
+KOF,Coca Cola Femsa S.A.B. de C.V.  American Depositary Shares each representing 10 Units (each Unit consists of 3 Series B Shares and 5 Series L Shares),Mexico,Beverages - Non-Alcoholic,,TECH_KOF,False,industry_not_in_rule
+KR,Kroger Company (The) Common Stock,United States,Grocery Stores,,TECH_KR,False,industry_not_in_rule
+KRSA,Korsana Biosciences Inc. Ordinary Shares,United States,Biotechnology,,TECH_KRSA,False,industry_not_in_rule
+KSS,Kohl's Corporation Common Stock,United States,Department Stores,,TECH_KSS,False,industry_not_in_rule
+KT,KT Corporation Common Stock,South Korea,Telecom Services,,TECH_KT,False,incomplete_price_history
+KTOS,Kratos Defense & Security Solutions Inc. Common Stock,United States,Aerospace & Defense,,TECH_KTOS,False,industry_not_in_rule
+KWR,Quaker Houghton Common Stock,United States,Specialty Chemicals,,TECH_KWR,False,industry_not_in_rule
+KYIV,Kyivstar Group Ltd. Common Shares,United Arab Emirates,Telecom Services,,TECH_KYIV,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+L,Loews Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_L,False,industry_not_in_rule
+LAD,Lithia Motors Inc. Common Stock,United States,Auto & Truck Dealerships,,TECH_LAD,False,industry_not_in_rule
+LBTYA,Liberty Global Ltd. Class A Common Shares,United Kingdom,Telecom Services,,TECH_LBTYA,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LBTYB,Liberty Global Ltd. Class B Common Shares,United Kingdom,Telecom Services,,TECH_LBTYB,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LBTYK,Liberty Global Ltd. Class C Common Shares,United Kingdom,Telecom Services,,TECH_LBTYK,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LCID,Lucid Group Inc. Common Stock,United States,Auto Manufacturers,,TECH_LCID,False,industry_not_in_rule
+LCII,LCI Industries,United States,Recreational Vehicles,,TECH_LCII,False,industry_not_in_rule
+LDOS,Leidos Holdings Inc. Common Stock,United States,Information Technology Services,,TECH_LDOS,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LEA,Lear Corporation Common Stock,United States,Auto Parts,,TECH_LEA,False,industry_not_in_rule
+LECO,Lincoln Electric Holdings Inc. Common Shares,United States,Tools & Accessories,,TECH_LECO,False,industry_not_in_rule
+LEN,Lennar Corporation Class A Common Stock,United States,Residential Construction,,TECH_LEN,False,industry_not_in_rule
+LEN.B,Lennar Corporation Class B,United States,,,TECH_LEN.B,False,industry_not_in_rule
+LFUS,Littelfuse Inc. Common Stock,United States,Electronic Components,1404935.0,TECH_LFUS,True,
+LGND,Ligand Pharmaceuticals Incorporated Common Stock,United States,Biotechnology,,TECH_LGND,False,industry_not_in_rule
+LH,Labcorp Holdings Inc. Common Stock,United States,Diagnostics & Research,,TECH_LH,False,industry_not_in_rule
+LHX,L3Harris Technologies Inc. Common Stock,United States,Aerospace & Defense,,TECH_LHX,False,industry_not_in_rule
+LILA,Liberty Latin America Ltd. Class A Common Stock,United States,Telecom Services,,TECH_LILA,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LILAK,Liberty Latin America Ltd. Class C Common Stock,United States,Telecom Services,,TECH_LILAK,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LILAP,Liberty Latin America Ltd. 9.0% Fixed Rate Cumulative Perpetual Redeemable Series A Preference Shares,United States,Telecom Services,,TECH_LILAP,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LIN,Linde plc Ordinary Shares,United States,Specialty Chemicals,,TECH_LIN,False,industry_not_in_rule
+LITE,Lumentum Holdings Inc. Common Stock,United States,Communication Equipment,,TECH_LITE,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LIVN,LivaNova PLC Ordinary Shares,United Kingdom,Medical Devices,,TECH_LIVN,False,industry_not_in_rule
+LKFN,Lakeland Financial Corporation Common Stock,United States,Banks - Regional,,TECH_LKFN,False,industry_not_in_rule
+LLY,Eli Lilly and Company Common Stock,United States,Drug Manufacturers - General,,TECH_LLY,False,industry_not_in_rule
+LLYVA,Liberty Live Holdings Inc. Series A Liberty Live Group Common Stock,United States,Entertainment,,TECH_LLYVA,False,industry_not_in_rule
+LLYVK,Liberty Live Holdings Inc. Series C Liberty Live Group Common Stock,United States,Entertainment,,TECH_LLYVK,False,industry_not_in_rule
+LMT,Lockheed Martin Corporation Common Stock,United States,Aerospace & Defense,,TECH_LMT,False,industry_not_in_rule
+LNC,Lincoln National Corporation Common Stock,United States,Insurance - Life,,TECH_LNC,False,industry_not_in_rule
+LNT,Alliant Energy Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_LNT,False,industry_not_in_rule
+LOW,Lowe's Companies Inc. Common Stock,United States,Home Improvement Retail,,TECH_LOW,False,industry_not_in_rule
+LPX,Louisiana-Pacific Corporation Common Stock,United States,Building Products & Equipment,,TECH_LPX,False,industry_not_in_rule
+LRCX,Lam Research Corporation Common Stock,United States,Semiconductor Equipment & Materials,54552350.9137094,TECH_LRCX,True,
+LRN,Stride Inc. Common Stock,United States,Education & Training Services,,TECH_LRN,False,industry_not_in_rule
+LSCC,Lattice Semiconductor Corporation Common Stock,United States,Semiconductors,18976352.5,TECH_LSCC,True,
+LSPD,Lightspeed Commerce Inc. Subordinate Voting Shares,Canada,Software - Application,,TECH_LSPD,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+LSTR,Landstar System Inc. Common Stock,United States,Integrated Freight & Logistics,,TECH_LSTR,False,industry_not_in_rule
+LTC,LTC Properties Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_LTC,False,industry_not_in_rule
+LUMN,Lumen Technologies Inc. Common Stock,United States,Telecom Services,4806185.64250946,TECH_LUMN,True,
+LUV,Southwest Airlines Company Common Stock,United States,Airlines,,TECH_LUV,False,industry_not_in_rule
+LYB,LyondellBasell Industries NV Ordinary Shares Class A (Netherlands),Netherlands,Specialty Chemicals,,TECH_LYB,False,industry_not_in_rule
+LYG,Lloyds Banking Group Plc American Depositary Shares,United Kingdom,Banks - Regional,,TECH_LYG,False,industry_not_in_rule
+LYV,Live Nation Entertainment Inc. Common Stock,United States,Entertainment,,TECH_LYV,False,industry_not_in_rule
+M,Macy's Inc Common Stock,United States,Department Stores,,TECH_M,False,industry_not_in_rule
+MAA,Mid-America Apartment Communities Inc. Common Stock,United States,REIT - Residential,,TECH_MAA,False,industry_not_in_rule
+MAC,Macerich Company (The) Common Stock,United States,REIT - Retail,,TECH_MAC,False,industry_not_in_rule
+MAN,ManpowerGroup Common Stock,United States,Staffing & Employment Services,,TECH_MAN,False,industry_not_in_rule
+MAR,Marriott International Class A Common Stock,United States,Lodging,,TECH_MAR,False,industry_not_in_rule
+MARA,MARA Holdings Inc. Common Stock,United States,Capital Markets,,TECH_MARA,False,industry_not_in_rule
+MAS,Masco Corporation Common Stock,United States,Building Products & Equipment,,TECH_MAS,False,industry_not_in_rule
+MAT,Mattel Inc. Common Stock,United States,Leisure,,TECH_MAT,False,industry_not_in_rule
+MATX,Matson Inc. Common Stock,United States,Marine Shipping,,TECH_MATX,False,industry_not_in_rule
+MBINM,Merchants Bancorp Depositary Shares Each Representing a 1/40th Interest in a Share of 8.25% Fixed-Rate Reset Series D Non-Cumulative Perpetual Preferred Stock,United States,Banks - Regional,,TECH_MBINM,False,industry_not_in_rule
+MCD,McDonald's Corporation Common Stock,United States,Restaurants,,TECH_MCD,False,industry_not_in_rule
+MCHP,Microchip Technology Incorporated Common Stock,United States,Semiconductors,16502896.017384838,TECH_MCHP,True,
+MCHPP,Microchip Technology Incorporated Depositary Shares Each Representing a 1/20th Interest in a Share of 7.50% Series A Mandatory Convertible Preferred Stock,United States,Semiconductors,,TECH_MCHPP,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+MCK,McKesson Corporation Common Stock,United States,Medical Distribution,,TECH_MCK,False,industry_not_in_rule
+MCO,Moody's Corporation Common Stock,United States,Financial Data & Stock Exchanges,,TECH_MCO,False,industry_not_in_rule
+MCRI,Monarch Casino & Resort Inc. Common Stock,United States,Resorts & Casinos,,TECH_MCRI,False,industry_not_in_rule
+MCY,Mercury General Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_MCY,False,industry_not_in_rule
+MD,Pediatrix Medical Group Inc. Common Stock,United States,Medical Care Facilities,,TECH_MD,False,industry_not_in_rule
+MDLZ,Mondelez International Inc. Class A Common Stock,United States,Confectioners,,TECH_MDLZ,False,industry_not_in_rule
+MDT,Medtronic plc. Ordinary Shares,United States,Medical Devices,,TECH_MDT,False,industry_not_in_rule
+MDU,MDU Resources Group Inc. Common Stock (Holding Company),United States,Utilities - Regulated Gas,,TECH_MDU,False,industry_not_in_rule
+MEOH,Methanex Corporation Common Stock,Canada,Chemicals,,TECH_MEOH,False,industry_not_in_rule
+METAM,Meta Platforms Inc. Depositary Shares representing a 1/20th Interest in a Share of Series A Mandatory Convertible Preferred Stock,United States,,,TECH_METAM,False,industry_not_in_rule
+MFC,Manulife Financial Corporation Common Stock,Canada,Insurance - Life,,TECH_MFC,False,industry_not_in_rule
+MFG,Mizuho Financial Group Inc. Sponosred ADR (Japan),Japan,Banks - Regional,,TECH_MFG,False,industry_not_in_rule
+MFICL,MidCap Financial Investment Corporation 8.00% Notes due 2028,United States,,,TECH_MFICL,False,industry_not_in_rule
+MFP,Midera Food Processing Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_MFP,False,industry_not_in_rule
+MGA,Magna International Inc. Common Stock,Canada,Auto Parts,,TECH_MGA,False,industry_not_in_rule
+MGEE,MGE Energy Inc,United States,Utilities - Regulated Electric,,TECH_MGEE,False,industry_not_in_rule
+MGM,MGM Resorts International Common Stock,United States,Resorts & Casinos,,TECH_MGM,False,industry_not_in_rule
+MGNI,Magnite Inc. Common Stock,United States,Advertising Agencies,,TECH_MGNI,False,industry_not_in_rule
+MGRC,McGrath RentCorp Common Stock,United States,Rental & Leasing Services,,TECH_MGRC,False,industry_not_in_rule
+MHK,Mohawk Industries Inc. Common Stock,United States,"Furnishings, Fixtures & Appliances",,TECH_MHK,False,industry_not_in_rule
+MHO,M/I Homes Inc. Common Stock,United States,Residential Construction,,TECH_MHO,False,industry_not_in_rule
+MIDD,Middleby Corporation (The) Common Stock,United States,Specialty Industrial Machinery,,TECH_MIDD,False,industry_not_in_rule
+MIN,Aberdeen Intermediate Income Fund Common Shares of Beneficial Interest,United States,Asset Management,,TECH_MIN,False,industry_not_in_rule
+MIY,Blackrock MuniYield Michigan Quality Fund Inc. Common Stock,United States,Asset Management,,TECH_MIY,False,industry_not_in_rule
+MKC,McCormick & Company Incorporated Common Stock,United States,Packaged Foods,,TECH_MKC,False,industry_not_in_rule
+MKC.V,McCormick & Company Incorporated Common Stock,United States,,,TECH_MKC.V,False,industry_not_in_rule
+MKL,Markel Group Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_MKL,False,industry_not_in_rule
+MLI,Mueller Industries Inc. Common Stock,United States,Metal Fabrication,,TECH_MLI,False,industry_not_in_rule
+MLM,Martin Marietta Materials Inc. Common Stock,United States,Building Materials,,TECH_MLM,False,industry_not_in_rule
+MMM,3M Company Common Stock,United States,Conglomerates,,TECH_MMM,False,industry_not_in_rule
+MMSI,Merit Medical Systems Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_MMSI,False,industry_not_in_rule
+MNST,Monster Beverage Corporation,United States,Beverages - Non-Alcoholic,,TECH_MNST,False,industry_not_in_rule
+MO,Altria Group Inc.,United States,Tobacco,,TECH_MO,False,industry_not_in_rule
+MOD,Modexus Solutions Inc. Common Stock,United States,Building Products & Equipment,,TECH_MOD,False,industry_not_in_rule
+MOS,Mosaic Company (The) Common Stock,United States,Agricultural Inputs,,TECH_MOS,False,industry_not_in_rule
+MPC,Marathon Petroleum Corporation Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_MPC,False,industry_not_in_rule
+MPT,Medical Properties Trust Inc. common stock,United States,REIT - Healthcare Facilities,,TECH_MPT,False,industry_not_in_rule
+MQY,Blackrock MuniYield Quality Fund Inc. Common Stock,United States,Asset Management,,TECH_MQY,False,industry_not_in_rule
+MRK,Merck & Company Inc. Common Stock (new),United States,Drug Manufacturers - General,,TECH_MRK,False,industry_not_in_rule
+MRSH,Marsh Common Stock,United States,Insurance Brokers,,TECH_MRSH,False,industry_not_in_rule
+MS,Morgan Stanley Common Stock,United States,Capital Markets,,TECH_MS,False,industry_not_in_rule
+MSCI,MSCI Inc. Common Stock,United States,Financial Data & Stock Exchanges,,TECH_MSCI,False,industry_not_in_rule
+MSEX,Middlesex Water Company Common Stock,United States,Utilities - Regulated Water,,TECH_MSEX,False,industry_not_in_rule
+MSFT,Microsoft Corporation Common Stock,United States,Software - Infrastructure,462102648.0597687,TECH_MSFT,True,
+MSI,Motorola Solutions Inc. Common Stock,United States,Communication Equipment,263499355.43530732,TECH_MSI,True,
+MSM,MSC Industrial Direct Company Inc. Common Stock,United States,Industrial Distribution,,TECH_MSM,False,industry_not_in_rule
+MT,Arcelor Mittal NY Registry Shares NEW,Luxembourg,Steel,,TECH_MT,False,industry_not_in_rule
+MTB,M&T Bank Corporation Common Stock,United States,Banks - Regional,,TECH_MTB,False,industry_not_in_rule
+MTCH,Match Group Inc. Common Stock,United States,Internet Content & Information,2501821.397370064,TECH_MTCH,True,
+MTG,MGIC Investment Corporation Common Stock,United States,Insurance - Specialty,,TECH_MTG,False,industry_not_in_rule
+MTH,Meritage Homes Corporation Common Stock,United States,Residential Construction,,TECH_MTH,False,industry_not_in_rule
+MTRN,Materion Corporation,United States,Other Industrial Metals & Mining,,TECH_MTRN,False,industry_not_in_rule
+MTX,Minerals Technologies Inc. Common Stock,United States,Specialty Chemicals,,TECH_MTX,False,industry_not_in_rule
+MTZ,MasTec Inc. Common Stock,United States,Engineering & Construction,,TECH_MTZ,False,industry_not_in_rule
+MU,Micron Technology Inc. Common Stock,United States,Semiconductors,289464214.375,TECH_MU,True,
+MUA,Blackrock MuniAssets Fund Inc Common Stock,United States,Asset Management,,TECH_MUA,False,industry_not_in_rule
+MUFG,Mitsubishi UFJ Financial Group Inc. Common Stock,Japan,Banks - Diversified,,TECH_MUFG,False,industry_not_in_rule
+MUR,Murphy Oil Corporation Common Stock,United States,Oil & Gas E&P,,TECH_MUR,False,industry_not_in_rule
+MYE,Myers Industries Inc. Common Stock,United States,Packaging & Containers,,TECH_MYE,False,industry_not_in_rule
+MYI,Blackrock MuniYield Quality Fund III Inc Common Stock,United States,Asset Management,,TECH_MYI,False,industry_not_in_rule
+MZTI,The Marzetti Company Common Stock,United States,Packaged Foods,,TECH_MZTI,False,industry_not_in_rule
+NAMS,NewAmsterdam Pharma Company N.V. Ordinary Shares,Netherlands,Biotechnology,,TECH_NAMS,False,industry_not_in_rule
+NAMSW,NewAmsterdam Pharma Company N.V. Warrant,Netherlands,,,TECH_NAMSW,False,industry_not_in_rule
+NANO,Forge Nano Holdings Inc. Common Stock,United States,Semiconductor Equipment & Materials,,TECH_NANO,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+NAT,Nordic American Tankers Limited Common Stock,Bermuda,Oil & Gas Midstream,,TECH_NAT,False,industry_not_in_rule
+NBN,Northeast Bank Common Stock,United States,Banks - Regional,,TECH_NBN,False,industry_not_in_rule
+NBR,Nabors Industries Ltd.,Bermuda,Oil & Gas Drilling,,TECH_NBR,False,industry_not_in_rule
+NBTB,NBT Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_NBTB,False,industry_not_in_rule
+NCLH,Norwegian Cruise Line Holdings Ltd. Ordinary Shares,United States,Travel Services,,TECH_NCLH,False,industry_not_in_rule
+NDAQ,Nasdaq Inc. Common Stock,United States,Financial Data & Stock Exchanges,,TECH_NDAQ,False,industry_not_in_rule
+NDSN,Nordson Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_NDSN,False,industry_not_in_rule
+NE.WS,Noble Corporation plc Tranche 1 Warrants,United States,,,TECH_NE.WS,False,industry_not_in_rule
+NEE,NextEra Energy Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_NEE,False,industry_not_in_rule
+NEM,Newmont Corporation,United States,Gold,,TECH_NEM,False,industry_not_in_rule
+NEO,NeoGenomics Inc. Common Stock,United States,Diagnostics & Research,,TECH_NEO,False,industry_not_in_rule
+NEOG,Neogen Corporation Common Stock,United States,Medical Devices,,TECH_NEOG,False,industry_not_in_rule
+NESR,National Energy Services Reunited Corp Ordinary Shares,United States,Oil & Gas Equipment & Services,,TECH_NESR,False,industry_not_in_rule
+NEU,NewMarket Corp Common Stock,United States,Specialty Chemicals,,TECH_NEU,False,industry_not_in_rule
+NFEGP,New Fortress Energy Inc. Series A Mandatorily Convertible Preferred Stock,United States,Oil & Gas Midstream,,TECH_NFEGP,False,industry_not_in_rule
+NFG,National Fuel Gas Company Common Stock,United States,Oil & Gas Integrated,,TECH_NFG,False,industry_not_in_rule
+NGG,National Grid Transco PLC National Grid PLC (NEW) American Depositary Shares,United Kingdom,Utilities - Regulated Electric,,TECH_NGG,False,industry_not_in_rule
+NHC,National HealthCare Corporation Common Stock,United States,Medical Care Facilities,,TECH_NHC,False,industry_not_in_rule
+NHI,National Health Investors Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_NHI,False,industry_not_in_rule
+NHP,National Healthcare Properties Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_NHP,False,industry_not_in_rule
+NI,NiSource Inc Common Stock,United States,Utilities - Regulated Gas,,TECH_NI,False,industry_not_in_rule
+NICE,NICE Ltd American Depositary Shares,Israel,Software - Application,,TECH_NICE,False,incomplete_price_history
+NJR,NewJersey Resources Corporation Common Stock,United States,Utilities - Regulated Gas,,TECH_NJR,False,industry_not_in_rule
+NKE,Nike Inc. Common Stock,United States,Footwear & Accessories,,TECH_NKE,False,industry_not_in_rule
+NLST,Netlist Inc. Common Stock,United States,Electronics & Computer Distribution,,TECH_NLST,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+NLY,Annaly Capital Management Inc. Common Stock,United States,REIT - Mortgage,,TECH_NLY,False,industry_not_in_rule
+NMFCZ,New Mountain Finance Corporation 8.250% Notes due 2028,United States,,,TECH_NMFCZ,False,industry_not_in_rule
+NMR,Nomura Holdings Inc ADR American Depositary Shares,Japan,Capital Markets,,TECH_NMR,False,industry_not_in_rule
+NN,NextNav Inc. Common Stock,United States,Software - Infrastructure,,TECH_NN,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+NNN,NNN REIT Inc. Common Stock,United States,REIT - Retail,,TECH_NNN,False,industry_not_in_rule
+NOC,Northrop Grumman Corporation Common Stock,United States,Aerospace & Defense,,TECH_NOC,False,industry_not_in_rule
+NOK,Nokia Corporation Sponsored American Depositary Shares,Finland,Communication Equipment,134372078.62815857,TECH_NOK,True,
+NOV,NOV Inc. Common Stock,United States,Oil & Gas Equipment & Services,,TECH_NOV,False,industry_not_in_rule
+NOVT,Novanta Inc. Common Stock,United States,Scientific & Technical Instruments,,TECH_NOVT,False,incomplete_price_history
+NOVTU,Novanta Inc. Tangible Equity Units,United States,Scientific & Technical Instruments,,TECH_NOVTU,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+NPK,National Presto Industries Inc. Common Stock,United States,Aerospace & Defense,,TECH_NPK,False,industry_not_in_rule
+NPO,Enpro Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_NPO,False,industry_not_in_rule
+NRG,NRG Energy Inc. Common Stock,United States,Utilities - Independent Power Producers,,TECH_NRG,False,industry_not_in_rule
+NSC,Norfolk Southern Corporation Common Stock,United States,Railroads,,TECH_NSC,False,industry_not_in_rule
+NSIT,Insight Enterprises Inc. Common Stock,United States,Electronics & Computer Distribution,1730716.7226071,TECH_NSIT,True,
+NSP,Insperity Inc. Common Stock,United States,Staffing & Employment Services,,TECH_NSP,False,industry_not_in_rule
+NSSC,NAPCO Security Technologies Inc. Common Stock,United States,Security & Protection Services,,TECH_NSSC,False,industry_not_in_rule
+NTAP,NetApp Inc. Common Stock,United States,Software - Infrastructure,5244319.4900894165,TECH_NTAP,True,
+NTES,NetEase Inc. American Depositary Shares,China,Electronic Gaming & Multimedia,,TECH_NTES,False,incomplete_price_history
+NTRS,Northern Trust Corporation Common Stock,United States,Asset Management,,TECH_NTRS,False,industry_not_in_rule
+NTRSO,Northern Trust Corporation Depositary Shares Each Representing a 1/1000th Interest in a Share of Series E Non-Cumulative Perpetual Preferred Stock,United States,Asset Management,,TECH_NTRSO,False,industry_not_in_rule
+NUE,Nucor Corporation Common Stock,United States,Steel,,TECH_NUE,False,industry_not_in_rule
+NUTX,Nutex Health Inc. Common Stock,United States,Medical Care Facilities,,TECH_NUTX,False,industry_not_in_rule
+NVAX,Novavax Inc. Common Stock,United States,Biotechnology,,TECH_NVAX,False,industry_not_in_rule
+NVO,Novo Nordisk A/S Common Stock,Denmark,Drug Manufacturers - General,,TECH_NVO,False,industry_not_in_rule
+NVS,Novartis AG Common Stock,Switzerland,Drug Manufacturers - General,,TECH_NVS,False,industry_not_in_rule
+NVTS,Navitas Semiconductor Corporation Common Stock,United States,Semiconductors,,TECH_NVTS,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+NWL,Newell Brands Inc. Common Stock,United States,Household & Personal Products,,TECH_NWL,False,industry_not_in_rule
+NWN,Northwest Natural Holding Company Common Stock,United States,Utilities - Regulated Gas,,TECH_NWN,False,industry_not_in_rule
+NWS,News Corporation Class B Common Stock,United States,Entertainment,,TECH_NWS,False,industry_not_in_rule
+NWSA,News Corporation Class A Common Stock,United States,Entertainment,,TECH_NWSA,False,industry_not_in_rule
+NYAX,Nayax Ltd. Ordinary Shares,Israel,Software - Infrastructure,,TECH_NYAX,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+NYT,New York Times Company (The) Common Stock,United States,Publishing,,TECH_NYT,False,industry_not_in_rule
+O,Realty Income Corporation Common Stock,United States,REIT - Retail,,TECH_O,False,industry_not_in_rule
+OBX,Obsidian Therapeutics Inc. Common Stock,United States,Biotechnology,,TECH_OBX,False,industry_not_in_rule
+OC,Owens Corning Inc Common Stock New,United States,Building Products & Equipment,,TECH_OC,False,industry_not_in_rule
+OCFC,OceanFirst Financial Corp. Common Stock,United States,Banks - Regional,,TECH_OCFC,False,industry_not_in_rule
+OCTV,Octave Intelligence plc Class B Ordinary Shares,United States,Software - Application,,TECH_OCTV,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+ODC,Oil-Dri Corporation Of America Common Stock,United States,Specialty Chemicals,,TECH_ODC,False,industry_not_in_rule
+ODFL,Old Dominion Freight Line Inc. Common Stock,United States,Trucking,,TECH_ODFL,False,industry_not_in_rule
+OFG,OFG Bancorp Common Stock,Puerto Rico,Banks - Regional,,TECH_OFG,False,industry_not_in_rule
+OGE,OGE Energy Corp Common Stock,United States,Utilities - Regulated Electric,,TECH_OGE,False,industry_not_in_rule
+OHI,Omega Healthcare Investors Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_OHI,False,industry_not_in_rule
+OII,Oceaneering International Inc. Common Stock,United States,Oil & Gas Equipment & Services,,TECH_OII,False,industry_not_in_rule
+OKE,ONEOK Inc. Common Stock,United States,Oil & Gas Midstream,,TECH_OKE,False,industry_not_in_rule
+OLED,Universal Display Corporation Common Stock,United States,Electronic Components,,TECH_OLED,False,incomplete_price_history
+OLN,Olin Corporation Common Stock,United States,Chemicals,,TECH_OLN,False,industry_not_in_rule
+OMC,Omnicom Group Inc. Common Stock,United States,Advertising Agencies,,TECH_OMC,False,industry_not_in_rule
+ON,ON Semiconductor Corporation Common Stock,United States,Semiconductors,,TECH_ON,False,incomplete_price_history
+ONB,Old National Bancorp Common Stock,United States,Banks - Regional,,TECH_ONB,False,industry_not_in_rule
+ONBPO,Old National Bancorp Depositary Shares Each Representing a 1/40th Interest in a Share of Series C Preferred Stock,United States,Banks - Regional,,TECH_ONBPO,False,industry_not_in_rule
+ONBPP,Old National Bancorp Depositary Shares Each Representing a 1/40th Interest in a Share of Series A Preferred Stock,United States,Banks - Regional,,TECH_ONBPP,False,industry_not_in_rule
+ONDS,Ondas Inc. Common Stock,United States,Communication Equipment,,TECH_ONDS,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+ONTO,Onto Innovation Inc. Common Stock,United States,Semiconductor Equipment & Materials,,TECH_ONTO,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+OPCH,Option Care Health Inc. Common Stock,United States,Medical Care Facilities,,TECH_OPCH,False,industry_not_in_rule
+OPK,OPKO Health Inc. Common Stock,United States,Diagnostics & Research,,TECH_OPK,False,industry_not_in_rule
+OPLN,OPENLANE Inc. Common Stock,United States,Auto & Truck Dealerships,,TECH_OPLN,False,industry_not_in_rule
+ORCL,Oracle Corporation Common Stock,United States,Software - Infrastructure,185442279.7474712,TECH_ORCL,True,
+ORI,Old Republic International Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_ORI,False,industry_not_in_rule
+ORKA,Oruka Therapeutics Inc. Common Stock,United States,Biotechnology,,TECH_ORKA,False,industry_not_in_rule
+ORLY,O'Reilly Automotive Inc. Common Stock,United States,Auto Parts,,TECH_ORLY,False,industry_not_in_rule
+OSBC,Old Second Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_OSBC,False,industry_not_in_rule
+OSK,Oshkosh Corporation (Holding Company)Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_OSK,False,industry_not_in_rule
+OSW,OneSpaWorld Holdings Limited Common Shares,Bahamas,Leisure,,TECH_OSW,False,industry_not_in_rule
+OTTR,Otter Tail Corporation Common Stock,United States,Conglomerates,,TECH_OTTR,False,industry_not_in_rule
+OUST,Ouster Inc. Common Stock,United States,Electronic Components,,TECH_OUST,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+OVV,Ovintiv Inc. (DE),Canada,Oil & Gas E&P,,TECH_OVV,False,industry_not_in_rule
+OXLCL,Oxford Lane Capital Corp. 6.75% Notes due 2031,United States,,,TECH_OXLCL,False,industry_not_in_rule
+OXLCM,Oxford Lane Capital Corp. Preferred Stock Shares 8.25% Series 2031,United States,,,TECH_OXLCM,False,industry_not_in_rule
+OXLCN,Oxford Lane Capital Corp. 7.125% Series 2029 Term Preferred Stock,United States,Asset Management,,TECH_OXLCN,False,industry_not_in_rule
+OXLCO,Oxford Lane Capital Corp. Preferred Stock Shares 6.00% Series 2029,United States,Asset Management,,TECH_OXLCO,False,industry_not_in_rule
+OXSQG,Oxford Square Capital Corp. 5.50% Notes due 2028,United States,,,TECH_OXSQG,False,industry_not_in_rule
+OXY,Occidental Petroleum Corporation Common Stock,United States,Oil & Gas E&P,,TECH_OXY,False,industry_not_in_rule
+OXY.WS,Occidental Petroleum Corporation Warrants ,United States,,,TECH_OXY.WS,False,industry_not_in_rule
+OZK,Bank OZK Common Stock,United States,Banks - Regional,,TECH_OZK,False,industry_not_in_rule
+OZKAP,Bank OZK 4.625% Series A Non-Cumulative Perpetual Preferred Stock,United States,Banks - Regional,,TECH_OZKAP,False,industry_not_in_rule
+PAAS,Pan American Silver Corp. Common Stock,Canada,Gold,,TECH_PAAS,False,industry_not_in_rule
+PAG,Penske Automotive Group Inc. Common Stock,United States,Auto & Truck Dealerships,,TECH_PAG,False,industry_not_in_rule
+PAGP,Plains GP Holdings L.P. Class A Units representing Limited Partner Interests,United States,Oil & Gas Midstream,,TECH_PAGP,False,industry_not_in_rule
+PAM,Pampa Energia S.A.,Argentina,Conglomerates,,TECH_PAM,False,industry_not_in_rule
+PANW,Palo Alto Networks Inc. Common Stock,United States,Software - Infrastructure,,TECH_PANW,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+PARR,Par Pacific Holdings Inc.  Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_PARR,False,industry_not_in_rule
+PATK,Patrick Industries Inc. Common Stock,United States,Recreational Vehicles,,TECH_PATK,False,industry_not_in_rule
+PAYO,Payoneer Global Inc. Common Stock,United States,Software - Infrastructure,,TECH_PAYO,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+PAYX,Paychex Inc. Common Stock,United States,Software - Application,14172956.732129812,TECH_PAYX,True,
+PB,Prosperity Bancshares Inc. Common Stock,United States,Banks - Regional,,TECH_PB,False,industry_not_in_rule
+PBA,Pembina Pipeline Corp. Ordinary Shares (Canada),Canada,Oil & Gas Midstream,,TECH_PBA,False,industry_not_in_rule
+PBI,Pitney Bowes Inc. Common Stock,United States,Integrated Freight & Logistics,,TECH_PBI,False,industry_not_in_rule
+PBR,Petroleo Brasileiro S.A. Petrobras ADS,Brazil,Oil & Gas Integrated,,TECH_PBR,False,industry_not_in_rule
+PCAR,PACCAR Inc. Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_PCAR,False,industry_not_in_rule
+PCG,Pacific Gas & Electric Co. Common Stock,United States,Utilities - Regulated Electric,,TECH_PCG,False,industry_not_in_rule
+PDM,Piedmont Realty Trust Inc. Class A Common Stock,United States,REIT - Office,,TECH_PDM,False,industry_not_in_rule
+PDS,Precision Drilling Corporation Common Stock,Canada,Oil & Gas Drilling,,TECH_PDS,False,industry_not_in_rule
+PEBO,Peoples Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_PEBO,False,industry_not_in_rule
+PEG,Public Service Enterprise Group Incorporated Common Stock,United States,Utilities - Regulated Electric,,TECH_PEG,False,industry_not_in_rule
+PENN,PENN Entertainment Inc. Common Stock,United States,Resorts & Casinos,,TECH_PENN,False,industry_not_in_rule
+PEP,PepsiCo Inc. Common Stock,United States,Beverages - Non-Alcoholic,,TECH_PEP,False,industry_not_in_rule
+PFBC,Preferred Bank Common Stock,United States,Banks - Regional,,TECH_PFBC,False,industry_not_in_rule
+PFE,Pfizer Inc. Common Stock,United States,Drug Manufacturers - General,,TECH_PFE,False,industry_not_in_rule
+PG,Procter & Gamble Company (The) Common Stock,United States,Household & Personal Products,,TECH_PG,False,industry_not_in_rule
+PGEN,Precigen Inc. Common Stock,United States,Biotechnology,,TECH_PGEN,False,industry_not_in_rule
+PGR,Progressive Corporation (The) Common Stock,United States,Insurance - Property & Casualty,,TECH_PGR,False,industry_not_in_rule
+PGY,Pagaya Technologies Ltd. Class A Ordinary Shares,United States,Software - Infrastructure,,TECH_PGY,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+PH,Parker-Hannifin Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_PH,False,industry_not_in_rule
+PHG,Koninklijke Philips N.V. NY Registry Shares,Netherlands,Medical Devices,,TECH_PHG,False,industry_not_in_rule
+PHI,PLDT Inc. Sponsored ADR,Philippines,Telecom Services,4553758.125,TECH_PHI,True,
+PHM,PulteGroup Inc. Common Stock,United States,Residential Construction,,TECH_PHM,False,industry_not_in_rule
+PII,Polaris Inc. Common Stock,United States,Recreational Vehicles,,TECH_PII,False,industry_not_in_rule
+PKX,POSCO HOLDINGS INC. American Depositary Shares (Each representing 1/4th of a share of Common Stock),South Korea,Steel,,TECH_PKX,False,industry_not_in_rule
+PLAB,Photronics Inc. Common Stock,United States,Semiconductor Equipment & Materials,3026743.125,TECH_PLAB,True,
+PLBL,Polibeli Group Ltd Class A Ordinary Shares,Indonesia,Department Stores,,TECH_PLBL,False,industry_not_in_rule
+PLD,Prologis Inc. Common Stock,United States,REIT - Industrial,,TECH_PLD,False,industry_not_in_rule
+PLPC,Preformed Line Products Company Common Stock,United States,Electrical Equipment & Parts,,TECH_PLPC,False,industry_not_in_rule
+PLTR,Palantir Technologies Inc. Class A Common Stock,United States,Software - Infrastructure,,TECH_PLTR,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+PLXS,Plexus Corp. Common Stock,United States,Electronic Components,162312.5,TECH_PLXS,True,
+PM,Philip Morris International Inc Common Stock,United States,Tobacco,,TECH_PM,False,industry_not_in_rule
+PNC,PNC Financial Services Group Inc. (The) Common Stock,United States,Banks - Regional,,TECH_PNC,False,industry_not_in_rule
+PNFP,Pinnacle Financial Partners Inc. Common stock,United States,Banks - Regional,,TECH_PNFP,False,industry_not_in_rule
+PNR,Pentair plc. Ordinary Share,Switzerland,Specialty Industrial Machinery,,TECH_PNR,False,industry_not_in_rule
+PNTG,The Pennant Group Inc. Common Stock ,United States,Medical Care Facilities,,TECH_PNTG,False,industry_not_in_rule
+PNW,Pinnacle West Capital Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_PNW,False,industry_not_in_rule
+POOL,Pool Corporation Common Stock,United States,Industrial Distribution,,TECH_POOL,False,industry_not_in_rule
+POR,Portland General Electric Co Common Stock,United States,Utilities - Regulated Electric,,TECH_POR,False,industry_not_in_rule
+POWL,Powell Industries Inc. Common Stock,United States,Electrical Equipment & Parts,,TECH_POWL,False,industry_not_in_rule
+POWWP,Outdoor Holding Company 8.75% Series A Cumulative Redeemable Perpetual Preferred Stock,United States,Aerospace & Defense,,TECH_POWWP,False,industry_not_in_rule
+PPC,Pilgrim's Pride Corporation Common Stock,United States,Packaged Foods,,TECH_PPC,False,industry_not_in_rule
+PPG,PPG Industries Inc. Common Stock,United States,Specialty Chemicals,,TECH_PPG,False,industry_not_in_rule
+PPL,PPL Corporation Common Stock,United States,Utilities - Regulated Electric,,TECH_PPL,False,industry_not_in_rule
+PPLC,PPL Corporation Corporate Units,United States,Utilities - Regulated Electric,,TECH_PPLC,False,industry_not_in_rule
+PPLI,People Incorporated Common Stock,United States,Internet Content & Information,2501821.335628259,TECH_PPLI,True,
+PPTA,Perpetua Resources Corp. Common Shares,Canada,Other Precious Metals & Mining,,TECH_PPTA,False,industry_not_in_rule
+PRDO,Perdoceo Education Corporation Common Stock,United States,Education & Training Services,,TECH_PRDO,False,industry_not_in_rule
+PRG,PROG Holdings Inc. Common Stock,United States,Rental & Leasing Services,,TECH_PRG,False,industry_not_in_rule
+PRGO,Perrigo Company plc Ordinary Shares,United States,Drug Manufacturers - Specialty & Generic,,TECH_PRGO,False,industry_not_in_rule
+PRGS,Progress Software Corporation Common Stock (DE),United States,Software - Infrastructure,3754215.2006721497,TECH_PRGS,True,
+PRIM,Primoris Services Corporation Common Stock,United States,Engineering & Construction,,TECH_PRIM,False,industry_not_in_rule
+PRK,Park National Corporation Common Stock,United States,Banks - Regional,,TECH_PRK,False,industry_not_in_rule
+PRM,Perimeter Group Inc. Common Stock,Luxembourg,Specialty Chemicals,,TECH_PRM,False,industry_not_in_rule
+PRSU,Pursuit Attractions and Hospitality Inc. Common Stock,United States,Travel Services,,TECH_PRSU,False,industry_not_in_rule
+PSA,Public Storage Common Stock,United States,REIT - Industrial,,TECH_PSA,False,industry_not_in_rule
+PSMT,PriceSmart Inc. Common Stock,United States,Discount Stores,,TECH_PSMT,False,industry_not_in_rule
+PSO,Pearson Plc Common Stock,United Kingdom,Publishing,,TECH_PSO,False,industry_not_in_rule
+PSQL,Pasqal Holding SA Ordinary Share,France,Computer Hardware,,TECH_PSQL,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+PSX,Phillips 66 Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_PSX,False,industry_not_in_rule
+PTC,PTC Inc. Common Stock,United States,Software - Application,55256496.875,TECH_PTC,True,
+PTEN,Patterson-UTI Energy Inc. Common Stock,United States,Oil & Gas Drilling,,TECH_PTEN,False,industry_not_in_rule
+PUK,Prudential Public Limited Company Common Stock,United Kingdom,Insurance - Life,,TECH_PUK,False,industry_not_in_rule
+PURR,Hyperliquid Strategies Inc Common Stock,United States,Capital Markets,,TECH_PURR,False,industry_not_in_rule
+PVH,PVH Corp. Common Stock,United States,Apparel Manufacturing,,TECH_PVH,False,industry_not_in_rule
+PVLA,Palvella Therapeutics Inc. Common Stock,United States,Biotechnology,,TECH_PVLA,False,industry_not_in_rule
+PWR,Quanta Services Inc. Common Stock,United States,Engineering & Construction,,TECH_PWR,False,industry_not_in_rule
+PYPL,PayPal Holdings Inc. Common Stock,United States,Credit Services,,TECH_PYPL,False,industry_not_in_rule
+QBTS,D-Wave Quantum Inc. Common Stock,United States,Computer Hardware,,TECH_QBTS,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+QCOM,QUALCOMM Incorporated Common Stock,United States,Semiconductors,53213911.336364746,TECH_QCOM,True,
+QCRH,QCR Holdings Inc. Common Stock,United States,Banks - Regional,,TECH_QCRH,False,industry_not_in_rule
+QQQX,Nuveen NASDAQ 100 Dynamic Overwrite Fund Shares of Beneficial Interest,United States,Asset Management,,TECH_QQQX,False,industry_not_in_rule
+QS,QuantumScape Corporation Class A Common Stock,United States,Auto Parts,,TECH_QS,False,industry_not_in_rule
+QUBT,Quantum Computing Inc. Common Stock,United States,Computer Hardware,,TECH_QUBT,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+QXO,QXO Inc. Common Stock,United States,Industrial Distribution,,TECH_QXO,False,industry_not_in_rule
+R,Ryder System Inc. Common Stock,United States,Rental & Leasing Services,,TECH_R,False,industry_not_in_rule
+RBA,RB Global Inc. Common Stock,Canada,Specialty Business Services,,TECH_RBA,False,industry_not_in_rule
+RCI,Rogers Communication Inc. Common Stock,Canada,Telecom Services,,TECH_RCI,False,incomplete_price_history
+RCL,Royal Caribbean Cruises Ltd. Common Stock,United States,Travel Services,,TECH_RCL,False,industry_not_in_rule
+RDN,Radian Group Inc. Common Stock,United States,Insurance - Specialty,,TECH_RDN,False,industry_not_in_rule
+RDNT,RadNet Inc. Common Stock,United States,Diagnostics & Research,,TECH_RDNT,False,industry_not_in_rule
+RDVT,Red Violet Inc. Common Stock ,United States,Software - Application,,TECH_RDVT,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+RDY,Dr. Reddy's Laboratories Ltd Common Stock,India,Drug Manufacturers - Specialty & Generic,,TECH_RDY,False,industry_not_in_rule
+REG,Regency Centers Corporation Common Stock,United States,REIT - Retail,,TECH_REG,False,industry_not_in_rule
+REGCO,Regency Centers Corporation 5.875% Series B Cumulative Redeemable Preferred Stock,United States,REIT - Retail,,TECH_REGCO,False,industry_not_in_rule
+REGCP,Regency Centers Corporation 6.25% Series A Cumulative Redeemable Preferred Stock,United States,REIT - Retail,,TECH_REGCP,False,industry_not_in_rule
+REGN,Regeneron Pharmaceuticals Inc. Common Stock,United States,Biotechnology,,TECH_REGN,False,industry_not_in_rule
+RES,RPC Inc. Common Stock,United States,Oil & Gas Equipment & Services,,TECH_RES,False,industry_not_in_rule
+REX,REX American Resources Corporation,United States,Chemicals,,TECH_REX,False,industry_not_in_rule
+RF,Regions Financial Corporation Common Stock,United States,Banks - Regional,,TECH_RF,False,industry_not_in_rule
+RGA,Reinsurance Group of America Incorporated Common Stock,United States,Insurance - Reinsurance,,TECH_RGA,False,industry_not_in_rule
+RGEN,Repligen Corporation Common Stock,United States,Medical Instruments & Supplies,,TECH_RGEN,False,industry_not_in_rule
+RGLD,Royal Gold Inc. Common Stock,United States,Gold,,TECH_RGLD,False,industry_not_in_rule
+RGTI,Rigetti Computing Inc. Common Stock,United States,Computer Hardware,,TECH_RGTI,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+RHI,Robert Half Inc. Common Stock,United States,Staffing & Employment Services,,TECH_RHI,False,industry_not_in_rule
+RHLD,Resolute Holdings Management Common Stock ,United States,Specialty Business Services,,TECH_RHLD,False,industry_not_in_rule
+RHP,Ryman Hospitality Properties Inc. (REIT),United States,REIT - Hotel & Motel,,TECH_RHP,False,industry_not_in_rule
+RIG,Transocean Ltd (Switzerland) Common Stock,Switzerland,Oil & Gas Drilling,,TECH_RIG,False,industry_not_in_rule
+RIOT,Riot Platforms Inc. Common Stock ,United States,Capital Markets,,TECH_RIOT,False,industry_not_in_rule
+RITM,Rithm Capital Corp. Common Stock,United States,REIT - Mortgage,,TECH_RITM,False,industry_not_in_rule
+RJF,Raymond James Financial Inc. Common Stock,United States,Asset Management,,TECH_RJF,False,industry_not_in_rule
+RLI,RLI Corp. Common Stock (DE),United States,Insurance - Property & Casualty,,TECH_RLI,False,industry_not_in_rule
+RMD,ResMed Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_RMD,False,industry_not_in_rule
+RNR,RenaissanceRe Holdings Ltd. Common Stock,Bermuda,Insurance - Reinsurance,,TECH_RNR,False,industry_not_in_rule
+RNW,ReNew Energy Global plc Class A Ordinary Shares,United Kingdom,Utilities - Renewable,,TECH_RNW,False,industry_not_in_rule
+ROG,Rogers Corporation Common Stock,United States,Electronic Components,230183.125,TECH_ROG,True,
+ROIV,Roivant Sciences Ltd. Common Shares,United Kingdom,Biotechnology,,TECH_ROIV,False,industry_not_in_rule
+ROK,Rockwell Automation Inc. Common Stock,United States,Specialty Industrial Machinery,,TECH_ROK,False,industry_not_in_rule
+ROL,Rollins Inc. Common Stock,United States,Personal Services,,TECH_ROL,False,industry_not_in_rule
+ROP,Roper Technologies Inc. Common Stock,United States,Software - Application,467733.125,TECH_ROP,True,
+ROST,Ross Stores Inc. Common Stock,United States,Apparel Retail,,TECH_ROST,False,industry_not_in_rule
+RPM,RPM International Inc. Common Stock,United States,Specialty Chemicals,,TECH_RPM,False,industry_not_in_rule
+RRC,Range Resources Corporation Common Stock,United States,Oil & Gas E&P,,TECH_RRC,False,industry_not_in_rule
+RRX,Regal Rexnord Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_RRX,False,industry_not_in_rule
+RS,Reliance Inc. Common Stock,United States,Steel,,TECH_RS,False,industry_not_in_rule
+RTX,RTX Corporation Common Stock,United States,Aerospace & Defense,,TECH_RTX,False,industry_not_in_rule
+RUSHA,Rush Enterprises Inc. Common Stock Cl A,United States,Auto & Truck Dealerships,,TECH_RUSHA,False,industry_not_in_rule
+RUSHB,Rush Enterprises Inc. Class B,United States,Auto & Truck Dealerships,,TECH_RUSHB,False,industry_not_in_rule
+RVT,Royce Small-Cap Trust Inc. Common Stock,United States,Asset Management,,TECH_RVT,False,industry_not_in_rule
+RVTY,Revvity Inc. Common Stock,United States,Diagnostics & Research,,TECH_RVTY,False,industry_not_in_rule
+RY,Royal Bank Of Canada Common Stock,Canada,Banks - Diversified,,TECH_RY,False,industry_not_in_rule
+RYN,Rayonier Inc. REIT Common Stock,United States,REIT - Specialty,,TECH_RYN,False,industry_not_in_rule
+SAIA,Saia Inc. Common Stock,United States,Trucking,,TECH_SAIA,False,industry_not_in_rule
+SAIC,Science Applications International Corporation Common Stock,United States,Information Technology Services,,TECH_SAIC,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+SAM,Boston Beer Company Inc. (The) Common Stock,United States,Beverages - Brewers,,TECH_SAM,False,industry_not_in_rule
+SAN,Banco Santander S.A. Sponsored ADR (Spain),Spain,Banks - Diversified,,TECH_SAN,False,industry_not_in_rule
+SANM,Sanmina Corporation Common Stock,United States,Electronic Components,5546598.43828125,TECH_SANM,True,
+SAP,SAP  SE ADS,Germany,Software - Application,360819.375,TECH_SAP,True,
+SATA,Strive Inc. Variable Rate Series A Perpetual Preferred Stock,United States,Asset Management,,TECH_SATA,False,industry_not_in_rule
+SATS,Strive Inc. 15% Series A Perpetual SATS Preferred Stock,United States,Asset Management,,TECH_SATS,False,industry_not_in_rule
+SBCF,Seacoast Banking Corporation of Florida Common Stock,United States,Banks - Regional,,TECH_SBCF,False,industry_not_in_rule
+SBGI,Sinclair Inc. Class A Common Stock,United States,Broadcasting,,TECH_SBGI,False,industry_not_in_rule
+SBH,Sally Beauty Holdings Inc. (Name to be changed from Sally Holdings Inc.) Common Stock,United States,Specialty Retail,,TECH_SBH,False,industry_not_in_rule
+SBLK,Star Bulk Carriers Corp. Common Shares,Greece,Marine Shipping,,TECH_SBLK,False,industry_not_in_rule
+SBRA,Sabra Health Care REIT Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_SBRA,False,industry_not_in_rule
+SBSW,D/B/A Sibanye-Stillwater Limited ADS,South Africa,Other Precious Metals & Mining,,TECH_SBSW,False,industry_not_in_rule
+SBUX,Starbucks Corporation Common Stock,United States,Restaurants,,TECH_SBUX,False,industry_not_in_rule
+SCCD,Sachem Capital Corp. 6.00% Notes due 2026,United States,,,TECH_SCCD,False,not_equity
+SCCO,Southern Copper Corporation Common Stock,United States,Copper,,TECH_SCCO,False,industry_not_in_rule
+SCHW,Charles Schwab Corporation (The) Common Stock,United States,Capital Markets,,TECH_SCHW,False,industry_not_in_rule
+SCI,Service Corporation International Common Stock,United States,Personal Services,,TECH_SCI,False,industry_not_in_rule
+SCL,Stepan Company Common Stock,United States,Specialty Chemicals,,TECH_SCL,False,industry_not_in_rule
+SEIC,SEI Investments Company Common Stock,United States,Asset Management,,TECH_SEIC,False,industry_not_in_rule
+SENEA,Seneca Foods Corp. Class A Common Stock,United States,Packaged Foods,,TECH_SENEA,False,industry_not_in_rule
+SENEB,Seneca Foods Corp. Class B Common Stock,United States,Packaged Foods,,TECH_SENEB,False,industry_not_in_rule
+SEZL,Sezzle Inc. Common Stock,United States,Credit Services,,TECH_SEZL,False,industry_not_in_rule
+SF,Stifel Financial Corporation Common Stock,United States,Capital Markets,,TECH_SF,False,industry_not_in_rule
+SFBS,ServisFirst Bancshares Inc. Common Stock,United States,Banks - Regional,,TECH_SFBS,False,industry_not_in_rule
+SFL,SFL Corporation Ltd,Bermuda,Marine Shipping,,TECH_SFL,False,industry_not_in_rule
+SFNC,Simmons First National Corporation Class A Common Stock,United States,Banks - Regional,,TECH_SFNC,False,industry_not_in_rule
+SGI,Somnigroup International Inc. Common Stock,United States,"Furnishings, Fixtures & Appliances",,TECH_SGI,False,industry_not_in_rule
+SHAZ,SharonAI Holdings Inc. Class A Common Stock,United States,Information Technology Services,,TECH_SHAZ,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+SHG,Shinhan Financial Group Co Ltd American Depositary Shares,South Korea,Banks - Regional,,TECH_SHG,False,industry_not_in_rule
+SHOO,Steven Madden Ltd. Common Stock,United States,Footwear & Accessories,,TECH_SHOO,False,industry_not_in_rule
+SHOP,Shopify Inc. Class A Subordinate Voting Shares,Canada,Software - Application,,TECH_SHOP,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+SHW,Sherwin-Williams Company (The) Common Stock,United States,Specialty Chemicals,,TECH_SHW,False,industry_not_in_rule
+SIG,Signet Jewelers Limited Common Shares,Bermuda,Luxury Goods,,TECH_SIG,False,industry_not_in_rule
+SIGI,Selective Insurance Group Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_SIGI,False,industry_not_in_rule
+SIRI,SiriusXM Holdings Inc. Common Stock,United States,Entertainment,,TECH_SIRI,False,industry_not_in_rule
+SJM,The J.M. Smucker Company Common Stock,United States,Packaged Foods,,TECH_SJM,False,industry_not_in_rule
+SKM,SK Telecom Co. Ltd. Common Stock,South Korea,Telecom Services,,TECH_SKM,False,incomplete_price_history
+SKT,Tanger Inc. Common Stock,United States,REIT - Retail,,TECH_SKT,False,industry_not_in_rule
+SKY,Champion Homes Inc. Common Stock,United States,Residential Construction,,TECH_SKY,False,industry_not_in_rule
+SKYD,Skydance Corporation Class B Common Stock,United States,Entertainment,,TECH_SKYD,False,industry_not_in_rule
+SKYD.WS,Skydance Corporation Warrants to Purchase Class B Common Stock,United States,,,TECH_SKYD.WS,False,industry_not_in_rule
+SKYW,SkyWest Inc. Common Stock,United States,Airlines,,TECH_SKYW,False,industry_not_in_rule
+SLB,SLB Limited Common Shares,France,Oil & Gas Equipment & Services,,TECH_SLB,False,industry_not_in_rule
+SLF,Sun Life Financial Inc. Common Stock,Canada,Insurance - Diversified,,TECH_SLF,False,industry_not_in_rule
+SLM,SLM Corporation Common Stock,United States,Credit Services,,TECH_SLM,False,industry_not_in_rule
+SLMBP,SLM Corporation Floating Rate Non-Cumulative Preferred Stock Series B,United States,Credit Services,,TECH_SLMBP,False,industry_not_in_rule
+SLN,Silence Therapeutics Plc American Depository Share,United Kingdom,Biotechnology,,TECH_SLN,False,industry_not_in_rule
+SLNHP,Soluna Holdings Inc 9.0% Series A Cumulative Perpetual Preferred Stock ,United States,Capital Markets,,TECH_SLNHP,False,industry_not_in_rule
+SLS,SELLAS Life Sciences Group Inc. Common Stock,United States,Biotechnology,,TECH_SLS,False,industry_not_in_rule
+SM,SM Energy Company Common Stock,United States,Oil & Gas E&P,,TECH_SM,False,industry_not_in_rule
+SMCIP,Super Micro Computer Inc. Depositary Shares representing a 1/20th Interest in a Share of 7% Series A Mandatory Convertible Preferred Stock,United States,Computer Hardware,,TECH_SMCIP,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+SMFG,Sumitomo Mitsui Financial Group Inc Unsponsored American Depositary Shares (Japan),Japan,Banks - Diversified,,TECH_SMFG,False,industry_not_in_rule
+SMG,Scotts Miracle-Gro Company (The) Common Stock,United States,Agricultural Inputs,,TECH_SMG,False,industry_not_in_rule
+SMPL,The Simply Good Foods Company Common Stock,United States,Packaged Foods,,TECH_SMPL,False,industry_not_in_rule
+SMTC,Semtech Corporation Common Stock,United States,Semiconductors,2647768.125,TECH_SMTC,True,
+SNA,Snap-On Incorporated Common Stock,United States,Tools & Accessories,,TECH_SNA,False,industry_not_in_rule
+SNDA,Sonida Senior Living Inc. Common Stock,United States,Medical Care Facilities,,TECH_SNDA,False,industry_not_in_rule
+SNDK,Sandisk Corporation Common Stock,United States,Computer Hardware,,TECH_SNDK,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+SNEX,StoneX Group Inc. Common Stock,United States,Capital Markets,,TECH_SNEX,False,industry_not_in_rule
+SNN,Smith & Nephew SNATS Inc. Common Stock,United Kingdom,Medical Devices,,TECH_SNN,False,industry_not_in_rule
+SNPS,Synopsys Inc. Common Stock,United States,Software - Infrastructure,9493354.84375,TECH_SNPS,True,
+SNY,Sanofi ADS,France,Drug Manufacturers - General,,TECH_SNY,False,industry_not_in_rule
+SO,Southern Company (The) Common Stock,United States,Utilities - Regulated Electric,,TECH_SO,False,industry_not_in_rule
+SOFI,SoFi Technologies Inc. Common Stock  ,United States,Credit Services,,TECH_SOFI,False,industry_not_in_rule
+SOLS,Solstice Advanced Materials Inc. Common Stock ,United States,Specialty Chemicals,,TECH_SOLS,False,industry_not_in_rule
+SOMN,Southern Company (The) 2025 Series A Corporate Units,United States,Utilities - Regulated Electric,,TECH_SOMN,False,industry_not_in_rule
+SON,Sonoco Products Company Common Stock,United States,Packaging & Containers,,TECH_SON,False,industry_not_in_rule
+SONY,Sony Group Corporation American Depositary Shares ,Japan,Consumer Electronics,2558790.636754036,TECH_SONY,True,
+SOUN,SoundHound AI Inc Class A Common Stock,United States,Software - Application,,TECH_SOUN,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+SPB,Spectrum Brands Holdings Inc. Common Stock,United States,Household & Personal Products,,TECH_SPB,False,industry_not_in_rule
+SPG,Simon Property Group Inc. Common Stock,United States,REIT - Retail,,TECH_SPG,False,industry_not_in_rule
+SPGI,S&P Global Inc. Common Stock,United States,Financial Data & Stock Exchanges,,TECH_SPGI,False,industry_not_in_rule
+SPXC,SPX Technologies Inc. Common Stock,United States,Building Products & Equipment,,TECH_SPXC,False,industry_not_in_rule
+SQM,Sociedad Quimica y Minera S.A. Common Stock,Chile,Specialty Chemicals,,TECH_SQM,False,industry_not_in_rule
+SR,Spire Inc. Common Stock,United States,Utilities - Regulated Gas,,TECH_SR,False,industry_not_in_rule
+SRCE,1st Source Corporation Common Stock,United States,Banks - Regional,,TECH_SRCE,False,industry_not_in_rule
+SRE,DBA Sempra Common Stock,United States,Utilities - Diversified,,TECH_SRE,False,industry_not_in_rule
+SRPT,Sarepta Therapeutics Inc. Common Stock (DE),United States,Biotechnology,,TECH_SRPT,False,industry_not_in_rule
+SSB,SouthState Bank Corporation Common Stock,United States,Banks - Regional,,TECH_SSB,False,industry_not_in_rule
+SSD,Simpson Manufacturing Company Inc. Common Stock,United States,Lumber & Wood Production,,TECH_SSD,False,industry_not_in_rule
+SSL,Sasol Ltd. American Depositary Shares,South Africa,Specialty Chemicals,,TECH_SSL,False,industry_not_in_rule
+SSRM,SSR Mining Inc. Common Stock,Canada,Gold,,TECH_SSRM,False,industry_not_in_rule
+STAA,STAAR Surgical Company Common Stock,United States,Medical Instruments & Supplies,,TECH_STAA,False,industry_not_in_rule
+STBA,S&T Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_STBA,False,industry_not_in_rule
+STC,Stewart Information Services Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_STC,False,industry_not_in_rule
+STE,STERIS plc (Ireland) Ordinary Shares,United States,Medical Devices,,TECH_STE,False,industry_not_in_rule
+STGW,Stagwell Inc. Class A Common Stock,Canada,Advertising Agencies,,TECH_STGW,False,industry_not_in_rule
+STM,STMicroelectronics N.V. Common Stock,Switzerland,Semiconductors,16680341.110954285,TECH_STM,True,
+STN,Stantec Inc Common Stock,Canada,Engineering & Construction,,TECH_STN,False,industry_not_in_rule
+STRC,Strategy Inc Variable Rate Series A Perpetual Stretch Preferred Stock,United States,Software - Application,,TECH_STRC,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+STRD,Strategy Inc 10.00% Series A Perpetual Stride Preferred Stock,United States,Software - Application,,TECH_STRD,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+STRF,Strategy Inc 10.00% Series A Perpetual Strife Preferred Stock,United States,Software - Application,,TECH_STRF,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+STRK,Strategy Inc 8.00% Series A Perpetual Strike Preferred Stock,United States,Software - Application,,TECH_STRK,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+STRL,Sterling Infrastructure Inc. Common Stock,United States,Engineering & Construction,,TECH_STRL,False,industry_not_in_rule
+STT,State Street Corporation Common Stock,United States,Asset Management,,TECH_STT,False,industry_not_in_rule
+STZ,Constellation Brands Inc. Common Stock,United States,Beverages - Brewers,,TECH_STZ,False,industry_not_in_rule
+SU,Suncor Energy  Inc. Common Stock,Canada,Oil & Gas Integrated,,TECH_SU,False,industry_not_in_rule
+SUI,Sun Communities Inc. Common Stock,United States,REIT - Residential,,TECH_SUI,False,industry_not_in_rule
+SUPN,Supernus Inc. Common Stock,United Kingdom,Drug Manufacturers - Specialty & Generic,,TECH_SUPN,False,industry_not_in_rule
+SVM,Silvercorp Metals Inc. Common Shares,Canada,Silver,,TECH_SVM,False,industry_not_in_rule
+SWK,Stanley Black & Decker Inc. Common Stock,United States,Tools & Accessories,,TECH_SWK,False,industry_not_in_rule
+SWKS,Skyworks Solutions Inc. Common Stock,United States,Semiconductors,656723.7626409531,TECH_SWKS,True,
+SWX,Southwest Gas Holdings Inc. Common Stock (DE),United States,Utilities - Regulated Gas,,TECH_SWX,False,industry_not_in_rule
+SXI,Standex International Corporation Common Stock,United States,Specialty Industrial Machinery,,TECH_SXI,False,industry_not_in_rule
+SXT,Sensient Technologies Corporation Common Stock,United States,Specialty Chemicals,,TECH_SXT,False,industry_not_in_rule
+SYBT,Stock Yards Bancorp Inc. Common Stock,United States,Banks - Regional,,TECH_SYBT,False,industry_not_in_rule
+SYK,Stryker Corporation Common Stock,United States,Medical Devices,,TECH_SYK,False,industry_not_in_rule
+T,AT&T Inc.,United States,Telecom Services,36513381.63618765,TECH_T,True,
+TAC,TransAlta Corporation Ordinary Shares,Canada,Utilities - Independent Power Producers,,TECH_TAC,False,industry_not_in_rule
+TAL,TAL Education Group American Depositary Shares,China,Education & Training Services,,TECH_TAL,False,industry_not_in_rule
+TAP,Molson Coors Beverage Company Class B Common Stock,Canada,Beverages - Brewers,,TECH_TAP,False,industry_not_in_rule
+TCBK,TriCo Bancshares Common Stock,United States,Banks - Regional,,TECH_TCBK,False,industry_not_in_rule
+TD,Toronto Dominion Bank (The) Common Stock,Canada,Banks - Diversified,,TECH_TD,False,industry_not_in_rule
+TDC,Teradata Corporation Common Stock,United States,Software - Infrastructure,,TECH_TDC,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+TDS,Telephone and Data Systems Inc. Common Shares,United States,Telecom Services,7125732.250372792,TECH_TDS,True,
+TDY,Teledyne Technologies Incorporated Common Stock,United States,Scientific & Technical Instruments,,TECH_TDY,False,incomplete_price_history
+TECK,Teck Resources Ltd Ordinary Shares,Canada,Copper,,TECH_TECK,False,industry_not_in_rule
+TEL,TE Connectivity plc Ordinary Shares,Ireland,Electronic Components,,TECH_TEL,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+TEN,Tsakos Energy Navigation Ltd Common Shares,Greece,Oil & Gas Midstream,,TECH_TEN,False,industry_not_in_rule
+TEO,Telecom Argentina SA,Argentina,Telecom Services,4721558.125,TECH_TEO,True,
+TER,Teradyne Inc. Common Stock,United States,Semiconductor Equipment & Materials,20657628.75,TECH_TER,True,
+TEVA,Teva Pharmaceutical Industries Limited Ordinary Shares,Israel,Drug Manufacturers - Specialty & Generic,,TECH_TEVA,False,industry_not_in_rule
+TEX,Terex Corporation Common Stock,United States,Farm & Heavy Construction Machinery,,TECH_TEX,False,industry_not_in_rule
+TFC,Truist Financial Corporation Common Stock,United States,Banks - Regional,,TECH_TFC,False,industry_not_in_rule
+TFII,TFI International Inc. Common Shares,Canada,Trucking,,TECH_TFII,False,industry_not_in_rule
+TFIN,Triumph Financial Inc. Common Stock,United States,Banks - Regional,,TECH_TFIN,False,industry_not_in_rule
+TFX,Teleflex Incorporated Common Stock,United States,Medical Instruments & Supplies,,TECH_TFX,False,industry_not_in_rule
+TGB,Trekor Metals Limited Common Shares,Canada,Copper,,TECH_TGB,False,industry_not_in_rule
+TGS,Transportadora de Gas del Sur SA TGS Common Stock,Argentina,Oil & Gas Integrated,,TECH_TGS,False,industry_not_in_rule
+TGT,Target Corporation Common Stock,United States,Discount Stores,,TECH_TGT,False,industry_not_in_rule
+TGTX,TG Therapeutics Inc. Common Stock,United States,Biotechnology,,TECH_TGTX,False,industry_not_in_rule
+THC,Tenet Healthcare Corporation Common Stock,United States,Medical Care Facilities,,TECH_THC,False,industry_not_in_rule
+THG,Hanover Insurance Group Inc,United States,Insurance - Property & Casualty,,TECH_THG,False,industry_not_in_rule
+THO,Thor Industries Inc. Common Stock,United States,Recreational Vehicles,,TECH_THO,False,industry_not_in_rule
+THRM,Gentherm Inc Common Stock,United States,Auto Parts,,TECH_THRM,False,industry_not_in_rule
+TIGO,Millicom International Cellular S.A. Common Stock,Luxembourg,Telecom Services,,TECH_TIGO,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+TILE,Interface Inc. Common Stock,United States,"Furnishings, Fixtures & Appliances",,TECH_TILE,False,industry_not_in_rule
+TJX,TJX Companies Inc. (The) Common Stock,United States,Apparel Retail,,TECH_TJX,False,industry_not_in_rule
+TK,Teekay Corporation Ltd. Common Stock,Bermuda,Oil & Gas Midstream,,TECH_TK,False,industry_not_in_rule
+TKC,Turkcell Iletisim Hizmetleri AS Common Stock,Turkey,Telecom Services,,TECH_TKC,False,incomplete_price_history
+TKR,Timken Company (The) Common Stock,United States,Tools & Accessories,,TECH_TKR,False,industry_not_in_rule
+TLK,PT Telekomunikasi Indonesia Tbk,Indonesia,Telecom Services,5934784.888129806,TECH_TLK,True,
+TLN,Talen Energy Corporation Common Stock,United States,Utilities - Independent Power Producers,,TECH_TLN,False,industry_not_in_rule
+TLX,Telix Pharmaceuticals Limited American Depositary Shares,Australia,Biotechnology,,TECH_TLX,False,industry_not_in_rule
+TM,Toyota Motor Corporation Common Stock,Japan,Auto Manufacturers,,TECH_TM,False,industry_not_in_rule
+TMO,Thermo Fisher Scientific Inc Common Stock,United States,Diagnostics & Research,,TECH_TMO,False,industry_not_in_rule
+TMUS,T-Mobile US Inc. Common Stock,United States,Telecom Services,,TECH_TMUS,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+TNC,Tennant Company Common Stock,United States,Specialty Industrial Machinery,,TECH_TNC,False,industry_not_in_rule
+TNL,Travel   Leisure Co. Common  Stock,United States,Travel Services,,TECH_TNL,False,industry_not_in_rule
+TOL,Toll Brothers Inc. Common Stock,United States,Residential Construction,,TECH_TOL,False,industry_not_in_rule
+TOWN,TowneBank Common Stock,United States,Banks - Regional,,TECH_TOWN,False,industry_not_in_rule
+TPC,Tutor Perini Corporation Common Stock,United States,Engineering & Construction,,TECH_TPC,False,industry_not_in_rule
+TPGXL,TPG Operating Group II L.P. 6.950% Fixed-Rate Junior Subordinated Notes due 2064,United States,,,TECH_TPGXL,False,industry_not_in_rule
+TPL,Texas Pacific Land Corporation Common Stock,United States,Oil & Gas E&P,,TECH_TPL,False,industry_not_in_rule
+TPR,Tapestry Inc. Common Stock,United States,Luxury Goods,,TECH_TPR,False,industry_not_in_rule
+TR,Tootsie Roll Industries Inc. Common Stock,United States,Confectioners,,TECH_TR,False,industry_not_in_rule
+TRAX,First Tracks Biotherapeutics Inc. Ordinary Shares ,United States,Biotechnology,,TECH_TRAX,False,industry_not_in_rule
+TREX,Trex Company Inc. Common Stock,United States,Building Products & Equipment,,TECH_TREX,False,industry_not_in_rule
+TRI,Thomson Reuters Corporation Common Shares,United States,Specialty Business Services,,TECH_TRI,False,industry_not_in_rule
+TRIN,Trinity Capital Inc. Common Stock,United States,Asset Management,,TECH_TRIN,False,industry_not_in_rule
+TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,United States,Drug Manufacturers - Specialty & Generic,,TECH_TRLV,False,industry_not_in_rule
+TRMB,Trimble Inc. Common Stock,United States,Scientific & Technical Instruments,8753283.420610428,TECH_TRMB,True,
+TRMD,TORM plc Class A Common Stock,United Kingdom,Oil & Gas Midstream,,TECH_TRMD,False,industry_not_in_rule
+TRMK,Trustmark Corporation Common Stock,United States,Banks - Regional,,TECH_TRMK,False,industry_not_in_rule
+TRN,Trinity Industries Inc. Common Stock,United States,Railroads,,TECH_TRN,False,industry_not_in_rule
+TRNI,Trinity Capital Inc. 7.875% Notes Due 2029,United States,,,TECH_TRNI,False,industry_not_in_rule
+TRNZ,Trinity Capital Inc. 7.875% Notes due 2029,United States,,,TECH_TRNZ,False,industry_not_in_rule
+TROW,T. Rowe Price Group Inc. Common Stock,United States,Asset Management,,TECH_TROW,False,industry_not_in_rule
+TRP,TC Energy Corporation Common Stock,Canada,Oil & Gas Midstream,,TECH_TRP,False,industry_not_in_rule
+TRUP,Trupanion Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_TRUP,False,industry_not_in_rule
+TRV,The Travelers Companies Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_TRV,False,industry_not_in_rule
+TS,Tenaris S.A. American Depositary Shares,Luxembourg,Oil & Gas Equipment & Services,,TECH_TS,False,industry_not_in_rule
+TSAT,Telesat Corporation Class A Common Shares and Class B Variable Voting Shares ,Canada,Communication Equipment,,TECH_TSAT,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+TSCO,Tractor Supply Company Common Stock,United States,Specialty Retail,,TECH_TSCO,False,industry_not_in_rule
+TSEM,Tower Semiconductor Ltd. Ordinary Shares,Israel,Semiconductors,1816640.15625,TECH_TSEM,True,
+TSN,Tyson Foods Inc. Common Stock,United States,Farm Products,,TECH_TSN,False,industry_not_in_rule
+TT,Trane Technologies plc,Ireland,Building Products & Equipment,,TECH_TT,False,industry_not_in_rule
+TTC,Toro Company (The) Common Stock,United States,Tools & Accessories,,TECH_TTC,False,industry_not_in_rule
+TTE,TotalEnergies SE Ordinary Shares,France,Oil & Gas Integrated,,TECH_TTE,False,industry_not_in_rule
+TTEK,Tetra Tech Inc. Common Stock,United States,Engineering & Construction,,TECH_TTEK,False,industry_not_in_rule
+TU,Telus Corporation Ordinary Shares,Canada,Telecom Services,,TECH_TU,False,incomplete_price_history
+TV,Grupo Televisa S.A.B. Common Stock,Mexico,Telecom Services,18955130.625,TECH_TV,True,
+TVTX,Travere Therapeutics Inc. Common Stock,United States,Biotechnology,,TECH_TVTX,False,industry_not_in_rule
+TX,Ternium S.A. Ternium S.A. American Depositary Shares (each representing ten shares USD1.00 par value),Luxembourg,Steel,,TECH_TX,False,industry_not_in_rule
+TXN,Texas Instruments Incorporated Common Stock,United States,Semiconductors,152242556.875,TECH_TXN,True,
+TXNM,TXNM Energy Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_TXNM,False,industry_not_in_rule
+TXT,Textron Inc. Common Stock,United States,Aerospace & Defense,,TECH_TXT,False,industry_not_in_rule
+TY,Tri Continental Corporation Common Stock,United States,Asset Management,,TECH_TY,False,industry_not_in_rule
+TYL,Tyler Technologies Inc. Common Stock,United States,Software - Application,61915.0,TECH_TYL,True,
+UAA,Under Armour Inc. Class A Common Stock,United States,Apparel Manufacturing,,TECH_UAA,False,industry_not_in_rule
+UAL,United Airlines Holdings Inc. Common Stock,United States,Airlines,,TECH_UAL,False,industry_not_in_rule
+UBSI,United Bankshares Inc. Common Stock,United States,Banks - Regional,,TECH_UBSI,False,industry_not_in_rule
+UDR,UDR Inc. Common Stock,United States,REIT - Residential,,TECH_UDR,False,industry_not_in_rule
+UEC,Uranium Energy Corp. Common Stock,Canada,Uranium,,TECH_UEC,False,industry_not_in_rule
+UFCS,United Fire Group Inc. Common Stock,United States,Insurance - Property & Casualty,,TECH_UFCS,False,industry_not_in_rule
+UFPI,UFP Industries Inc. Common Stock,United States,Lumber & Wood Production,,TECH_UFPI,False,industry_not_in_rule
+UFPT,UFP Technologies Inc. Common Stock,United States,Medical Devices,,TECH_UFPT,False,industry_not_in_rule
+UGI,UGI Corporation Common Stock,United States,Utilities - Regulated Gas,,TECH_UGI,False,industry_not_in_rule
+UGP,Ultrapar Participacoes S.A. (New) American Depositary Shares (Each representing one Common Share),Brazil,Oil & Gas Refining & Marketing,,TECH_UGP,False,industry_not_in_rule
+UHS,Universal Health Services Inc. Common Stock,United States,Medical Care Facilities,,TECH_UHS,False,industry_not_in_rule
+UI,Ubiquiti Inc. Common Stock,United States,Communication Equipment,,TECH_UI,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+UMBF,UMB Financial Corporation Common Stock,United States,Banks - Regional,,TECH_UMBF,False,industry_not_in_rule
+UMBFO,UMB Financial Corporation Depositary Shares Each Representing a 1/400th Interest in a Share of 7.750% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series B,United States,Banks - Regional,,TECH_UMBFO,False,industry_not_in_rule
+UMC,United Microelectronics Corporation (NEW) Common Stock,Taiwan,Semiconductors,,TECH_UMC,False,incomplete_price_history
+UMH,UMH Properties Inc. Common Stock,United States,REIT - Residential,,TECH_UMH,False,industry_not_in_rule
+UNF,Unifirst Corporation Common Stock,United States,Specialty Business Services,,TECH_UNF,False,industry_not_in_rule
+UNH,UnitedHealth Group Incorporated Common Stock (DE),United States,Healthcare Plans,,TECH_UNH,False,industry_not_in_rule
+UNIT,Uniti Group Inc. Common Stock,United States,REIT - Specialty,,TECH_UNIT,False,industry_not_in_rule
+UNM,Unum Group Common Stock,United States,Insurance - Life,,TECH_UNM,False,industry_not_in_rule
+UNP,Union Pacific Corporation Common Stock,United States,Railroads,,TECH_UNP,False,industry_not_in_rule
+UPBD,Upbound Group Inc. Common Stock,United States,Software - Application,3777588.764333725,TECH_UPBD,True,
+URBN,Urban Outfitters Inc. Common Stock,United States,Apparel Retail,,TECH_URBN,False,industry_not_in_rule
+USB,U.S. Bancorp Common Stock,United States,Banks - Regional,,TECH_USB,False,industry_not_in_rule
+USLM,United States Lime & Minerals Inc. Common Stock,United States,Building Materials,,TECH_USLM,False,industry_not_in_rule
+USPH,U.S. Physical Therapy Inc. Common Stock,United States,Medical Care Facilities,,TECH_USPH,False,industry_not_in_rule
+UTL,UNITIL Corporation Common Stock,United States,Utilities - Diversified,,TECH_UTL,False,industry_not_in_rule
+UUUU,Energy Fuels Inc Ordinary Shares (Canada),Canada,Uranium,,TECH_UUUU,False,industry_not_in_rule
+UVE,UNIVERSAL INSURANCE HOLDINGS INC Common Stock,United States,Insurance - Property & Casualty,,TECH_UVE,False,industry_not_in_rule
+UWMC,UWM Holdings Corporation Class A Common Stock,United States,Mortgage Finance,,TECH_UWMC,False,industry_not_in_rule
+V,Visa Inc.,United States,Credit Services,,TECH_V,False,industry_not_in_rule
+VAC,Marriott Vacations Worldwide Corporation Common Stock,United States,Resorts & Casinos,,TECH_VAC,False,industry_not_in_rule
+VALE,VALE S.A.  American Depositary Shares Each Representing one common share,Brazil,Other Industrial Metals & Mining,,TECH_VALE,False,industry_not_in_rule
+VC,Visteon Corporation Common Stock,United States,Auto Parts,,TECH_VC,False,industry_not_in_rule
+VCEL,Vericel Corporation Common Stock,United States,Biotechnology,,TECH_VCEL,False,industry_not_in_rule
+VCRE,Vicore Pharma Holding AB American Depositary Shares,Sweden,Biotechnology,,TECH_VCRE,False,industry_not_in_rule
+VECO,Veeco Instruments Inc. Common Stock,United States,Semiconductor Equipment & Materials,1624966.25,TECH_VECO,True,
+VEON,VEON Ltd. ADS,Netherlands,Telecom Services,,TECH_VEON,False,incomplete_price_history
+VET,Vermilion Energy Inc. Common (Canada),Canada,Oil & Gas E&P,,TECH_VET,False,industry_not_in_rule
+VFC,V.F. Corporation Common Stock,United States,Apparel Manufacturing,,TECH_VFC,False,industry_not_in_rule
+VFS,VinFast Auto Ltd. Ordinary Shares,Singapore,Auto Manufacturers,,TECH_VFS,False,industry_not_in_rule
+VIAV,Viavi Solutions Inc. Common Stock,United States,Communication Equipment,2428774.331365275,TECH_VIAV,True,
+VICR,Vicor Corporation Common Stock,United States,Electronic Components,4023139.375,TECH_VICR,True,
+VIRT,Virtu Financial Inc. Class A Common Stock,United States,Capital Markets,,TECH_VIRT,False,industry_not_in_rule
+VLO,Valero Energy Corporation Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_VLO,False,industry_not_in_rule
+VLY,Valley National Bancorp Common Stock,United States,Banks - Regional,,TECH_VLY,False,industry_not_in_rule
+VLYPN,Valley National Bancorp 8.250% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series C,United States,Banks - Regional,,TECH_VLYPN,False,industry_not_in_rule
+VLYPO,Valley National Bancorp 5.50% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series B,United States,Banks - Regional,,TECH_VLYPO,False,industry_not_in_rule
+VLYPP,Valley National Bancorp 6.25% Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock Series A,United States,Banks - Regional,,TECH_VLYPP,False,industry_not_in_rule
+VMC,Vulcan Materials Company (Holding Company) Common Stock,United States,Building Materials,,TECH_VMC,False,industry_not_in_rule
+VMI,Valmont Industries Inc. Common Stock,United States,Conglomerates,,TECH_VMI,False,industry_not_in_rule
+VMRK,Vivmark Residential Common Shares of Beneficial Interest,United States,REIT - Residential,,TECH_VMRK,False,industry_not_in_rule
+VNO,Vornado Realty Trust Common Stock,United States,REIT - Diversified,,TECH_VNO,False,industry_not_in_rule
+VOD,Vodafone Group Plc American Depositary Shares,United Kingdom,Telecom Services,94301994.43639162,TECH_VOD,True,
+VRSA,Versa Bancorp Common Stock,Canada,Banks - Regional,,TECH_VRSA,False,industry_not_in_rule
+VRTX,Vertex Pharmaceuticals Incorporated Common Stock,United States,Biotechnology,,TECH_VRTX,False,industry_not_in_rule
+VSEC,VSE Corporation Common Stock,United States,Aerospace & Defense,,TECH_VSEC,False,industry_not_in_rule
+VSECU,VSE Corporation Tangible Equity Units,United States,Aerospace & Defense,,TECH_VSECU,False,industry_not_in_rule
+VSH,Vishay Intertechnology Inc. Common Stock,United States,Electronic Components,16315696.178000117,TECH_VSH,True,
+VSNT,Versant Media Group Inc. Class A Common Stock ,United States,Entertainment,,TECH_VSNT,False,industry_not_in_rule
+VST,Vistra Corp. Common Stock,United States,Utilities - Independent Power Producers,,TECH_VST,False,industry_not_in_rule
+VTOL,Bristow Group Inc. Common Stock,United States,Oil & Gas Equipment & Services,,TECH_VTOL,False,industry_not_in_rule
+VTR,Ventas Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_VTR,False,industry_not_in_rule
+VTRS,Viatris Inc. Common Stock,United States,Drug Manufacturers - Specialty & Generic,,TECH_VTRS,False,industry_not_in_rule
+VYX,NCR Voyix Corporation Common Stock,United States,Information Technology Services,,TECH_VYX,False,incomplete_price_history
+VZ,Verizon Communications Inc. Common Stock,United States,Telecom Services,31616444.741570283,TECH_VZ,True,
+WAB,Westinghouse Air Brake Technologies Corporation Common Stock,United States,Railroads,,TECH_WAB,False,industry_not_in_rule
+WABC,Westamerica Bancorporation Common Stock,United States,Banks - Regional,,TECH_WABC,False,industry_not_in_rule
+WAFD,WaFd Inc. Common Stock,United States,Banks - Regional,,TECH_WAFD,False,industry_not_in_rule
+WAFDP,WaFd Inc. Depositary Shares,United States,Banks - Regional,,TECH_WAFDP,False,industry_not_in_rule
+WAT,Waters Corporation Common Stock,United States,Diagnostics & Research,,TECH_WAT,False,industry_not_in_rule
+WCN,Waste Connections Inc. Common Shares,Canada,Waste Management,,TECH_WCN,False,industry_not_in_rule
+WDAY,Workday Inc. Class A Common Stock,United States,Software - Application,,TECH_WDAY,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+WDC,Western Digital Corporation Common Stock,United States,Computer Hardware,9181408.143034076,TECH_WDC,True,
+WDFC,WD-40 Company Common Stock,United States,Specialty Chemicals,,TECH_WDFC,False,industry_not_in_rule
+WEC,WEC Energy Group Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_WEC,False,industry_not_in_rule
+WELL,Welltower Inc. Common Stock,United States,REIT - Healthcare Facilities,,TECH_WELL,False,industry_not_in_rule
+WEN,Wendy's Company (The) Common Stock,United States,Restaurants,,TECH_WEN,False,industry_not_in_rule
+WERN,Werner Enterprises Inc. Common Stock,United States,Trucking,,TECH_WERN,False,industry_not_in_rule
+WEX,WEX Inc. common stock,United States,Software - Infrastructure,,TECH_WEX,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+WF,Woori Financial Group Inc. American Depositary Shares (each representing three (3) shares of Common Stock),South Korea,Banks - Regional,,TECH_WF,False,industry_not_in_rule
+WFC,Wells Fargo & Company Common Stock,United States,Banks - Diversified,,TECH_WFC,False,industry_not_in_rule
+WFRD,Weatherford International Corp Common Stock,United States,Oil & Gas Equipment & Services,,TECH_WFRD,False,industry_not_in_rule
+WHR,Whirlpool Corporation Common Stock,United States,"Furnishings, Fixtures & Appliances",,TECH_WHR,False,industry_not_in_rule
+WIT,Wipro Limited Common Stock,India,Information Technology Services,,TECH_WIT,False,incomplete_price_history
+WKC,World Kinect Corporation Common Stock,United States,Oil & Gas Refining & Marketing,,TECH_WKC,False,industry_not_in_rule
+WLY,John Wiley & Sons Inc. Common Stock,United States,Publishing,,TECH_WLY,False,industry_not_in_rule
+WLYB,John Wiley & Sons Inc. Common Stock,United States,Publishing,,TECH_WLYB,False,industry_not_in_rule
+WM,Waste Management Inc. Common Stock,United States,Waste Management,,TECH_WM,False,industry_not_in_rule
+WMB,Williams Companies Inc. (The) Common Stock,United States,Oil & Gas Midstream,,TECH_WMB,False,industry_not_in_rule
+WMK,Weis Markets Inc. Common Stock,United States,Grocery Stores,,TECH_WMK,False,industry_not_in_rule
+WMT,Walmart Inc. Common Stock,United States,Discount Stores,,TECH_WMT,False,industry_not_in_rule
+WOR,Worthington Enterprises Inc. Common Shares,United States,Metal Fabrication,,TECH_WOR,False,industry_not_in_rule
+WPC,W. P. Carey Inc. REIT,United States,REIT - Diversified,,TECH_WPC,False,industry_not_in_rule
+WPM,Wheaton Precious Metals Corp Common Shares (Canada),Canada,Gold,,TECH_WPM,False,industry_not_in_rule
+WPP,WPP plc American Depositary Shares,Ireland,Advertising Agencies,,TECH_WPP,False,industry_not_in_rule
+WRB,W.R. Berkley Corporation Common Stock,United States,Insurance - Property & Casualty,,TECH_WRB,False,industry_not_in_rule
+WSBC,WesBanco Inc. Common Stock,United States,Banks - Regional,,TECH_WSBC,False,industry_not_in_rule
+WSBCO,WesBanco Inc. Depositary Shares each representing 1/40th interest in a share of 7.375% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock Series B,United States,Banks - Regional,,TECH_WSBCO,False,industry_not_in_rule
+WSE,Wise Group plc Class A Ordinary Shares,United Kingdom,Information Technology Services,,TECH_WSE,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+WSFS,WSFS Financial Corporation Common Stock,United States,Banks - Regional,,TECH_WSFS,False,industry_not_in_rule
+WSM,Williams-Sonoma Inc. Common Stock (DE),United States,Specialty Retail,,TECH_WSM,False,industry_not_in_rule
+WSO,Watsco Inc. Common Stock,United States,Industrial Distribution,,TECH_WSO,False,industry_not_in_rule
+WST,West Pharmaceutical Services Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_WST,False,industry_not_in_rule
+WTFC,Wintrust Financial Corporation Common Stock,United States,Banks - Regional,,TECH_WTFC,False,industry_not_in_rule
+WTFCN,Wintrust Financial Corporation Depositary Shares Each Representing a 1/1000th Interest in a Share of 7.875% Fixed-Rate Reset Non-Cumulative Perpetual Preferred StocK,United States,Banks - Regional,,TECH_WTFCN,False,industry_not_in_rule
+WTM,White Mountains Insurance Group Ltd. Common Stock,United States,Insurance - Property & Casualty,,TECH_WTM,False,industry_not_in_rule
+WTRG,Essential Utilities Inc. Common Stock,United States,Utilities - Regulated Water,,TECH_WTRG,False,industry_not_in_rule
+WTS,Watts Water Technologies Inc. Class A Common Stock,United States,Specialty Industrial Machinery,,TECH_WTS,False,industry_not_in_rule
+WTW,Willis Towers Watson Public Limited Company Ordinary Shares,United Kingdom,Insurance Brokers,,TECH_WTW,False,industry_not_in_rule
+WU,Western Union Company (The) Common Stock,United States,Credit Services,,TECH_WU,False,industry_not_in_rule
+WULF,TeraWulf Inc. Common Stock,United States,Capital Markets,,TECH_WULF,False,industry_not_in_rule
+WWD,Woodward Inc. Common Stock,United States,Aerospace & Defense,,TECH_WWD,False,industry_not_in_rule
+WWW,Wolverine World Wide Inc. Common Stock,United States,Footwear & Accessories,,TECH_WWW,False,industry_not_in_rule
+WY,Weyerhaeuser Company Common Stock,United States,REIT - Specialty,,TECH_WY,False,industry_not_in_rule
+XEL,Xcel Energy Inc. Common Stock,United States,Utilities - Regulated Electric,,TECH_XEL,False,industry_not_in_rule
+XNDU,Xanadu Quantum Technologies Limited Class B Subordinate Voting Shares,Canada,Software - Infrastructure,,TECH_XNDU,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+XOM,ExxonMobil Holdings Corporation Common Stock,United States,Oil & Gas Integrated,,TECH_XOM,False,industry_not_in_rule
+XPO,XPO Inc. Common Stock,United States,Trucking,,TECH_XPO,False,industry_not_in_rule
+XPRO,Expro Ltd Ordinary Shares,Cayman Islands,Oil & Gas Equipment & Services,,TECH_XPRO,False,industry_not_in_rule
+XRAY,DENTSPLY SIRONA Inc. Common Stock,United States,Medical Instruments & Supplies,,TECH_XRAY,False,industry_not_in_rule
+YPF,YPF Sociedad Anonima American Depositary Shares,Argentina,Oil & Gas Integrated,,TECH_YPF,False,industry_not_in_rule
+YUM,Yum! Brands Inc.,United States,Restaurants,,TECH_YUM,False,industry_not_in_rule
+Z,Zillow Group Inc. Class C Capital Stock,United States,Internet Content & Information,,TECH_Z,False,"no_close_prices_returned: possibly delisted; no price data found  (1d 1996-01-02 -> 2003-01-01) (Yahoo error = ""Data doesn't exist for startDate = 820558800, endDate = 1041397200"")"
+ZBH,Zimmer Biomet Holdings Inc. Common Stock,United States,Medical Devices,,TECH_ZBH,False,industry_not_in_rule
+ZBRA,Zebra Technologies Corporation Class A Common Stock,United States,Communication Equipment,5397494.285552502,TECH_ZBRA,True,
+ZD,Ziff Davis Inc. Common Stock,United States,Advertising Agencies,,TECH_ZD,False,industry_not_in_rule
+ZION,Zions Bancorporation N.A. Common Stock,United States,Banks - Regional,,TECH_ZION,False,industry_not_in_rule
+ZIONP,Zions Bancorporation N.A. Depositary Shares (Each representing 1/40th Interest in a Share of Series A Floating-Rate Non-Cumulative Perpetual Preferred Stock),United States,Banks - Regional,,TECH_ZIONP,False,industry_not_in_rule
+ZYME,Zymeworks Inc. Common Stock,United States,Biotechnology,,TECH_ZYME,False,industry_not_in_rule

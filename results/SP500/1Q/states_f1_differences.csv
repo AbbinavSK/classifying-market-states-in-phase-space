@@ -1,0 +1,10 @@
+k,algorithm,difference,F1 difference,2.5%,97.5%
+2,kmeans,main - mu,0.187,0.012,0.326
+2,gmm,main - mu,-0.034,-0.112,0.101
+2,hmm,main - mu,0.133,0.058,0.206
+3,kmeans,main - mu,-0.075,-0.15,0.025
+3,gmm,main - mu,0.016,-0.008,0.054
+3,hmm,main - mu,0.028,-0.056,0.182
+4,kmeans,main - mu,-0.064,-0.135,0.032
+4,gmm,main - mu,0.041,-0.033,0.115
+4,hmm,main - mu,0.005,0.0,0.017

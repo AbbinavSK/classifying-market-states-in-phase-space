@@ -1,0 +1,19 @@
+Scale,Market,k,algorithm,difference,F1 difference,2.5%,97.5%
+1M,SP500,2,kmeans,main - mu,0.003,-0.021,0.024
+1M,SP500,2,gmm,main - mu,0.09,0.029,0.158
+1M,SP500,2,hmm,main - mu,0.082,0.025,0.141
+1M,SP500,3,kmeans,main - mu,0.102,0.009,0.193
+1M,SP500,3,gmm,main - mu,0.192,0.102,0.304
+1M,SP500,3,hmm,main - mu,0.165,0.078,0.262
+1M,SP500,4,kmeans,main - mu,-0.002,-0.081,0.064
+1M,SP500,4,gmm,main - mu,0.086,-0.028,0.188
+1M,SP500,4,hmm,main - mu,0.034,-0.067,0.155
+1Q,SP500,2,kmeans,main - mu,0.187,0.012,0.326
+1Q,SP500,2,gmm,main - mu,-0.034,-0.112,0.101
+1Q,SP500,2,hmm,main - mu,0.133,0.058,0.206
+1Q,SP500,3,kmeans,main - mu,-0.075,-0.15,0.025
+1Q,SP500,3,gmm,main - mu,0.016,-0.008,0.054
+1Q,SP500,3,hmm,main - mu,0.028,-0.056,0.182
+1Q,SP500,4,kmeans,main - mu,-0.064,-0.135,0.032
+1Q,SP500,4,gmm,main - mu,0.041,-0.033,0.115
+1Q,SP500,4,hmm,main - mu,0.005,0.0,0.017

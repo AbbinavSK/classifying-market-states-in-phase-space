@@ -1,0 +1,57 @@
+\begin{table}[ht]
+\caption{Dynamics of the main configuration (Gaussian mixture of the 12 features, $k = 3$) and of the Gaussian mixture of $\mu$ alone at the same $k$ (the $\mu$-only mixture of the VIX check), each with its states numbered by mean $\mu$ and sized by its own fit (Epochs). A descriptive comparator, not a null model. Persistence: the share of pairs of epochs $(t, t + h)$ in the same state, every pair at step $h$; S1--S3 moves: pairs between the extremes in either direction. At step 5 the two windows of a pair share no trading days, but successive pairs overlap and the horizon is longer. Median days: the median run of consecutive epochs in a state, times the shift in trading days, the runs at the ends of the sample included. Difference: 12 features minus $\mu$ alone, with the 95\% interval of a paired circular block bootstrap of the pair or epoch contributions (1000 resamples, blocks of 25 contributions) that holds both states and the dates fixed and so leaves out the uncertainty of the fit; $^\dagger$: uninformative interval (a denominator below 10, fewer than 95\% of the resamples defined, or no width). Exploratory.}\label{tab:benchmark-dynamics}
+\begin{tabular*}{\textwidth}{@{\extracolsep\fill}llrrr}
+\toprule
+\textbf{Market} & \textbf{Measure} & \textbf{\hd{Gaussian\\mixture}} & \textbf{\hd{$\mu$-only\\mixture}} & \textbf{\hd{Difference\\{[}95\% interval{]}}} \\
+\midrule
+S\&P 500 1M & Epochs S1 & 613 & 710 & $-$97 \\
+S\&P 500 1M & Epochs S2 & 533 & 425 & 108 \\
+S\&P 500 1M & Epochs S3 & 153 & 164 & $-$11 \\
+S\&P 500 1M & Persistence step 1 & 0.829 & 0.831 & $-$0.002 {[}$-$0.036, 0.029{]} \\
+S\&P 500 1M & Persistence step 5 & 0.584 & 0.573 & 0.012 {[}$-$0.045, 0.068{]} \\
+S\&P 500 1M & S3 stay step 1 & 0.824 & 0.793 & 0.031 {[}$-$0.040, 0.086{]} \\
+S\&P 500 1M & S3 stay step 5 & 0.497 & 0.421 & 0.076 {[}$-$0.051, 0.198{]} \\
+S\&P 500 1M & S1--S3 moves step 1 & 2 of 1298 & 3 of 1298 & $-$1 \\
+S\&P 500 1M & S1--S3 moves step 5 & 44 of 1294 & 79 of 1294 & $-$35 \\
+S\&P 500 1M & Median days S1 & 20.0 & 25.0 & $-$5.0 \\
+S\&P 500 1M & Median days S2 & 15.0 & 15.0 & 0.0 \\
+S\&P 500 1M & Median days S3 & 20.0 & 15.0 & 5.0 \\
+S\&P 500 1Q & Epochs S1 & 224 & 198 & 26 \\
+S\&P 500 1Q & Epochs S2 & 156 & 183 & $-$27 \\
+S\&P 500 1Q & Epochs S3 & 50 & 49 & 1 \\
+S\&P 500 1Q & Persistence step 1 & 0.830 & 0.876 & $-$0.047 {[}$-$0.079, $-$0.012{]} \\
+S\&P 500 1Q & Persistence step 5 & 0.544 & 0.602 & $-$0.059 {[}$-$0.137, 0.012{]} \\
+S\&P 500 1Q & S3 stay step 1 & 0.820 & 0.837 & $-$0.017 {[}$-$0.054, 0.028{]} \\
+S\&P 500 1Q & S3 stay step 5 & 0.340 & 0.367 & $-$0.027 {[}$-$0.079, 0.031{]} \\
+S\&P 500 1Q & S1--S3 moves step 1 & 3 of 429 & 1 of 429 & 2 \\
+S\&P 500 1Q & S1--S3 moves step 5 & 25 of 425 & 9 of 425 & 16 \\
+S\&P 500 1Q & Median days S1 & 82.5 & 97.5 & $-$15.0 \\
+S\&P 500 1Q & Median days S2 & 45.0 & 82.5 & $-$37.5 \\
+S\&P 500 1Q & Median days S3 & 75.0 & 90.0 & $-$15.0 \\
+AI basket 1M & Epochs S1 & 104 & 159 & $-$55 \\
+AI basket 1M & Epochs S2 & 120 & 108 & 12 \\
+AI basket 1M & Epochs S3 & 67 & 24 & 43 \\
+AI basket 1M & Persistence step 1 & 0.800 & 0.879 & $-$0.079 {[}$-$0.128, $-$0.034{]} \\
+AI basket 1M & Persistence step 5 & 0.566 & 0.584 & $-$0.017 {[}$-$0.147, 0.122{]} \\
+AI basket 1M & S3 stay step 1 & 0.864 & 0.833 & 0.030 {[}$-$0.090, 0.242{]} \\
+AI basket 1M & S3 stay step 5 & 0.656 & 0.333 & 0.323 {[}0.025, 0.525{]} \\
+AI basket 1M & S1--S3 moves step 1 & 1 of 290 & 0 of 290 & 1 \\
+AI basket 1M & S1--S3 moves step 5 & 9 of 286 & 3 of 286 & 6 \\
+AI basket 1M & Median days S1 & 20.0 & 50.0 & $-$30.0 \\
+AI basket 1M & Median days S2 & 15.0 & 22.5 & $-$7.5 \\
+AI basket 1M & Median days S3 & 20.0 & 32.5 & $-$12.5 \\
+AI basket 1Q & Epochs S1 & 47 & 47 & 0 \\
+AI basket 1Q & Epochs S2 & 23 & 24 & $-$1 \\
+AI basket 1Q & Epochs S3 & 24 & 23 & 1 \\
+AI basket 1Q & Persistence step 1 & 0.892 & 0.839 & 0.054 {[}$-$0.011, 0.108{]} \\
+AI basket 1Q & Persistence step 5 & 0.551 & 0.461 & 0.090 {[}$-$0.124, 0.315{]} \\
+AI basket 1Q & S3 stay step 1 & 0.917 & 0.913 & 0.004 {[}$-$0.042, 0.040{]} \\
+AI basket 1Q & S3 stay step 5 & 0.625 & 0.609 & 0.016 {[}$-$0.042, 0.067{]} \\
+AI basket 1Q & S1--S3 moves step 1 & 2 of 93 & 0 of 93 & 2 \\
+AI basket 1Q & S1--S3 moves step 5 & 18 of 89 & 11 of 89 & 7 \\
+AI basket 1Q & Median days S1 & 150.0 & 82.5 & 67.5 \\
+AI basket 1Q & Median days S2 & 75.0 & 52.5 & 22.5 \\
+AI basket 1Q & Median days S3 & 180.0 & 172.5 & 7.5 \\
+\botrule
+\end{tabular*}
+\end{table}

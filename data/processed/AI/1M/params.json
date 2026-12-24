@@ -1,0 +1,17 @@
+{
+ "prices": "AI_ClosingPrice_100.csv",
+ "prices sha256": "d3f9e24347d3346889f16dd7b1e371f8a66bf9984afc4bb1fa1ea17d3b05d88a",
+ "first date": "2021-01-14",
+ "index": "Index_Close.csv",
+ "index sha256": "686780303e7ec8d2d0af07116cd6fa943acc14528c4be1bd0cc9783df1b9671f",
+ "stocks": 100,
+ "M": 22,
+ "shift": 5,
+ "epochs": 291,
+ "CORR_THRESHOLD": 0.65,
+ "source sha256": {
+  "src/data.py": "67ae28b7b13c4beed79064dca0b955bfde852b525925994e9a907c7ef2cdacfb",
+  "src/eigen.py": "b60ed303cd1f2777c288cb827d95388309a641e316054195b72085ae171d2ec3",
+  "src/features.py": "96121f166a34b0497ef2eebcee71e9f1c9ad0f71eab12b5fffb2d86be7bfb530"
+ }
+}

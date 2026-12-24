@@ -1,0 +1,5 @@
+episode,condition,segments,epochs,first End_Date,last End_Date,censored,reaches S3 gmm k3,reaches S1 gmm k3,end state gmm k3,reaches S3 mu-only gmm k3,reaches S1 mu-only gmm k3,end state mu-only gmm k3
+crisis 2022,crisis,1,18,2022-01-05,2023-01-11,,True,True,S3,True,False,S3
+recovery 2022,recovery,1,19,2023-02-02,2024-03-01,,True,True,S1,True,True,S1
+crisis Tariff shock,crisis,1,6,2025-03-10,2025-06-26,,True,True,S3,True,True,S3
+recovery Tariff shock,recovery,1,2,2025-07-18,2025-08-08,,False,True,S1,False,True,S1
